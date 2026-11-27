@@ -62,6 +62,10 @@
   <div class="mute">If "Predicted" and "Actually won" are close, the percentages can be trusted.</div>
   <table id="calib"></table>
 
+  <h2>Test: the last 100 finished matches</h2>
+  <div class="mute" id="last100sum"></div>
+  <table id="last100"></table>
+
   <h2>What the model weighs (bigger = matters more)</h2>
   <table id="weights"></table>
 </main>
@@ -83,6 +87,10 @@ document.getElementById("stats").innerHTML = [
 
 document.getElementById("calib").innerHTML = "<tr><th>Model confidence</th><th>Matches</th><th>Predicted</th><th>Actually won</th></tr>" +
   bt.buckets.map(b => `<tr><td>${esc(b.range)}</td><td>${b.matches}</td><td>${b.predicted}%</td><td>${b.actual}%</td></tr>`).join("");
+document.getElementById("last100sum").textContent =
+  `Picked the right winner in ${bt.last100_correct} of ${bt.last100.length}. Each pick used only results from before that match.`;
+document.getElementById("last100").innerHTML = "<tr><th>Date</th><th>Event</th><th>Model picked</th><th>Chance</th><th>Winner</th><th></th></tr>" +
+  bt.last100.map(r => `<tr><td>${esc(r.date.slice(0, 10))}</td><td>${esc(r.tour)} ${esc(r.event)}, ${esc(r.round)}</td><td>${esc(r.pick)} <span class="mute">vs ${esc(r.other)}</span></td><td>${r.prob}%</td><td>${esc(r.winner)}</td><td>${r.correct ? "✅" : "❌"}</td></tr>`).join("");
 document.getElementById("weights").innerHTML = "<tr><th>Factor</th><th>Weight</th></tr>" +
   DATA.weights.map(w => `<tr><td>${esc(w.factor)}</td><td>${w.weight > 0 ? "+" : ""}${w.weight}</td></tr>`).join("");
 

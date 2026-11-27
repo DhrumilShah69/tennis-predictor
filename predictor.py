@@ -409,7 +409,7 @@ def build(today):
             a, b = b, a  # random side so the model can't learn "player 1 wins"
         X.append(eng.features(m, a, b, w, when))
         y.append(int(m["p"][0]["winner"] == (m["p"][0]["id"] == a)))
-        meta.append((m["date"], eng.pl[a].n, eng.pl[b].n, m["tour"]))
+        meta.append((m["date"], eng.pl[a].n, eng.pl[b].n, m["tour"], m, a))
         eng.update(m, w, when)
     X, y = np.array(X), np.array(y)
 
@@ -437,7 +437,17 @@ def build(today):
             buckets.append({"range": f"{int(lo*100)}-{int(lo*100)+10}%", "matches": int(sel.sum()),
                             "predicted": round(float(conf[sel].mean()) * 100, 1),
                             "actual": round(float(np.mean((p[sel] > 0.5) == yt[sel])) * 100, 1)})
-    backtest = {"from": cut[:10], "to": today.isoformat(), "matches": int(te.sum()),
+    # last 100 finished matches, each predicted only from what was known before it was played
+    last = []
+    for i, pi in zip(np.flatnonzero(te)[-100:], p[-100:]):
+        d, _, _, tour, m, a = meta[i]
+        pa, pb = (m["p"][0], m["p"][1]) if m["p"][0]["id"] == a else (m["p"][1], m["p"][0])
+        fav, pf = (pa, pi) if pi >= 0.5 else (pb, 1 - pi)
+        last.append({"date": d, "tour": tour.upper(), "event": m["event"], "round": m["round"],
+                     "pick": fav["name"], "other": (pb if fav is pa else pa)["name"], "prob": round(float(pf) * 100, 1),
+                     "winner": (pa if pa["winner"] else pb)["name"], "correct": bool(fav["winner"])})
+    last.reverse()
+    backtest = {"last100": last, "last100_correct": sum(x["correct"] for x in last), "from": cut[:10], "to": today.isoformat(), "matches": int(te.sum()),
                 "accuracy": round(acc(p) * 100, 1), "elo_only_accuracy": round(acc(elo_only) * 100, 1),
                 "brier": round(brier(p), 4), "coin_flip_brier": 0.25, "buckets": buckets,
                 "train_matches": int(tr.sum())}
