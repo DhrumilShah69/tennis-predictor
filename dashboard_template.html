@@ -54,6 +54,7 @@
     <select id="tour"><option value="">All tours</option><option>ATP</option><option>WTA</option></select>
     <select id="conf"><option value="">Any confidence</option><option>Strong</option><option>Lean</option><option>Toss-up</option><option>Low data</option></select>
     <input id="q" placeholder="Search player or event">
+    <label class="mute"><input type="checkbox" id="high"> Only 80%+ picks</label>
     <span class="mute" id="count"></span>
   </div>
   <div id="list"></div>
@@ -82,15 +83,20 @@ document.getElementById("stats").innerHTML = [
   ["Picked the winner", bt.accuracy + "%", `${bt.matches.toLocaleString()} matches tested`],
   ["Elo rating alone", bt.elo_only_accuracy + "%", "baseline to beat"],
   ["Brier score", bt.brier, "lower is better, coin flip = 0.25"],
+  ["80%+ picks were right", bt.high.accuracy + "%", `${bt.high.matches.toLocaleString()} matches, ${bt.high.share}% of all`],
   ["Upcoming matches", DATA.matches.length, "next 3 weeks on ESPN"],
 ].map(([k, v, s]) => `<div class="stat"><span class="mute">${esc(k)}</span><b>${esc(v)}</b><span class="mute">${esc(s)}</span></div>`).join("");
 
 document.getElementById("calib").innerHTML = "<tr><th>Model confidence</th><th>Matches</th><th>Predicted</th><th>Actually won</th></tr>" +
   bt.buckets.map(b => `<tr><td>${esc(b.range)}</td><td>${b.matches}</td><td>${b.predicted}%</td><td>${b.actual}%</td></tr>`).join("");
-document.getElementById("last100sum").textContent =
-  `Picked the right winner in ${bt.last100_correct} of ${bt.last100.length}. Each pick used only results from before that match.`;
-document.getElementById("last100").innerHTML = "<tr><th>Date</th><th>Event</th><th>Model picked</th><th>Chance</th><th>Winner</th><th></th></tr>" +
-  bt.last100.map(r => `<tr><td>${esc(r.date.slice(0, 10))}</td><td>${esc(r.tour)} ${esc(r.event)}, ${esc(r.round)}</td><td>${esc(r.pick)} <span class="mute">vs ${esc(r.other)}</span></td><td>${r.prob}%</td><td>${esc(r.winner)}</td><td>${r.correct ? "✅" : "❌"}</td></tr>`).join("");
+function renderLast100() {
+  const only = document.getElementById("high").checked;
+  const rows = bt.last100.filter(r => !only || r.prob >= 80);
+  document.getElementById("last100sum").textContent =
+    `Picked the right winner in ${rows.filter(r => r.correct).length} of ${rows.length}${only ? " (80%+ picks only)" : ""}. Each pick used only results from before that match.`;
+  document.getElementById("last100").innerHTML = "<tr><th>Date</th><th>Event</th><th>Model picked</th><th>Chance</th><th>Winner</th><th></th></tr>" +
+  rows.map(r => `<tr><td>${esc(r.date.slice(0, 10))}</td><td>${esc(r.tour)} ${esc(r.event)}, ${esc(r.round)}</td><td>${esc(r.pick)} <span class="mute">vs ${esc(r.other)}</span></td><td>${r.prob}%</td><td>${esc(r.winner)}</td><td>${r.correct ? "✅" : "❌"}</td></tr>`).join("");
+}
 document.getElementById("weights").innerHTML = "<tr><th>Factor</th><th>Weight</th></tr>" +
   DATA.weights.map(w => `<tr><td>${esc(w.factor)}</td><td>${w.weight > 0 ? "+" : ""}${w.weight}</td></tr>`).join("");
 
@@ -124,14 +130,16 @@ function card(m) {
 
 function render() {
   const t = tour.value, c = conf.value, q = document.getElementById("q").value.toLowerCase();
+  const only = document.getElementById("high").checked;
   const rows = DATA.matches.filter(m => (!t || m.tour === t) && (!c || m.confidence === c) &&
+    (!only || Math.max(m.prob_a, 100 - m.prob_a) >= 80) &&
     (!q || (m.a.name + m.b.name + m.event).toLowerCase().includes(q)));
   document.getElementById("count").textContent = `${rows.length} matches`;
   document.getElementById("list").innerHTML = rows.length ? rows.map(card).join("") :
     `<div class="empty">No ATP or WTA singles matches with both players known in the next 3 weeks.<br>The tour is in its off-season (late Nov to late Dec). Matches appear here as soon as ESPN publishes the draw.</div>`;
 }
-["tour", "conf", "q"].forEach(id => document.getElementById(id).addEventListener("input", render));
-render();
+["tour", "conf", "q", "high"].forEach(id => document.getElementById(id).addEventListener("input", () => { render(); renderLast100(); }));
+render(); renderLast100();
 </script>
 </body>
 </html>

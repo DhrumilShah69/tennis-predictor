@@ -447,7 +447,11 @@ def build(today):
                      "pick": fav["name"], "other": (pb if fav is pa else pa)["name"], "prob": round(float(pf) * 100, 1),
                      "winner": (pa if pa["winner"] else pb)["name"], "correct": bool(fav["winner"])})
     last.reverse()
-    backtest = {"last100": last, "last100_correct": sum(x["correct"] for x in last), "from": cut[:10], "to": today.isoformat(), "matches": int(te.sum()),
+    conf_te = np.maximum(p, 1 - p)
+    hi = conf_te >= 0.8
+    high = {"threshold": 80, "matches": int(hi.sum()), "share": round(float(hi.mean()) * 100, 1),
+            "accuracy": round(float(np.mean((p[hi] > 0.5) == yt[hi])) * 100, 1)}
+    backtest = {"high": high, "last100": last, "last100_correct": sum(x["correct"] for x in last), "from": cut[:10], "to": today.isoformat(), "matches": int(te.sum()),
                 "accuracy": round(acc(p) * 100, 1), "elo_only_accuracy": round(acc(elo_only) * 100, 1),
                 "brier": round(brier(p), 4), "coin_flip_brier": 0.25, "buckets": buckets,
                 "train_matches": int(tr.sum())}

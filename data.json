@@ -1,7 +1,13 @@
 {
- "updated": "2026-11-27T20:32+00:00",
+ "updated": "2026-11-27T20:36+00:00",
  "today": "2026-11-28",
  "backtest": {
+  "high": {
+   "threshold": 80,
+   "matches": 1230,
+   "share": 12.2,
+   "accuracy": 85.2
+  },
   "last100": [
    {
     "date": "2026-11-26T21:50Z",
@@ -1115,21 +1121,21 @@
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3701,
+    "matches": 3710,
     "predicted": 54.9,
-    "actual": 54.2
+    "actual": 54.0
    },
    {
     "range": "60-70%",
-    "matches": 3060,
-    "predicted": 64.7,
-    "actual": 64.4
+    "matches": 3056,
+    "predicted": 64.8,
+    "actual": 64.5
    },
    {
     "range": "70-80%",
-    "matches": 2099,
+    "matches": 2092,
     "predicted": 74.5,
-    "actual": 75.2
+    "actual": 75.4
    },
    {
     "range": "80-90%",
@@ -1139,61 +1145,61 @@
    },
    {
     "range": "90-100%",
-    "matches": 213,
+    "matches": 212,
     "predicted": 92.6,
-    "actual": 93.0
+    "actual": 92.9
    }
   ],
-  "train_matches": 18293
+  "train_matches": 18296
  },
  "weights": [
   {
    "factor": "Record in best-of-5",
-   "weight": -3.217
+   "weight": -3.134
   },
   {
    "factor": "Record in best-of-3",
-   "weight": -1.395
+   "weight": -1.331
   },
   {
    "factor": "Grand Slam record",
-   "weight": 1.018
+   "weight": 1.076
   },
   {
    "factor": "Indoor record",
-   "weight": 0.838
+   "weight": 0.819
   },
   {
    "factor": "Deciding-set record",
-   "weight": -0.757
+   "weight": -0.764
   },
   {
    "factor": "Form, last 10 matches",
-   "weight": -0.507
-  },
-  {
-   "factor": "Overall strength (Elo)",
-   "weight": 0.437
+   "weight": -0.496
   },
   {
    "factor": "Tiebreak record",
-   "weight": -0.432
+   "weight": -0.439
+  },
+  {
+   "factor": "Overall strength (Elo)",
+   "weight": 0.435
   },
   {
    "factor": "Days since last match (rust)",
-   "weight": -0.364
+   "weight": -0.362
   },
   {
    "factor": "Head to head",
-   "weight": 0.311
+   "weight": 0.35
   },
   {
    "factor": "Past results at this tournament",
-   "weight": 0.203
+   "weight": 0.228
   },
   {
    "factor": "Plays well in wind",
-   "weight": -0.19
+   "weight": -0.228
   },
   {
    "factor": "Tour experience",
@@ -1205,23 +1211,23 @@
   },
   {
    "factor": "Sets played last 7 days (tiredness)",
-   "weight": 0.095
+   "weight": 0.102
   },
   {
    "factor": "Plays well in heat",
-   "weight": 0.094
-  },
-  {
-   "factor": "Head to head on this surface",
-   "weight": 0.034
+   "weight": 0.078
   },
   {
    "factor": "Rising / falling, last 60 days",
-   "weight": 0.027
+   "weight": 0.024
+  },
+  {
+   "factor": "Head to head on this surface",
+   "weight": -0.008
   },
   {
    "factor": "Home crowd",
-   "weight": -0.004
+   "weight": -0.005
   }
  ],
  "matches": [
@@ -1259,7 +1265,7 @@
     1,
     0
    ],
-   "prob_a": 56.4,
+   "prob_a": 56.8,
    "confidence": "Toss-up",
    "why": [
     {
@@ -1280,7 +1286,7 @@
     {
      "factor": "Head to head",
      "favours": "a",
-     "weight": 0.08
+     "weight": 0.09
     },
     {
      "factor": "Tiebreak record",
