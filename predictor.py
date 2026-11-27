@@ -250,13 +250,17 @@ class Player:
         self.res = defaultdict(lambda: [0.0, 0])  # context -> [sum(actual-expected), n]
         self.tb = [0, 0]  # tiebreaks won, played
         self.decider = [0, 0]  # deciding sets won, played
+        self.gs = deque(maxlen=20)  # (games share - 0.5, games share - Elo-expected share)
 
 
 class Engine:
     """Walks matches in date order. features() only sees matches before this one (no peeking)."""
     FEATURES = ["elo", "surface_elo", "form_last10", "elo_trend_60d", "h2h", "h2h_surface",
                 "best_of_5_skill", "best_of_3_skill", "deciding_set", "tiebreaks", "this_tournament",
-                "grand_slams", "heat", "wind", "indoor", "home", "fatigue_7d", "rust", "experience"]
+                "grand_slams", "heat", "wind", "indoor", "home", "fatigue_7d", "rust", "experience",
+                "games_share", "games_share_vs_expected", "elo_x_rust", "peak_elo"]
+    # tuned 28 Nov 2026 on a validation slice (experiment.py): test 65.4% -> 66.3%, log loss 0.6156 -> 0.6104
+    K0, SHAPE, BLEND, MOV = 250, 0.5, 0.3, 4.0
 
     def __init__(self):
         self.pl = defaultdict(Player)
@@ -265,7 +269,7 @@ class Engine:
 
     @staticmethod
     def k(n):
-        return 250 / (n + 5) ** 0.4  # FiveThirtyEight tennis Elo: new players move fast
+        return Engine.K0 / (n + 5) ** Engine.SHAPE  # FiveThirtyEight-style: new players move fast
 
     def contexts(self, m, wx):
         t, w, _ = wx or (None, 0, 0)
@@ -312,9 +316,19 @@ class Engine:
         here = norm_country(m["country"])
         home_a, home_b = int(bool(here) and nat[a] == here), int(bool(here) and nat[b] == here)
         bo5 = m["best_of"] == 5
+
+        def surf(P):  # thin surface record leans on overall Elo
+            return P.elo + (P.selo[s] - P.elo) * min(1.0, P.sn[s] / 15)
+
+        def gs(P, i):
+            return 10 * shrunk(sum(x[i] for x in P.gs), len(P.gs))
+
+        def peak(P):
+            return max((e for _, e in P.elo_log), default=1500.0)
+
         return [
             (A.elo - B.elo) / 100,
-            (A.selo[s] - B.selo[s]) / 100,
+            (surf(A) - surf(B)) / 100,
             (sum(A.recent) - len(A.recent) / 2) / 10 - (sum(B.recent) - len(B.recent) / 2) / 10,
             trend(A) - trend(B),
             sign * shrunk(hh[0] - hh[1], hh[0] + hh[1], 3),
@@ -332,6 +346,10 @@ class Engine:
             (fatigue(A) - fatigue(B)) / 10,
             rust(A) - rust(B),
             math.log1p(A.n) - math.log1p(B.n),
+            gs(A, 0) - gs(B, 0),
+            gs(A, 1) - gs(B, 1),
+            (A.elo - B.elo) / 100 * max(rust(A), rust(B)),
+            (peak(A) - peak(B)) / 100,
         ]
 
     def update(self, m, wx, when):
@@ -341,10 +359,15 @@ class Engine:
         s = m["surface"]
         exp = 1 / (1 + 10 ** ((L.elo - W.elo) / 400))
         sexp = 1 / (1 + 10 ** ((L.selo[s] - W.selo[s]) / 400))
-        blend = (exp + sexp) / 2  # expected win prob used for residual skills
-        kw, kl = self.k(W.n), self.k(L.n)
+        blend = Engine.BLEND * exp + (1 - Engine.BLEND) * sexp  # expected win prob used for residual skills
+        gw, gl = sum(w["sets"]), sum(l["sets"])
+        setsw = sum(x > y for x, y in zip(w["sets"], l["sets"]))
+        mult = 1.0  # margin of victory: a 6-1 6-1 win moves ratings more than 7-6 7-6; retirements stay 1
+        if gw + gl and setsw >= math.ceil(m["best_of"] / 2):
+            mult = min(1.6, max(0.6, 1 + Engine.MOV * (gw / (gw + gl) - 0.57)))
+        kw, kl = self.k(W.n) * mult, self.k(L.n) * mult
         W.elo += kw * (1 - exp); L.elo -= kl * (1 - exp)
-        ksw, ksl = self.k(W.sn[s]), self.k(L.sn[s])
+        ksw, ksl = self.k(W.sn[s]) * mult, self.k(L.sn[s]) * mult
         W.selo[s] += ksw * (1 - sexp); L.selo[s] -= ksl * (1 - sexp)
         for c in self.contexts(m, wx):
             W.res[c][0] += 1 - blend; W.res[c][1] += 1
@@ -362,6 +385,9 @@ class Engine:
         key = tuple(sorted((w["id"], l["id"])))
         i = 0 if w["id"] == key[0] else 1
         self.h2h[key][i] += 1; self.h2hs[(key, s)][i] += 1
+        if gw + gl:
+            sh, es = gw / (gw + gl), 0.5 + 0.35 * (exp - 0.5)  # win prob .9 -> ~.64 games share
+            W.gs.append((sh - 0.5, sh - es)); L.gs.append((0.5 - sh, es - sh))
 
 
 def when_of(m):
@@ -378,7 +404,9 @@ LABELS = {"elo": "Overall strength (Elo)", "surface_elo": "Strength on this surf
           "best_of_5_skill": "Record in best-of-5", "best_of_3_skill": "Record in best-of-3", "deciding_set": "Deciding-set record",
           "tiebreaks": "Tiebreak record", "this_tournament": "Past results at this tournament", "grand_slams": "Grand Slam record",
           "heat": "Plays well in heat", "wind": "Plays well in wind", "indoor": "Indoor record", "home": "Home crowd",
-          "fatigue_7d": "Sets played last 7 days (tiredness)", "rust": "Days since last match (rust)", "experience": "Tour experience"}
+          "fatigue_7d": "Sets played last 7 days (tiredness)", "rust": "Days since last match (rust)", "experience": "Tour experience",
+          "games_share": "Share of games won, last 20", "games_share_vs_expected": "Games won vs expected, last 20",
+          "elo_x_rust": "Rating gap after a layoff", "peak_elo": "Peak rating, recent"}
 
 
 def confidence(p, n_a, n_b):

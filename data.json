@@ -1,12 +1,12 @@
 {
- "updated": "2026-11-27T20:36+00:00",
+ "updated": "2026-11-27T20:54+00:00",
  "today": "2026-11-28",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1230,
-   "share": 12.2,
-   "accuracy": 85.2
+   "matches": 1263,
+   "share": 12.5,
+   "accuracy": 86.1
   },
   "last100": [
    {
@@ -16,7 +16,7 @@
     "round": "Round 2",
     "pick": "Nadia Podoroska",
     "other": "Maria Lourdes Carle",
-    "prob": 52.5,
+    "prob": 58.5,
     "winner": "Maria Lourdes Carle",
     "correct": false
    },
@@ -27,7 +27,7 @@
     "round": "Round 2",
     "pick": "Laura Samson",
     "other": "Irene Burillo",
-    "prob": 53.8,
+    "prob": 53.5,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -38,7 +38,7 @@
     "round": "Round 2",
     "pick": "Varvara Lepchenko",
     "other": "Sofia Costoulas",
-    "prob": 58.2,
+    "prob": 58.0,
     "winner": "Varvara Lepchenko",
     "correct": true
    },
@@ -49,7 +49,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Nuria Brancaccio",
-    "prob": 62.7,
+    "prob": 63.4,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -60,7 +60,7 @@
     "round": "Round 2",
     "pick": "Solana Sierra",
     "other": "Carole Monnet",
-    "prob": 54.8,
+    "prob": 56.0,
     "winner": "Carole Monnet",
     "correct": false
    },
@@ -71,7 +71,7 @@
     "round": "Round 2",
     "pick": "Julia Riera",
     "other": "Ipek Oz",
-    "prob": 71.7,
+    "prob": 70.1,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -82,7 +82,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Alicia Herrero Linana",
-    "prob": 52.5,
+    "prob": 54.9,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -93,7 +93,7 @@
     "round": "Round 1",
     "pick": "Maria Lourdes Carle",
     "other": "Sol Ailin Larraya Guidi",
-    "prob": 82.4,
+    "prob": 83.3,
     "winner": "Maria Lourdes Carle",
     "correct": true
    },
@@ -104,7 +104,7 @@
     "round": "Round 1",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 67.5,
+    "prob": 65.3,
     "winner": "Nadia Podoroska",
     "correct": false
    },
@@ -115,7 +115,7 @@
     "round": "Round 1",
     "pick": "Irene Burillo",
     "other": "Lourdes Ayala",
-    "prob": 64.4,
+    "prob": 65.2,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -126,7 +126,7 @@
     "round": "Round 1",
     "pick": "Lucia Bronzetti",
     "other": "Alicia Herrero Linana",
-    "prob": 64.9,
+    "prob": 54.7,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -137,7 +137,7 @@
     "round": "Round 1",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Luna Maria Cinalli",
-    "prob": 81.0,
+    "prob": 78.9,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -148,7 +148,7 @@
     "round": "Round 1",
     "pick": "Veronika Erjavec",
     "other": "Zhibek Kulambayeva",
-    "prob": 63.5,
+    "prob": 63.3,
     "winner": "Veronika Erjavec",
     "correct": true
    },
@@ -159,7 +159,7 @@
     "round": "Round 1",
     "pick": "Laura Samson",
     "other": "Victoria Bosio",
-    "prob": 74.3,
+    "prob": 71.7,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -170,7 +170,7 @@
     "round": "Round 1",
     "pick": "Julia Riera",
     "other": "Despina Papamichail",
-    "prob": 66.8,
+    "prob": 67.4,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -181,7 +181,7 @@
     "round": "Round 1",
     "pick": "Varvara Lepchenko",
     "other": "Abigail Rencheli",
-    "prob": 69.2,
+    "prob": 73.3,
     "winner": "Varvara Lepchenko",
     "correct": true
    },
@@ -192,7 +192,7 @@
     "round": "Round 1",
     "pick": "Nuria Brancaccio",
     "other": "Anastasia Zolotareva",
-    "prob": 59.1,
+    "prob": 58.6,
     "winner": "Nuria Brancaccio",
     "correct": true
    },
@@ -203,7 +203,7 @@
     "round": "Round 1",
     "pick": "Ipek Oz",
     "other": "Alexandra Osborne",
-    "prob": 73.9,
+    "prob": 82.0,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -214,7 +214,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Josefina Estevez",
-    "prob": 69.6,
+    "prob": 72.8,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -225,7 +225,7 @@
     "round": "Round 1",
     "pick": "Carole Monnet",
     "other": "Berta Bonardi",
-    "prob": 78.9,
+    "prob": 74.6,
     "winner": "Carole Monnet",
     "correct": true
    },
@@ -236,7 +236,7 @@
     "round": "Round 1",
     "pick": "Martina Trevisan",
     "other": "Ayana Akli",
-    "prob": 70.6,
+    "prob": 72.4,
     "winner": "Martina Trevisan",
     "correct": true
    },
@@ -247,7 +247,7 @@
     "round": "Final",
     "pick": "Leyre Romero Gormaz",
     "other": "Rebeka Masarova",
-    "prob": 55.2,
+    "prob": 56.3,
     "winner": "Rebeka Masarova",
     "correct": false
    },
@@ -258,7 +258,7 @@
     "round": "Final",
     "pick": "Carlos Alcaraz",
     "other": "Alexander Zverev",
-    "prob": 64.3,
+    "prob": 66.0,
     "winner": "Carlos Alcaraz",
     "correct": true
    },
@@ -269,7 +269,7 @@
     "round": "Qualifying Final",
     "pick": "Zhibek Kulambayeva",
     "other": "Guadalupe Rondinoni",
-    "prob": 71.2,
+    "prob": 72.3,
     "winner": "Zhibek Kulambayeva",
     "correct": true
    },
@@ -280,7 +280,7 @@
     "round": "Qualifying Final",
     "pick": "Lourdes Ayala",
     "other": "Marina Bulbarella",
-    "prob": 67.9,
+    "prob": 72.0,
     "winner": "Lourdes Ayala",
     "correct": true
    },
@@ -289,11 +289,11 @@
     "tour": "WTA",
     "event": "IEB+ Argentina Open",
     "round": "Qualifying Final",
-    "pick": "Alexandra Osborne",
-    "other": "Abigail Rencheli",
-    "prob": 50.5,
+    "pick": "Abigail Rencheli",
+    "other": "Alexandra Osborne",
+    "prob": 57.9,
     "winner": "Abigail Rencheli",
-    "correct": false
+    "correct": true
    },
    {
     "date": "2026-11-22T15:05Z",
@@ -313,7 +313,7 @@
     "round": "Semifinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Rebeka Masarova",
-    "prob": 51.7,
+    "prob": 50.9,
     "winner": "Rebeka Masarova",
     "correct": false
    },
@@ -324,7 +324,7 @@
     "round": "Semifinal",
     "pick": "Leyre Romero Gormaz",
     "other": "Lucia Bronzetti",
-    "prob": 61.0,
+    "prob": 65.1,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -335,7 +335,7 @@
     "round": "Semifinal",
     "pick": "Alexander Zverev",
     "other": "Daniil Medvedev",
-    "prob": 58.4,
+    "prob": 59.7,
     "winner": "Alexander Zverev",
     "correct": true
    },
@@ -346,7 +346,7 @@
     "round": "Semifinal",
     "pick": "Carlos Alcaraz",
     "other": "Ben Shelton",
-    "prob": 77.2,
+    "prob": 79.1,
     "winner": "Carlos Alcaraz",
     "correct": true
    },
@@ -357,7 +357,7 @@
     "round": "Quarterfinal",
     "pick": "Rebeka Masarova",
     "other": "Laura Samson",
-    "prob": 56.4,
+    "prob": 59.0,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -368,7 +368,7 @@
     "round": "Quarterfinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Andrea Lazaro Garcia",
-    "prob": 53.6,
+    "prob": 56.4,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -379,7 +379,7 @@
     "round": "Group Stage",
     "pick": "Daniil Medvedev",
     "other": "Frances Tiafoe",
-    "prob": 58.9,
+    "prob": 59.4,
     "winner": "Daniil Medvedev",
     "correct": true
    },
@@ -390,7 +390,7 @@
     "round": "Quarterfinal",
     "pick": "Lucia Bronzetti",
     "other": "Valeriya Strakhova",
-    "prob": 71.3,
+    "prob": 69.8,
     "winner": "Lucia Bronzetti",
     "correct": true
    },
@@ -401,7 +401,7 @@
     "round": "Quarterfinal",
     "pick": "Leyre Romero Gormaz",
     "other": "Irene Burillo",
-    "prob": 68.8,
+    "prob": 72.6,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -412,7 +412,7 @@
     "round": "Group Stage",
     "pick": "Carlos Alcaraz",
     "other": "Flavio Cobolli",
-    "prob": 88.6,
+    "prob": 90.5,
     "winner": "Carlos Alcaraz",
     "correct": true
    },
@@ -423,7 +423,7 @@
     "round": "Round 2",
     "pick": "Andrea Lazaro Garcia",
     "other": "Fernanda Labrana",
-    "prob": 82.4,
+    "prob": 84.1,
     "winner": "Andrea Lazaro Garcia",
     "correct": true
    },
@@ -434,7 +434,7 @@
     "round": "Group Stage",
     "pick": "Alexander Zverev",
     "other": "Arthur Fils",
-    "prob": 67.8,
+    "prob": 69.1,
     "winner": "Alexander Zverev",
     "correct": true
    },
@@ -445,7 +445,7 @@
     "round": "Round 2",
     "pick": "Irene Burillo",
     "other": "Anastasia Zolotareva",
-    "prob": 60.3,
+    "prob": 56.4,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -456,7 +456,7 @@
     "round": "Round 2",
     "pick": "Veronika Erjavec",
     "other": "Valeriya Strakhova",
-    "prob": 67.4,
+    "prob": 68.0,
     "winner": "Valeriya Strakhova",
     "correct": false
    },
@@ -467,7 +467,7 @@
     "round": "Round 2",
     "pick": "Lucia Bronzetti",
     "other": "Carole Monnet",
-    "prob": 54.2,
+    "prob": 54.6,
     "winner": "Lucia Bronzetti",
     "correct": true
    },
@@ -478,7 +478,7 @@
     "round": "Group Stage",
     "pick": "Ben Shelton",
     "other": "Rafael Jodar",
-    "prob": 69.3,
+    "prob": 64.8,
     "winner": "Ben Shelton",
     "correct": true
    },
@@ -489,7 +489,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Laura Samson",
-    "prob": 59.0,
+    "prob": 67.2,
     "winner": "Laura Samson",
     "correct": false
    },
@@ -500,7 +500,7 @@
     "round": "Group Stage",
     "pick": "Frances Tiafoe",
     "other": "Flavio Cobolli",
-    "prob": 62.9,
+    "prob": 64.3,
     "winner": "Frances Tiafoe",
     "correct": true
    },
@@ -511,7 +511,7 @@
     "round": "Round 2",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 53.8,
+    "prob": 52.2,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -522,7 +522,7 @@
     "round": "Round 2",
     "pick": "Rebeka Masarova",
     "other": "Polona Hercog",
-    "prob": 56.4,
+    "prob": 55.7,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -533,7 +533,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Sofia Costoulas",
-    "prob": 69.8,
+    "prob": 69.0,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -544,7 +544,7 @@
     "round": "Group Stage",
     "pick": "Carlos Alcaraz",
     "other": "Daniil Medvedev",
-    "prob": 75.8,
+    "prob": 77.3,
     "winner": "Carlos Alcaraz",
     "correct": true
    },
@@ -555,7 +555,7 @@
     "round": "Round 1",
     "pick": "Antonia Vergara Rivera",
     "other": "Fernanda Labrana",
-    "prob": 54.5,
+    "prob": 57.9,
     "winner": "Fernanda Labrana",
     "correct": false
    },
@@ -566,7 +566,7 @@
     "round": "Round 1",
     "pick": "Andrea Lazaro Garcia",
     "other": "Barbara Gatica",
-    "prob": 86.1,
+    "prob": 83.5,
     "winner": "Andrea Lazaro Garcia",
     "correct": true
    },
@@ -577,7 +577,7 @@
     "round": "Round 1",
     "pick": "Laura Samson",
     "other": "Despina Papamichail",
-    "prob": 59.8,
+    "prob": 62.7,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -588,7 +588,7 @@
     "round": "Group Stage",
     "pick": "Alexander Zverev",
     "other": "Ben Shelton",
-    "prob": 65.9,
+    "prob": 66.0,
     "winner": "Alexander Zverev",
     "correct": true
    },
@@ -599,7 +599,7 @@
     "round": "Round 1",
     "pick": "Veronika Erjavec",
     "other": "Maria Lourdes Carle",
-    "prob": 54.8,
+    "prob": 55.4,
     "winner": "Veronika Erjavec",
     "correct": true
    },
@@ -610,7 +610,7 @@
     "round": "Round 1",
     "pick": "Polona Hercog",
     "other": "Miriam Bulgaru",
-    "prob": 70.4,
+    "prob": 73.5,
     "winner": "Polona Hercog",
     "correct": true
    },
@@ -619,11 +619,11 @@
     "tour": "WTA",
     "event": "LP Open by IND",
     "round": "Round 1",
-    "pick": "Lucia Bronzetti",
-    "other": "Alicia Herrero Linana",
-    "prob": 57.1,
+    "pick": "Alicia Herrero Linana",
+    "other": "Lucia Bronzetti",
+    "prob": 52.4,
     "winner": "Lucia Bronzetti",
-    "correct": true
+    "correct": false
    },
    {
     "date": "2026-11-17T14:05Z",
@@ -632,7 +632,7 @@
     "round": "Round 1",
     "pick": "Darja Semenistaja",
     "other": "Irene Burillo",
-    "prob": 50.4,
+    "prob": 50.5,
     "winner": "Irene Burillo",
     "correct": false
    },
@@ -643,7 +643,7 @@
     "round": "Round 1",
     "pick": "Nadia Podoroska",
     "other": "Varvara Lepchenko",
-    "prob": 62.8,
+    "prob": 66.8,
     "winner": "Nadia Podoroska",
     "correct": true
    },
@@ -654,7 +654,7 @@
     "round": "Group Stage",
     "pick": "Arthur Fils",
     "other": "Rafael Jodar",
-    "prob": 64.7,
+    "prob": 60.0,
     "winner": "Arthur Fils",
     "correct": true
    },
@@ -665,7 +665,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Luisina Giovannini",
-    "prob": 62.2,
+    "prob": 67.8,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -676,7 +676,7 @@
     "round": "Round 1",
     "pick": "Valeriya Strakhova",
     "other": "Anastasia Tikhonova",
-    "prob": 54.5,
+    "prob": 62.4,
     "winner": "Valeriya Strakhova",
     "correct": true
    },
@@ -687,7 +687,7 @@
     "round": "Group Stage",
     "pick": "Daniil Medvedev",
     "other": "Flavio Cobolli",
-    "prob": 69.7,
+    "prob": 71.8,
     "winner": "Daniil Medvedev",
     "correct": true
    },
@@ -698,7 +698,7 @@
     "round": "Round 1",
     "pick": "Carole Monnet",
     "other": "Victoria Jimenez Kasintseva",
-    "prob": 57.5,
+    "prob": 53.4,
     "winner": "Carole Monnet",
     "correct": true
    },
@@ -709,7 +709,7 @@
     "round": "Round 1",
     "pick": "Leyre Romero Gormaz",
     "other": "Ipek Oz",
-    "prob": 84.6,
+    "prob": 81.8,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -718,11 +718,11 @@
     "tour": "WTA",
     "event": "LP Open by IND",
     "round": "Round 1",
-    "pick": "Guiomar Maristany Zuleta De Reales",
-    "other": "Martina Trevisan",
-    "prob": 58.0,
+    "pick": "Martina Trevisan",
+    "other": "Guiomar Maristany Zuleta De Reales",
+    "prob": 51.1,
     "winner": "Guiomar Maristany Zuleta De Reales",
-    "correct": true
+    "correct": false
    },
    {
     "date": "2026-11-16T15:50Z",
@@ -731,7 +731,7 @@
     "round": "Round 1",
     "pick": "Nuria Brancaccio",
     "other": "Sofia Costoulas",
-    "prob": 54.9,
+    "prob": 53.4,
     "winner": "Sofia Costoulas",
     "correct": false
    },
@@ -742,7 +742,7 @@
     "round": "Round 1",
     "pick": "Rebeka Masarova",
     "other": "Diletta Cherubini",
-    "prob": 73.8,
+    "prob": 76.5,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -753,7 +753,7 @@
     "round": "Round 1",
     "pick": "Katrina Scott",
     "other": "Anastasia Zolotareva",
-    "prob": 56.5,
+    "prob": 56.3,
     "winner": "Anastasia Zolotareva",
     "correct": false
    },
@@ -764,7 +764,7 @@
     "round": "Group Stage",
     "pick": "Carlos Alcaraz",
     "other": "Frances Tiafoe",
-    "prob": 84.0,
+    "prob": 84.4,
     "winner": "Carlos Alcaraz",
     "correct": true
    },
@@ -775,7 +775,7 @@
     "round": "Final",
     "pick": "Mirra Andreeva",
     "other": "Elina Svitolina",
-    "prob": 57.0,
+    "prob": 60.7,
     "winner": "Mirra Andreeva",
     "correct": true
    },
@@ -786,7 +786,7 @@
     "round": "Group Stage",
     "pick": "Ben Shelton",
     "other": "Arthur Fils",
-    "prob": 52.4,
+    "prob": 53.9,
     "winner": "Ben Shelton",
     "correct": true
    },
@@ -797,7 +797,7 @@
     "round": "Qualifying Final",
     "pick": "Zhibek Kulambayeva",
     "other": "Valeriya Strakhova",
-    "prob": 57.1,
+    "prob": 55.8,
     "winner": "Valeriya Strakhova",
     "correct": false
    },
@@ -808,7 +808,7 @@
     "round": "Qualifying Final",
     "pick": "Ariana Geerlings",
     "other": "Camila Rodero Contreras",
-    "prob": 81.6,
+    "prob": 83.0,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -819,7 +819,7 @@
     "round": "Qualifying Final",
     "pick": "Martina Trevisan",
     "other": "Samantha Alvarez",
-    "prob": 73.4,
+    "prob": 78.2,
     "winner": "Martina Trevisan",
     "correct": true
    },
@@ -830,7 +830,7 @@
     "round": "Qualifying Final",
     "pick": "Diletta Cherubini",
     "other": "Alexandra Osborne",
-    "prob": 71.2,
+    "prob": 76.7,
     "winner": "Diletta Cherubini",
     "correct": true
    },
@@ -841,7 +841,7 @@
     "round": "Group Stage",
     "pick": "Alexander Zverev",
     "other": "Rafael Jodar",
-    "prob": 77.8,
+    "prob": 75.2,
     "winner": "Alexander Zverev",
     "correct": true
    },
@@ -852,7 +852,7 @@
     "round": "Semifinal",
     "pick": "Elina Svitolina",
     "other": "Linda Noskova",
-    "prob": 51.8,
+    "prob": 54.4,
     "winner": "Elina Svitolina",
     "correct": true
    },
@@ -861,11 +861,11 @@
     "tour": "WTA",
     "event": "FAGE WTA Finals Indian Wells",
     "round": "Semifinal",
-    "pick": "Jessica Pegula",
-    "other": "Mirra Andreeva",
-    "prob": 51.9,
+    "pick": "Mirra Andreeva",
+    "other": "Jessica Pegula",
+    "prob": 53.8,
     "winner": "Mirra Andreeva",
-    "correct": false
+    "correct": true
    },
    {
     "date": "2026-11-14T17:10Z",
@@ -874,7 +874,7 @@
     "round": "Final",
     "pick": "Bianca Andreescu",
     "other": "Elizabeth Mandlik",
-    "prob": 78.4,
+    "prob": 78.0,
     "winner": "Bianca Andreescu",
     "correct": true
    },
@@ -885,7 +885,7 @@
     "round": "Final",
     "pick": "Taylor Fritz",
     "other": "Thiago Agustin Tirante",
-    "prob": 73.0,
+    "prob": 75.0,
     "winner": "Taylor Fritz",
     "correct": true
    },
@@ -896,7 +896,7 @@
     "round": "Group Stage",
     "pick": "Aryna Sabalenka",
     "other": "Elina Svitolina",
-    "prob": 70.9,
+    "prob": 74.2,
     "winner": "Elina Svitolina",
     "correct": false
    },
@@ -907,7 +907,7 @@
     "round": "Group Stage",
     "pick": "Mirra Andreeva",
     "other": "Diana Shnaider",
-    "prob": 63.7,
+    "prob": 68.5,
     "winner": "Mirra Andreeva",
     "correct": true
    },
@@ -918,7 +918,7 @@
     "round": "Semifinal",
     "pick": "Bianca Andreescu",
     "other": "Polona Hercog",
-    "prob": 78.1,
+    "prob": 79.4,
     "winner": "Bianca Andreescu",
     "correct": true
    },
@@ -929,7 +929,7 @@
     "round": "Semifinal",
     "pick": "Taylor Fritz",
     "other": "Lorenzo Musetti",
-    "prob": 52.5,
+    "prob": 53.8,
     "winner": "Taylor Fritz",
     "correct": true
    },
@@ -940,7 +940,7 @@
     "round": "Semifinal",
     "pick": "Laura Samson",
     "other": "Elizabeth Mandlik",
-    "prob": 54.3,
+    "prob": 50.5,
     "winner": "Elizabeth Mandlik",
     "correct": false
    },
@@ -951,7 +951,7 @@
     "round": "Semifinal",
     "pick": "Alejandro Tabilo",
     "other": "Thiago Agustin Tirante",
-    "prob": 58.0,
+    "prob": 59.2,
     "winner": "Thiago Agustin Tirante",
     "correct": false
    },
@@ -962,7 +962,7 @@
     "round": "Group Stage",
     "pick": "Jessica Pegula",
     "other": "Linda Noskova",
-    "prob": 57.1,
+    "prob": 59.0,
     "winner": "Jessica Pegula",
     "correct": true
    },
@@ -973,7 +973,7 @@
     "round": "Group Stage",
     "pick": "Coco Gauff",
     "other": "Marta Kostyuk",
-    "prob": 62.7,
+    "prob": 65.4,
     "winner": "Coco Gauff",
     "correct": true
    },
@@ -984,7 +984,7 @@
     "round": "Quarterfinal",
     "pick": "Lorenzo Musetti",
     "other": "Ugo Humbert",
-    "prob": 57.3,
+    "prob": 56.9,
     "winner": "Lorenzo Musetti",
     "correct": true
    },
@@ -995,7 +995,7 @@
     "round": "Quarterfinal",
     "pick": "Alice Tubello",
     "other": "Polona Hercog",
-    "prob": 68.9,
+    "prob": 74.6,
     "winner": "Polona Hercog",
     "correct": false
    },
@@ -1006,7 +1006,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Samson",
     "other": "Irene Burillo",
-    "prob": 54.5,
+    "prob": 60.1,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -1017,7 +1017,7 @@
     "round": "Quarterfinal",
     "pick": "Andrea Lazaro Garcia",
     "other": "Elizabeth Mandlik",
-    "prob": 63.9,
+    "prob": 59.4,
     "winner": "Elizabeth Mandlik",
     "correct": false
    },
@@ -1028,7 +1028,7 @@
     "round": "Quarterfinal",
     "pick": "Thiago Agustin Tirante",
     "other": "Aleksandr Shevchenko",
-    "prob": 56.6,
+    "prob": 55.6,
     "winner": "Thiago Agustin Tirante",
     "correct": true
    },
@@ -1039,7 +1039,7 @@
     "round": "Quarterfinal",
     "pick": "Alex Michelsen",
     "other": "Alejandro Tabilo",
-    "prob": 69.0,
+    "prob": 66.2,
     "winner": "Alejandro Tabilo",
     "correct": false
    },
@@ -1050,7 +1050,7 @@
     "round": "Group Stage",
     "pick": "Aryna Sabalenka",
     "other": "Mirra Andreeva",
-    "prob": 63.5,
+    "prob": 66.3,
     "winner": "Mirra Andreeva",
     "correct": false
    },
@@ -1061,7 +1061,7 @@
     "round": "Group Stage",
     "pick": "Karolina Muchova",
     "other": "Elina Svitolina",
-    "prob": 56.7,
+    "prob": 52.5,
     "winner": "Elina Svitolina",
     "correct": false
    },
@@ -1072,7 +1072,7 @@
     "round": "Round 2",
     "pick": "Holger Rune",
     "other": "Miomir Kecmanovic",
-    "prob": 75.1,
+    "prob": 74.6,
     "winner": "Holger Rune",
     "correct": true
    },
@@ -1083,7 +1083,7 @@
     "round": "Round 2",
     "pick": "Marina Bassols Ribera",
     "other": "Maria Lourdes Carle",
-    "prob": 60.9,
+    "prob": 61.1,
     "winner": "Marina Bassols Ribera",
     "correct": true
    },
@@ -1094,7 +1094,7 @@
     "round": "Round 2",
     "pick": "Bianca Andreescu",
     "other": "Laura Pigossi",
-    "prob": 86.7,
+    "prob": 91.5,
     "winner": "Bianca Andreescu",
     "correct": true
    },
@@ -1105,7 +1105,7 @@
     "round": "Round 2",
     "pick": "Julia Grabher",
     "other": "Irene Burillo",
-    "prob": 70.0,
+    "prob": 69.7,
     "winner": "Irene Burillo",
     "correct": false
    }
@@ -1114,120 +1114,136 @@
   "from": "2025-11-28",
   "to": "2026-11-28",
   "matches": 10088,
-  "accuracy": 65.4,
-  "elo_only_accuracy": 63.6,
-  "brier": 0.2138,
+  "accuracy": 66.3,
+  "elo_only_accuracy": 64.4,
+  "brier": 0.2116,
   "coin_flip_brier": 0.25,
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3710,
+    "matches": 3634,
     "predicted": 54.9,
-    "actual": 54.0
+    "actual": 55.3
    },
    {
     "range": "60-70%",
-    "matches": 3056,
-    "predicted": 64.8,
-    "actual": 64.5
+    "matches": 3074,
+    "predicted": 64.9,
+    "actual": 64.6
    },
    {
     "range": "70-80%",
-    "matches": 2092,
-    "predicted": 74.5,
-    "actual": 75.4
+    "matches": 2117,
+    "predicted": 74.6,
+    "actual": 75.7
    },
    {
     "range": "80-90%",
-    "matches": 1018,
-    "predicted": 84.3,
-    "actual": 83.6
+    "matches": 1031,
+    "predicted": 84.4,
+    "actual": 84.4
    },
    {
     "range": "90-100%",
-    "matches": 212,
+    "matches": 232,
     "predicted": 92.6,
-    "actual": 92.9
+    "actual": 93.5
    }
   ],
   "train_matches": 18296
  },
  "weights": [
   {
-   "factor": "Record in best-of-5",
-   "weight": -3.134
+   "factor": "Record in best-of-3",
+   "weight": -1.942
   },
   {
-   "factor": "Record in best-of-3",
-   "weight": -1.331
+   "factor": "Record in best-of-5",
+   "weight": -1.727
   },
   {
    "factor": "Grand Slam record",
-   "weight": 1.076
+   "weight": 1.058
   },
   {
    "factor": "Indoor record",
-   "weight": 0.819
+   "weight": 0.71
   },
   {
-   "factor": "Deciding-set record",
-   "weight": -0.764
-  },
-  {
-   "factor": "Form, last 10 matches",
-   "weight": -0.496
-  },
-  {
-   "factor": "Tiebreak record",
-   "weight": -0.439
+   "factor": "Games won vs expected, last 20",
+   "weight": 0.625
   },
   {
    "factor": "Overall strength (Elo)",
-   "weight": 0.435
+   "weight": 0.351
   },
   {
    "factor": "Days since last match (rust)",
-   "weight": -0.362
+   "weight": -0.342
   },
   {
-   "factor": "Head to head",
-   "weight": 0.35
-  },
-  {
-   "factor": "Past results at this tournament",
-   "weight": 0.228
+   "factor": "Form, last 10 matches",
+   "weight": -0.335
   },
   {
    "factor": "Plays well in wind",
-   "weight": -0.228
+   "weight": -0.302
+  },
+  {
+   "factor": "Past results at this tournament",
+   "weight": 0.269
+  },
+  {
+   "factor": "Share of games won, last 20",
+   "weight": -0.258
+  },
+  {
+   "factor": "Head to head",
+   "weight": 0.257
   },
   {
    "factor": "Tour experience",
-   "weight": 0.18
+   "weight": 0.166
   },
   {
-   "factor": "Strength on this surface",
-   "weight": 0.105
+   "factor": "Peak rating, recent",
+   "weight": 0.149
   },
   {
    "factor": "Sets played last 7 days (tiredness)",
-   "weight": 0.102
+   "weight": 0.132
+  },
+  {
+   "factor": "Rating gap after a layoff",
+   "weight": -0.129
+  },
+  {
+   "factor": "Strength on this surface",
+   "weight": 0.125
   },
   {
    "factor": "Plays well in heat",
-   "weight": 0.078
+   "weight": 0.1
+  },
+  {
+   "factor": "Tiebreak record",
+   "weight": -0.087
+  },
+  {
+   "factor": "Deciding-set record",
+   "weight": -0.079
   },
   {
    "factor": "Rising / falling, last 60 days",
-   "weight": 0.024
+   "weight": 0.028
   },
   {
    "factor": "Head to head on this surface",
-   "weight": -0.008
+   "weight": 0.025
   },
   {
    "factor": "Home crowd",
-   "weight": -0.005
+   "weight": 0.01
   }
  ],
  "matches": [
@@ -1248,16 +1264,16 @@
    "a": {
     "name": "Julia Riera",
     "country": "Argentina",
-    "elo": 1638,
-    "selo": 1669,
+    "elo": 1614,
+    "selo": 1667,
     "matches": 132,
     "form": "WLLWW"
    },
    "b": {
     "name": "Alicia Herrero Linana",
     "country": "Spain",
-    "elo": 1677,
-    "selo": 1583,
+    "elo": 1680,
+    "selo": 1605,
     "matches": 47,
     "form": "WLLWW"
    },
@@ -1265,38 +1281,38 @@
     1,
     0
    ],
-   "prob_a": 56.8,
+   "prob_a": 46.3,
    "confidence": "Toss-up",
    "why": [
     {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.18
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.23
     },
     {
-     "factor": "Overall strength (Elo)",
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.21
+    },
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.17
+    },
+    {
+     "factor": "Peak rating, recent",
      "favours": "b",
      "weight": 0.17
     },
     {
-     "factor": "Strength on this surface",
+     "factor": "Share of games won, last 20",
      "favours": "a",
-     "weight": 0.09
+     "weight": 0.14
     },
     {
      "factor": "Head to head",
      "favours": "a",
-     "weight": 0.09
-    },
-    {
-     "factor": "Tiebreak record",
-     "favours": "a",
      "weight": 0.06
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "b",
-     "weight": 0.05
     }
    ]
   }
