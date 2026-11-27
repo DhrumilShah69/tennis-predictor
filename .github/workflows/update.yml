@@ -24,5 +24,5 @@ jobs:
         run: |
           git config user.name "$AUTHOR_NAME"
           git config user.email "$AUTHOR_EMAIL"
-          git add index.html data.json
+          git add site/index.html data.json
           git diff --cached --quiet || { git commit -m "update predictions"; git push; }

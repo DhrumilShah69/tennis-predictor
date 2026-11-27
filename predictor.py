@@ -522,7 +522,8 @@ def write_dashboard(data):
     with open(os.path.join(ROOT, "dashboard_template.html"), encoding="utf-8") as f:
         tpl = f.read()
     blob = json.dumps(data).replace("</", "<\\/")  # can't break out of the <script> tag
-    out = os.path.join(ROOT, "index.html")
+    out = os.path.join(ROOT, "site", "index.html")  # only site/ is published (Cloudflare Pages / Vercel)
+    os.makedirs(os.path.dirname(out), exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
         f.write(tpl.replace("/*__DATA__*/null", blob))
     with open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8") as f:
