@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="refresh" content="1800">
+<title>Tennis win predictor</title>
+<style>
+  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --mute:#6b7280; --line:#e5e7eb; --a:#2563eb; --b:#e11d48; --ok:#16a34a; --warn:#d97706; }
+  * { box-sizing:border-box; }
+  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
+  header { padding:20px 24px 8px; max-width:1100px; margin:auto; }
+  h1 { margin:0 0 4px; font-size:22px; }
+  h2 { font-size:16px; margin:28px 0 10px; }
+  .mute { color:var(--mute); font-size:13px; }
+  main { max-width:1100px; margin:auto; padding:0 24px 40px; }
+  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin-top:14px; }
+  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
+  .stat b { display:block; font-size:22px; }
+  .bar-row { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; align-items:center; }
+  select, input { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:#fff; }
+  .match { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
+  .top { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:13px; color:var(--mute); }
+  .players { display:grid; grid-template-columns:1fr auto 1fr; gap:12px; align-items:center; margin:10px 0 6px; }
+  .pl { font-weight:600; font-size:16px; }
+  .pl small { display:block; font-weight:400; color:var(--mute); font-size:12px; }
+  .right { text-align:right; }
+  .pct { font-size:22px; font-weight:700; }
+  .prob { height:10px; border-radius:6px; background:var(--b); overflow:hidden; }
+  .prob span { display:block; height:100%; background:var(--a); }
+  .chip { display:inline-block; padding:2px 9px; border-radius:20px; font-size:12px; font-weight:600; }
+  .Strong { background:#dcfce7; color:#166534; } .Lean { background:#fef3c7; color:#92400e; }
+  .Toss-up { background:#e5e7eb; color:#374151; } .Low.data { background:#fee2e2; color:#991b1b; }
+  details { margin-top:8px; } summary { cursor:pointer; color:var(--a); font-size:13px; }
+  table { border-collapse:collapse; width:100%; font-size:13px; margin-top:8px; }
+  td, th { padding:5px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  th { color:var(--mute); font-weight:500; }
+  .why-a { color:var(--a); } .why-b { color:var(--b); }
+  .note { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:13px; margin-top:14px; }
+  .empty { background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:24px; text-align:center; color:var(--mute); }
+  .form i { font-style:normal; display:inline-block; width:16px; text-align:center; border-radius:3px; margin-right:1px; font-size:11px; color:#fff; }
+  .form .W { background:var(--ok); } .form .L { background:#9ca3af; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Tennis win predictor</h1>
+  <div class="mute" id="updated"></div>
+  <div class="stats" id="stats"></div>
+  <div class="note">Win chances only. No bet calls: being right 70% of the time still loses money once the bookmaker's margin is taken out, and real-money betting is illegal in India.</div>
+</header>
+<main>
+  <div class="bar-row">
+    <select id="tour"><option value="">All tours</option><option>ATP</option><option>WTA</option></select>
+    <select id="conf"><option value="">Any confidence</option><option>Strong</option><option>Lean</option><option>Toss-up</option><option>Low data</option></select>
+    <input id="q" placeholder="Search player or event">
+    <span class="mute" id="count"></span>
+  </div>
+  <div id="list"></div>
+
+  <h2>How accurate is it? (last 12 months, matches the model had not seen)</h2>
+  <div class="mute">If "Predicted" and "Actually won" are close, the percentages can be trusted.</div>
+  <table id="calib"></table>
+
+  <h2>What the model weighs (bigger = matters more)</h2>
+  <table id="weights"></table>
+</main>
+<script>
+const DATA = {"updated": "2026-11-27T20:28+00:00", "today": "2026-11-28", "backtest": {"from": "2025-11-28", "to": "2026-11-28", "matches": 10088, "accuracy": 65.4, "elo_only_accuracy": 63.6, "brier": 0.2138, "coin_flip_brier": 0.25, "buckets": [{"range": "50-60%", "matches": 3710, "predicted": 54.9, "actual": 54.0}, {"range": "60-70%", "matches": 3056, "predicted": 64.8, "actual": 64.5}, {"range": "70-80%", "matches": 2092, "predicted": 74.5, "actual": 75.4}, {"range": "80-90%", "matches": 1018, "predicted": 84.3, "actual": 83.6}, {"range": "90-100%", "matches": 212, "predicted": 92.6, "actual": 92.9}], "train_matches": 18296}, "weights": [{"factor": "Record in best-of-5", "weight": -3.134}, {"factor": "Record in best-of-3", "weight": -1.331}, {"factor": "Grand Slam record", "weight": 1.076}, {"factor": "Indoor record", "weight": 0.819}, {"factor": "Deciding-set record", "weight": -0.764}, {"factor": "Form, last 10 matches", "weight": -0.496}, {"factor": "Tiebreak record", "weight": -0.439}, {"factor": "Overall strength (Elo)", "weight": 0.435}, {"factor": "Days since last match (rust)", "weight": -0.362}, {"factor": "Head to head", "weight": 0.35}, {"factor": "Past results at this tournament", "weight": 0.228}, {"factor": "Plays well in wind", "weight": -0.228}, {"factor": "Tour experience", "weight": 0.18}, {"factor": "Strength on this surface", "weight": 0.105}, {"factor": "Sets played last 7 days (tiredness)", "weight": 0.102}, {"factor": "Plays well in heat", "weight": 0.078}, {"factor": "Rising / falling, last 60 days", "weight": 0.024}, {"factor": "Head to head on this surface", "weight": -0.008}, {"factor": "Home crowd", "weight": -0.005}], "matches": [{"date": "2026-11-27T21:00Z", "tour": "WTA", "event": "IEB+ Argentina Open", "round": "Quarterfinal", "surface": "clay", "best_of": 3, "city": "Buenos Aires", "court": "Cancha Central", "weather": {"temp": 29.5, "wind": 16.8, "rain": 0}, "a": {"name": "Julia Riera", "country": "Argentina", "elo": 1638, "selo": 1669, "matches": 132, "form": "WLLWW"}, "b": {"name": "Alicia Herrero Linana", "country": "Spain", "elo": 1677, "selo": 1583, "matches": 47, "form": "WLLWW"}, "h2h": [1, 0], "prob_a": 56.8, "confidence": "Toss-up", "why": [{"factor": "Tour experience", "favours": "a", "weight": 0.18}, {"factor": "Overall strength (Elo)", "favours": "b", "weight": 0.17}, {"factor": "Strength on this surface", "favours": "a", "weight": 0.09}, {"factor": "Head to head", "favours": "a", "weight": 0.09}, {"factor": "Tiebreak record", "favours": "a", "weight": 0.06}, {"factor": "Form, last 10 matches", "favours": "b", "weight": 0.05}]}], "history_matches": 37211};
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const fmtTime = iso => new Date(iso).toLocaleString(undefined, {weekday:"short", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"});
+const form = f => `<span class="form">${[...(f||"")].map(x => `<i class="${x}">${x}</i>`).join("")}</span>`;
+
+const bt = DATA.backtest;
+document.getElementById("updated").textContent =
+  `Updated ${fmtTime(DATA.updated)} · auto-refreshes every 30 min · ${DATA.history_matches.toLocaleString()} past matches since 2023 (ESPN)`;
+document.getElementById("stats").innerHTML = [
+  ["Picked the winner", bt.accuracy + "%", `${bt.matches.toLocaleString()} matches tested`],
+  ["Elo rating alone", bt.elo_only_accuracy + "%", "baseline to beat"],
+  ["Brier score", bt.brier, "lower is better, coin flip = 0.25"],
+  ["Upcoming matches", DATA.matches.length, "next 3 weeks on ESPN"],
+].map(([k, v, s]) => `<div class="stat"><span class="mute">${esc(k)}</span><b>${esc(v)}</b><span class="mute">${esc(s)}</span></div>`).join("");
+
+document.getElementById("calib").innerHTML = "<tr><th>Model confidence</th><th>Matches</th><th>Predicted</th><th>Actually won</th></tr>" +
+  bt.buckets.map(b => `<tr><td>${esc(b.range)}</td><td>${b.matches}</td><td>${b.predicted}%</td><td>${b.actual}%</td></tr>`).join("");
+document.getElementById("weights").innerHTML = "<tr><th>Factor</th><th>Weight</th></tr>" +
+  DATA.weights.map(w => `<tr><td>${esc(w.factor)}</td><td>${w.weight > 0 ? "+" : ""}${w.weight}</td></tr>`).join("");
+
+function card(m) {
+  const pa = m.prob_a, pb = +(100 - pa).toFixed(1);
+  const wx = m.weather ? ` · ${Math.round(m.weather.temp)}°C, wind ${Math.round(m.weather.wind)} km/h${m.weather.rain > 1 ? ", rain " + m.weather.rain + " mm" : ""}` : "";
+  const why = m.why.length ? m.why.map(w => `<tr><td>${esc(w.factor)}</td><td class="why-${w.favours}">${esc(w.favours === "a" ? m.a.name : m.b.name)}</td><td>${w.weight}</td></tr>`).join("")
+                           : `<tr><td colspan="3">No strong edges, ratings are close.</td></tr>`;
+  const row = (k, a, b) => `<tr><td>${esc(k)}</td><td>${a}</td><td>${b}</td></tr>`;
+  return `<div class="match">
+    <div class="top"><span>${esc(fmtTime(m.date))} · ${esc(m.tour)} · ${esc(m.event)} · ${esc(m.round)}</span>
+      <span>${esc(m.surface)} · best of ${m.best_of}${m.city ? " · " + esc(m.city) : ""}${esc(wx)}</span></div>
+    <div class="players">
+      <div class="pl">${esc(m.a.name)}<small>${esc(m.a.country)} · Elo ${m.a.elo}</small></div>
+      <div><span class="chip ${esc(m.confidence)}">${esc(m.confidence)}</span></div>
+      <div class="pl right">${esc(m.b.name)}<small>${esc(m.b.country)} · Elo ${m.b.elo}</small></div>
+    </div>
+    <div class="players" style="margin:0 0 4px"><span class="pct" style="color:var(--a)">${pa}%</span><span></span><span class="pct right" style="color:var(--b)">${pb}%</span></div>
+    <div class="prob"><span style="width:${pa}%"></span></div>
+    <details><summary>Why, and the numbers</summary>
+      <table><tr><th>Biggest reasons</th><th>Favours</th><th>Pull</th></tr>${why}</table>
+      <table><tr><th></th><th>${esc(m.a.name)}</th><th>${esc(m.b.name)}</th></tr>
+        ${row("Overall Elo", m.a.elo, m.b.elo)}
+        ${row("Elo on " + m.surface.split(" ")[0], m.a.selo, m.b.selo)}
+        ${row("Last 5 (newest right)", form(m.a.form), form(m.b.form))}
+        ${row("Head to head", m.h2h[0], m.h2h[1])}
+        ${row("Matches in data", m.a.matches, m.b.matches)}
+      </table></details>
+  </div>`;
+}
+
+function render() {
+  const t = tour.value, c = conf.value, q = document.getElementById("q").value.toLowerCase();
+  const rows = DATA.matches.filter(m => (!t || m.tour === t) && (!c || m.confidence === c) &&
+    (!q || (m.a.name + m.b.name + m.event).toLowerCase().includes(q)));
+  document.getElementById("count").textContent = `${rows.length} matches`;
+  document.getElementById("list").innerHTML = rows.length ? rows.map(card).join("") :
+    `<div class="empty">No ATP or WTA singles matches with both players known in the next 3 weeks.<br>The tour is in its off-season (late Nov to late Dec). Matches appear here as soon as ESPN publishes the draw.</div>`;
+}
+["tour", "conf", "q"].forEach(id => document.getElementById(id).addEventListener("input", render));
+render();
+</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+name: update predictions
+on:
+  schedule:
+    - cron: "17 */6 * * *"   # every 6 hours (GitHub may start it a few minutes late)
+  workflow_dispatch:          # "Run workflow" button for a manual refresh
+permissions:
+  contents: write
+concurrency: update
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python predictor.py
+      - name: commit if changed (Vercel redeploys on push)
+        env:
+          AUTHOR_NAME: ${{ vars.AUTHOR_NAME }}
+          AUTHOR_EMAIL: ${{ vars.AUTHOR_EMAIL }}
+        run: |
+          git config user.name "$AUTHOR_NAME"
+          git config user.email "$AUTHOR_EMAIL"
+          git add index.html data.json
+          git diff --cached --quiet || { git commit -m "update predictions"; git push; }
