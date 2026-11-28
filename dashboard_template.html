@@ -211,11 +211,12 @@
   <section data-panel="model" hidden>
     <div class="panel"><h2>What moves a prediction</h2>
       <div class="sub">Learned by the computer from every match since 2024, not set by hand. Bar = learned weight × how much that factor usually differs between two players, so sizes compare fairly. Right (blue) = being ahead on it raises the win chance. Left (orange) = the model leans against it, usually because it overlaps with a bigger factor (for example best-of-3 record vs overall rating) and is correcting it.</div>
-      <div id="cWeights" style="margin-top:10px"></div></div>
+      <div class="filters"><div class="seg" id="wTour"></div></div>
+      <div id="cWeights" style="margin-top:6px"></div></div>
     <div class="panel prose"><h2>How it works</h2>
-      <p><b>Data.</b> Every ATP and WTA tour-level and Grand Slam singles result since 2023 from ESPN, daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
+      <p><b>Data.</b> ATP and WTA tour-level and Grand Slam singles results from ESPN: men since 2014 (about 40,000 matches), women since 2023, daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
       <p><b>Ratings.</b> Each player has an Elo rating overall and per surface. Beating a stronger player, or winning by a big score, moves it more. New players move faster.</p>
-      <p><b>Model.</b> 24 factors per match feed a logistic regression. It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
+      <p><b>Model.</b> 24 factors per match feed a logistic regression: one for men (trained on 2015 onward, a match two years older counts half, so the Federer and Nadal era weighs less) and one for women. It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
       <p id="oddsStatus"></p>
       <p><b>Honest ceiling.</b> Published studies get about 66% to 70% from this kind of data; betting markets get about 72%. Going higher needs serve and return stats or odds history.</p>
     </div>
@@ -332,14 +333,14 @@ $("tiles").innerHTML = [
   ["Last 100 matches", bt.last100_correct + " / 100", "picked correctly"],
   ["Coming up", DATA.matches.length + " matches", `${(DATA.events || []).length} tournaments in the next 10 weeks`],
 ].map(([k, v, s]) => `<div class="tile"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="s">${esc(s)}</div></div>`).join("");
-$("updated").textContent = `Updated ${fmtTime(DATA.updated)} · refreshes every 6 hours · built from ${DATA.history_matches.toLocaleString()} matches since 2023`;
+$("updated").textContent = `Updated ${fmtTime(DATA.updated)} · refreshes every 6 hours · built from ${DATA.history_matches.toLocaleString()} matches (men since 2014, women since 2023)`;
 
 /* ---------- controls ---------- */
 function seg(el, opts, val, onChange) {
   el.innerHTML = opts.map(([v, l]) => `<button aria-pressed="${v === val}" data-v="${esc(v)}">${esc(l)}</button>`).join("");
   el.querySelectorAll("button").forEach(b => b.onclick = () => { el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); onChange(b.dataset.v); });
 }
-const state = {tour: "", tour2: "", rkTour: "ATP", rkSurf: "elo", open: new Set(), rkOpen: null};
+const state = {tour: "", tour2: "", rkTour: "ATP", rkSurf: "elo", wTour: "ATP", open: new Set(), rkOpen: null};
 const TOUR_OPTS = [["", "All"], ["ATP", "ATP"], ["WTA", "WTA"], ["SLAM", "Grand Slams"]];
 const tourOk = (x, t) => !t || (t === "SLAM" ? x.slam : x.tour === t);
 const last = name => name.split(" ").slice(-1)[0];
@@ -450,6 +451,7 @@ function renderRankings() {
 seg($("rkTour"), [["ATP", "ATP"], ["WTA", "WTA"]], "ATP", v => { state.rkTour = v; state.rkOpen = null; renderRankings(); });
 seg($("rkSurf"), SURF, "elo", v => { state.rkSurf = v; renderRankings(); });
 $("q3").addEventListener("input", renderRankings);
+seg($("wTour"), [["ATP", "Men's model"], ["WTA", "Women's model"]], "ATP", v => { state.wTour = v; drawAll(); });
 
 /* ---------- accuracy ---------- */
 function renderLast100() {
@@ -479,7 +481,8 @@ function drawAll() {
     hBars($("cBuckets"), bt.buckets.map(b => ({label: b.range + " sure", v: b.actual, n: b.matches, p: b.predicted})), {min: 40, max: 100, fmt: v => v + "%",
       tipf: r => `<b>${esc(r.label)}</b><br>Won ${r.v}% (model said ${r.p}%)<br>${r.n.toLocaleString()} matches`});
   }
-  if (vis("model")) hBars($("cWeights"), DATA.weights.map(w => ({label: w.factor, v: w.weight})), {diverge: true,
+  const W = Array.isArray(DATA.weights) ? DATA.weights : (DATA.weights[state.wTour] || []);
+  if (vis("model")) hBars($("cWeights"), W.map(w => ({label: w.factor, v: w.weight})), {diverge: true,
     color: r => r.v >= 0 ? css("--a") : css("--b"), fmt: v => (v > 0 ? "+" : "") + v,
     tipf: r => `<b>${esc(r.label)}</b><br>${r.v >= 0 ? "Being ahead on this raises the win chance" : "Model leans against this (corrects overlap with a bigger factor)"}<br>Strength ${Math.abs(r.v)}`});
 }

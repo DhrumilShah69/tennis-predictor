@@ -3,7 +3,7 @@
 Run:  python predictor.py            (fetch new data, retrain, rebuild dashboard)
       python predictor.py --selftest (asserts on the feature engine, no network)
 """
-import json, math, os, sys, time, html, statistics, unicodedata
+import json, math, os, sys, time, html, statistics, unicodedata, zlib
 from collections import defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -16,6 +16,11 @@ from sklearn.linear_model import LogisticRegression
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(ROOT, "cache")
 START = date(2023, 1, 1)
+OLD_ATP = os.path.join(ROOT, "cache_old", "espn", "atp")  # ESPN men's results 2014-2022, frozen (fetch_old.py)
+MEN_FROM, MEN_HALF_LIFE = "2015-01-01", 730  # men's model: trains on 2015+, a match 2 years older counts half
+WOMEN_ONLY = True                            # True = women's model trains on women's matches only
+SPLIT_MEN = True                             # False = the old single model (for comparisons)
+ALL_FROM = "2024-01-01"                      # women's model: unchanged (both tours since 2024, equal weight)
 AHEAD = 70  # days of schedule to look ahead (tournament list); matchups only exist once draws are out
 TOURS = {"atp": "Men's Singles", "wta": "Women's Singles"}
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/scoreboard?dates={d}"
@@ -180,6 +185,16 @@ def fetch_events(today):
                 for ev in (data or {}).get("events", []):
                     events[(tour, ev["id"])] = (tour, ev)  # later day overwrites -> newest
     return list(events.values())
+
+
+def load_old_atp():
+    """Men's results 2014-2022 (28 Nov round 8: ~24k more matches = better men's ratings and model)."""
+    out = {}
+    for fn in sorted(os.listdir(OLD_ATP)) if os.path.isdir(OLD_ATP) else []:
+        with open(os.path.join(OLD_ATP, fn), encoding="utf-8") as f:
+            for e in json.load(f).get("events", []):
+                out[e["id"]] = ("atp", e)  # each event sits in several day files: keep the newest copy once
+    return list(out.values())
 
 
 def parse_matches(events):
@@ -568,9 +583,12 @@ def build(today):
     print("1/5 fetching ESPN results + schedule ...")
     events = fetch_events(today)
     done, upcoming = parse_matches(events)
-    print(f"    {len(done)} finished singles matches, {len(upcoming)} upcoming")
+    old, _ = parse_matches(load_old_atp())
+    ids = {(m["tour"], m["id"]) for m in done}
+    done = sorted([m for m in old if (m["tour"], m["id"]) not in ids] + done, key=lambda m: m["date"])
+    print(f"    {len(done)} finished singles matches ({sum(m['tour'] == 'atp' for m in done)} men's), {len(upcoming)} upcoming")
     print("2/5 weather ...")
-    cities = {m["city"] for m in done + upcoming if m["city"] and not m["indoor"]}
+    cities = {m["city"] for m in done + upcoming if m["city"] and not m["indoor"] and m["date"] >= START.isoformat()}
     wx = weather_table(cities, today)
     print(f"    {len(cities)} cities, {len(wx)} city-days")
     bios = fetch_bios(done + upcoming)
@@ -579,13 +597,12 @@ def build(today):
     print("3/5 features (walking every match in date order) ...")
     eng = Engine(bios)
     X, y, meta = [], [], []
-    rng = np.random.default_rng(7)
     seen = {}  # (tour, id) -> (name, country, last match date)
     for m in done:
         when, w = when_of(m), wx_of(m, wx)
         a, b = m["p"][0]["id"], m["p"][1]["id"]
-        if rng.random() < 0.5:
-            a, b = b, a  # random side so the model can't learn "player 1 wins"
+        if zlib.crc32(m["id"].encode()) % 2:
+            a, b = b, a  # random-looking but fixed side per match, so runs stay comparable
         X.append(eng.features(m, a, b, w, when))
         y.append(int(m["p"][0]["winner"] == (m["p"][0]["id"] == a)))
         meta.append((m["date"], eng.pl[a].n, eng.pl[b].n, m["tour"], m, a))
@@ -595,12 +612,33 @@ def build(today):
     X, y = np.array(X), np.array(y)
 
     print("4/5 train + backtest ...")
-    burn = [d >= "2024-01-01" for d, *_ in meta]  # first year only warms up the ratings
+    dates = np.array([d for d, *_ in meta]); tours = np.array([t for _, _, _, t, _, _ in meta])
+    days = np.array([when_of(m).timestamp() / 86400 for *_, m, _ in meta])
     cut = (today - timedelta(days=365)).isoformat()
-    tr = np.array([b and d < cut for b, (d, *_) in zip(burn, meta)])
-    te = np.array([d >= cut for d, *_ in meta])
-    model = LogisticRegression(C=1.0, max_iter=2000, fit_intercept=False).fit(X[tr], y[tr])
-    p = model.predict_proba(X[te])[:, 1]
+    te = dates >= cut
+
+    def rows(tour, before):
+        """Training rows + weights for one tour's model, using only matches before `before`."""
+        if tour == "atp" and SPLIT_MEN:
+            r = (tours == "atp") & (dates >= MEN_FROM) & (dates < before)
+            return r, 0.5 ** ((days[r].max() - days[r]) / MEN_HALF_LIFE)
+        r = (dates >= ALL_FROM) & (dates < before)
+        if tour == "wta" and WOMEN_ONLY:
+            r &= tours == "wta"
+        return r, None
+
+    def fit_models(before):
+        out = {}
+        for t in TOURS:
+            r, w = rows(t, before)
+            out[t] = LogisticRegression(C=1.0, max_iter=2000, fit_intercept=False).fit(X[r], y[r], sample_weight=w)
+        return out, sum(int(rows(t, before)[0].sum()) for t in TOURS)
+
+    models, n_tr = fit_models(cut)
+    p = np.zeros(int(te.sum()))
+    for t in TOURS:
+        sel = tours[te] == t
+        p[sel] = models[t].predict_proba(X[te][sel])[:, 1]
     elo_only = 1 / (1 + 10 ** (-X[te][:, 0] / 4))
     yt = y[te]
 
@@ -635,7 +673,8 @@ def build(today):
     backtest = {"high": high, "last100": last, "last100_correct": sum(x["correct"] for x in last), "from": cut[:10], "to": today.isoformat(), "matches": int(te.sum()),
                 "accuracy": round(acc(p) * 100, 1), "elo_only_accuracy": round(acc(elo_only) * 100, 1),
                 "brier": round(brier(p), 4), "coin_flip_brier": 0.25, "buckets": buckets,
-                "train_matches": int(tr.sum()), "monthly": [], "splits": []}
+                "logloss": round(float(np.mean(-(yt * np.log(p) + (1 - yt) * np.log(1 - p)))), 4),
+                "train_matches": n_tr, "monthly": [], "splits": []}
     # charts: accuracy per month and per tour / surface on the test year
     ti = np.flatnonzero(te)
     hit, ehit = (p > 0.5) == yt, (elo_only > 0.5) == yt
@@ -647,7 +686,8 @@ def build(today):
         groups[("surface", m["surface"] + (" indoor" if m["indoor"] else ""))].append(j)
         groups[("level", "Grand Slam" if m["slam"] else "Other events")].append(j)
     for (kind, key), js in sorted(groups.items()):
-        row = {"key": key, "n": len(js), "acc": round(float(hit[js].mean()) * 100, 1), "elo": round(float(ehit[js].mean()) * 100, 1)}
+        row = {"key": key, "n": len(js), "acc": round(float(hit[js].mean()) * 100, 1), "elo": round(float(ehit[js].mean()) * 100, 1),
+               "ll": round(float(np.mean(-(yt[js] * np.log(p[js]) + (1 - yt[js]) * np.log(1 - p[js])))), 4)}
         if kind == "month":
             backtest["monthly"].append(row)
         elif len(js) >= 50:
@@ -655,11 +695,11 @@ def build(today):
     print(f"    backtest {backtest['matches']} matches: model {backtest['accuracy']}%, Elo alone {backtest['elo_only_accuracy']}%")
 
     # refit on everything for live predictions
-    final = LogisticRegression(C=1.0, max_iter=2000, fit_intercept=False).fit(X[np.array(burn)], y[np.array(burn)])
-    final, model_status = choose_model(final, backtest, int(np.sum(burn)))
+    final, n_all = fit_models("9999")
+    final, model_status = choose_model(final, backtest, n_all)
     print("    model:", model_status["action"], "-", model_status["reason"])
-    coefs = dict(zip(Engine.FEATURES, final.coef_[0]))
-    spread = dict(zip(Engine.FEATURES, X[np.array(burn)].std(0)))  # factors sit on different scales
+    coefs = {t: dict(zip(Engine.FEATURES, final[t].coef_[0])) for t in TOURS}
+    spread = {t: dict(zip(Engine.FEATURES, X[rows(t, "9999")[0]].std(0))) for t in TOURS}  # factors sit on different scales
 
     print("5/5 predicting upcoming ...")
     preds = []
@@ -667,8 +707,9 @@ def build(today):
         when, w = when_of(m), wx_of(m, wx)
         a, b = m["p"][0]["id"], m["p"][1]["id"]
         f = eng.features(m, a, b, w, when)
-        pa = float(final.predict_proba([f])[0, 1])
-        contrib = sorted(((LABELS[k], coefs[k] * v) for k, v in zip(Engine.FEATURES, f) if abs(coefs[k] * v) > 0.02),
+        pa = float(final[m["tour"]].predict_proba([f])[0, 1])
+        cf = coefs[m["tour"]]
+        contrib = sorted(((LABELS[k], cf[k] * v) for k, v in zip(Engine.FEATURES, f) if abs(cf[k] * v) > 0.02),
                          key=lambda x: -abs(x[1]))
         A, B = eng.pl[a], eng.pl[b]
         preds.append({
@@ -683,7 +724,7 @@ def build(today):
             "h2h": eng.h2h[tuple(sorted((a, b)))][::1 if a < b else -1],  # [wins a, wins b]
             "prob_a": round(pa * 100, 1), "confidence": confidence(pa, A.n, B.n),
             "why": [{"factor": k, "favours": "a" if v > 0 else "b", "weight": round(abs(v), 2)} for k, v in contrib[:6]],
-            "contrib": {k: round(float(coefs[k] * v), 3) for k, v in zip(Engine.FEATURES, f) if abs(coefs[k] * v) > 0.02},
+            "contrib": {k: round(float(cf[k] * v), 3) for k, v in zip(Engine.FEATURES, f) if abs(cf[k] * v) > 0.02},
         })
 
     odds, odds_status = fetch_odds()
@@ -699,7 +740,8 @@ def build(today):
     coming = upcoming_events(events, eng, seen, preds, today, bios)
     rankings = player_rankings(eng, seen, bios, today)
     # weight x typical spread of the factor = how much it actually moves a prediction (comparable across factors)
-    weights = sorted(({"factor": LABELS[k], "weight": round(float(v * spread[k]), 3)} for k, v in coefs.items()), key=lambda x: -abs(x["weight"]))
+    weights = {t.upper(): sorted(({"factor": LABELS[k], "weight": round(float(v * spread[t][k]), 3)} for k, v in coefs[t].items()),
+                                 key=lambda x: -abs(x["weight"])) for t in TOURS}
     return {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "today": today.isoformat(),
             "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "odds": odds_status, "learning": learning, "history_matches": len(done)}
 
@@ -722,22 +764,29 @@ def save_json(path, obj):
         json.dump(obj, f, indent=1)
 
 
-def choose_model(candidate, backtest, n_train, path=MODEL):
-    """Safety check: keep the old model if the newly trained one scores clearly worse on the 12-month backtest
-    (e.g. an ESPN data glitch). New factors or first run -> new model. Returns (model, status)."""
+MODEL_VERSION = 2  # 2 = separate men's (2015+, time-weighted) and women's models
+
+
+def choose_model(candidates, backtest, n_train, path=MODEL):
+    """Safety check: keep the old models if the newly trained ones score clearly worse on the 12-month backtest
+    (e.g. an ESPN data glitch). New factors / new setup / first run -> new models. candidates = {tour: model}."""
     champ = load_json(path, None)
-    new = {"features": Engine.FEATURES, "coef": [round(float(c), 6) for c in candidate.coef_[0]],
-           "intercept": round(float(candidate.intercept_[0]), 6), "trained_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+    new = {"version": MODEL_VERSION, "features": Engine.FEATURES,
+           "models": {t: {"coef": [round(float(c), 6) for c in m.coef_[0]], "intercept": round(float(m.intercept_[0]), 6)}
+                      for t, m in candidates.items()},
+           "trained_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
            "accuracy": backtest["accuracy"], "brier": backtest["brier"], "train_matches": n_train}
-    if champ and champ.get("features") == Engine.FEATURES and (
-            backtest["brier"] > champ["brier"] + GATE_BRIER or backtest["accuracy"] < champ["accuracy"] - GATE_ACC):
-        candidate.coef_ = np.array([champ["coef"]])
-        candidate.intercept_ = np.array([champ["intercept"]])
-        return candidate, {"action": "kept", "reason": f"retrained model scored worse ({backtest['accuracy']}% / Brier {backtest['brier']} vs "
-                                                      f"{champ['accuracy']}% / {champ['brier']})", **{k: champ[k] for k in ("trained_at", "accuracy", "brier")}}
+    same = bool(champ) and champ.get("version") == MODEL_VERSION and champ.get("features") == Engine.FEATURES \
+        and set(champ["models"]) == set(candidates)
+    if same and (backtest["brier"] > champ["brier"] + GATE_BRIER or backtest["accuracy"] < champ["accuracy"] - GATE_ACC):
+        for t, m in candidates.items():
+            m.coef_ = np.array([champ["models"][t]["coef"]])
+            m.intercept_ = np.array([champ["models"][t]["intercept"]])
+        return candidates, {"action": "kept", "reason": f"retrained model scored worse ({backtest['accuracy']}% / Brier {backtest['brier']} vs "
+                                                       f"{champ['accuracy']}% / {champ['brier']})", **{k: champ[k] for k in ("trained_at", "accuracy", "brier")}}
     save_json(path, new)
-    return candidate, {"action": "updated", "reason": "first model" if not champ else "new factors" if champ.get("features") != Engine.FEATURES
-                       else "passed the safety check", **{k: new[k] for k in ("trained_at", "accuracy", "brier")}}
+    return candidates, {"action": "updated", "reason": "first model" if not champ else "new setup" if not same
+                        else "passed the safety check", **{k: new[k] for k in ("trained_at", "accuracy", "brier")}}
 
 
 def update_ledger(preds, done, model_tag, path=LEDGER):
@@ -940,12 +989,13 @@ def selftest():
     assert rv["graded"] == 1 and rv["correct"] == 0 and rv["misses"][0]["pick"] == "B" and rv["misses"][0]["prob"] == 60.0
     assert {r["factor"]: r["held"] for r in rv["reasons"]}[LABELS["elo"]] == 100.0  # elo favoured A, A won
     lr = LogisticRegression().fit(np.random.default_rng(0).normal(size=(40, len(Engine.FEATURES))), [0, 1] * 20)
-    _, st = choose_model(lr, {"accuracy": 66.0, "brier": 0.21}, 40, mp)
+    _, st = choose_model({"atp": lr, "wta": lr}, {"accuracy": 66.0, "brier": 0.21}, 40, mp)
     assert st["action"] == "updated"
     lr2 = LogisticRegression().fit(np.random.default_rng(1).normal(size=(40, len(Engine.FEATURES))), [0, 1] * 20)
-    m2, st = choose_model(lr2, {"accuracy": 60.0, "brier": 0.25}, 40, mp)
-    assert st["action"] == "kept" and np.allclose(m2.coef_[0], lr.coef_[0], atol=1e-5), "worse model must not replace champion"
-    _, st = choose_model(lr2, {"accuracy": 65.5, "brier": 0.211}, 40, mp)
+    m2, st = choose_model({"atp": lr2, "wta": lr2}, {"accuracy": 60.0, "brier": 0.25}, 40, mp)
+    assert st["action"] == "kept" and np.allclose(m2["atp"].coef_[0], lr.coef_[0], atol=1e-5), "worse model must not replace champion"
+    lr3 = LogisticRegression().fit(np.random.default_rng(1).normal(size=(40, len(Engine.FEATURES))), [0, 1] * 20)
+    _, st = choose_model({"atp": lr3, "wta": lr3}, {"accuracy": 65.5, "brier": 0.211}, 40, mp)
     assert st["action"] == "updated", "small wobble is allowed"
     print("selftest ok")
 

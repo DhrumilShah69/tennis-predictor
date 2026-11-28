@@ -22,3 +22,7 @@
   * Symmetry rule: intercept made P(A,B) != 1-P(B,A) by up to 0.27 pts -> fit_intercept=False.
   * After fixes: backtest 66.3 -> 66.6%, Brier 0.2107 -> 0.2103.
 - Phase 0: Vargas 2026 preprint (preprints.org 202605.2002, 133,138 ATP): Elo 65.87, best ML 66.30, hybrid 67.52; full text 403 to bots, method unread. Sackmann data: CC BY-NC-SA mirror (HF Aneeshers/tennis-sackmann-archive), ends 2024 -> no current serve/return stats.
+- 28 Nov round 8 (exp8.py): men's data 15,380 -> 39,694 (ESPN ATP 2014-2022 in cache_old/, pre-2022 is mostly main draw only).
+  Replay Jul 2024-Nov 2026 (9,084 men's, log loss, tournament-clustered CI): ratings from 2019 +2.9e-3 BETTER; ratings from 2014 +2.7e-3 BETTER (acc 65.0 -> 65.4);
+  ratings 2014 + train 2015+ +4.8e-3; + 2y half-life +4.4e-3; ratings 2014 + MEN-ONLY train 2015+ 2y half-life +6.4e-3 [+3.5,+9.5] BEST (80%+ 82.5 -> 85.0).
+  Last-12-months holdout (3,757): all directionally better, none significant; men-only decay +2.6e-3 [-2.9,+7.9]; ratings-2014 warm-up acc 65.1 -> 66.0.
