@@ -1,0 +1,51 @@
+{
+ "186841": {
+  "date": "2026-11-28T15:00Z",
+  "tour": "WTA",
+  "event": "IEB+ Argentina Open",
+  "round": "Semifinal",
+  "surface": "clay",
+  "a": "Varvara Lepchenko",
+  "b": "Guiomar Maristany Zuleta De Reales",
+  "prob_a": 33.3,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.578,
+   "surface_elo": -0.113,
+   "form_last10": 0.115,
+   "best_of_3_skill": 0.151,
+   "fatigue_7d": -0.063,
+   "experience": 0.161,
+   "games_share": 0.211,
+   "games_share_vs_expected": -0.127,
+   "peak_elo": -0.173,
+   "age": -0.282
+  },
+  "made_at": "2026-11-28T07:20+00:00",
+  "model": "2026-11-28T07:20+00:00"
+ },
+ "186842": {
+  "date": "2026-11-28T17:00Z",
+  "tour": "WTA",
+  "event": "IEB+ Argentina Open",
+  "round": "Semifinal",
+  "surface": "clay",
+  "a": "Julia Riera",
+  "b": "Veronika Erjavec",
+  "prob_a": 61.3,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.205,
+   "surface_elo": 0.193,
+   "form_last10": -0.153,
+   "fatigue_7d": 0.063,
+   "rust": 0.021,
+   "games_share": -0.135,
+   "games_share_vs_expected": 0.256,
+   "peak_elo": -0.044,
+   "age": 0.053
+  },
+  "made_at": "2026-11-28T07:20+00:00",
+  "model": "2026-11-28T07:20+00:00"
+ }
+}

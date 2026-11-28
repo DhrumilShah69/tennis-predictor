@@ -187,6 +187,9 @@
   </section>
 
   <section data-panel="accuracy" hidden>
+    <div class="panel" id="live"><h2>Live track record: predictions locked before each match</h2>
+      <div class="sub">Every prediction is saved before the match starts and marked right or wrong when the result comes in. This is the honest scorecard; the charts below replay past seasons.</div>
+      <div id="liveBody"></div></div>
     <div class="grid2">
       <div class="panel"><h2>Accuracy by month</h2><div class="sub">Share of matches the pick won. Each month was predicted only from earlier results. Dashed line = coin flip.</div>
         <div class="legend"><span><i style="background:var(--a)"></i>This model</span><span><i style="background:var(--b)"></i>Elo rating alone</span></div>
@@ -465,6 +468,7 @@ function drawAll() {
   if (vis("matches")) renderMatches();
   if (vis("rankings")) renderRankings();
   if (vis("accuracy")) {
+    renderLive();
     const mo = (bt.monthly || []).filter(r => r.n >= 50), mf = i => new Date(mo[i].key + "-15").toLocaleDateString(undefined, {month: "short", year: "2-digit"});
     if (mo.length) lineChart($("cMonthly"), [
       {name: "This model", color: css("--a"), pts: mo.map(r => r.acc), extra: i => ` (${mo[i].n.toLocaleString()} matches)`},
@@ -478,6 +482,38 @@ function drawAll() {
   if (vis("model")) hBars($("cWeights"), DATA.weights.map(w => ({label: w.factor, v: w.weight})), {diverge: true,
     color: r => r.v >= 0 ? css("--a") : css("--b"), fmt: v => (v > 0 ? "+" : "") + v,
     tipf: r => `<b>${esc(r.label)}</b><br>${r.v >= 0 ? "Being ahead on this raises the win chance" : "Model leans against this (corrects overlap with a bigger factor)"}<br>Strength ${Math.abs(r.v)}`});
+}
+
+/* ---------- learning loop ---------- */
+function renderLive() {
+  const L = DATA.learning || {graded: 0, waiting: 0}, M = L.model || {};
+  const modelLine = M.action ? `<div class="note" style="margin-top:10px;border-left-color:${M.action === "kept" ? "var(--bad)" : "var(--good)"}">
+    <b>Model ${M.action === "kept" ? "kept (safety check)" : "retrained"}</b> on ${esc(fmtTime(M.trained_at))}: ${esc(M.reason)}. Backtest ${M.accuracy}% · Brier ${M.brier}.
+    The model retrains on every finished match each run, and a new version only goes live if it is not clearly worse.</div>` : "";
+  if (!L.graded) {
+    $("liveBody").innerHTML = `<div class="empty" style="margin-top:10px">${L.waiting} prediction${L.waiting === 1 ? "" : "s"} locked, waiting for results. The first marks appear as soon as those matches finish.</div>` + modelLine;
+    return;
+  }
+  const early = L.graded < 30 ? `<div class="sub" style="margin-top:6px">Early days: with under 30 results, a few upsets swing these numbers a lot.</div>` : "";
+  const tile = (k, v, s) => `<div class="tile"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="s">${esc(s)}</div></div>`;
+  $("liveBody").innerHTML = `<div class="tiles">${tile("Right", `${L.correct} / ${L.graded}`, `${L.accuracy}% of locked picks`)}
+      ${tile("Expected", L.expected, "right picks if the % were exact")}
+      ${tile("Waiting", L.waiting, "locked, match not finished")}</div>${early}
+    <div class="grid2">
+      <div><h3 style="font-size:13px;margin:14px 0 4px">Which reasons hold up</h3><div class="sub">When this factor favoured a player (by a clear margin), how often that player won.</div><div id="cHold"></div></div>
+      <div><h3 style="font-size:13px;margin:14px 0 4px">Right % by main reason</h3><div class="sub">Grouped by the biggest reason behind each pick.</div><div id="cMain"></div></div>
+    </div>
+    <h3 style="font-size:13px;margin:16px 0 4px">Recent misses and why</h3>
+    ${L.misses.length ? `<div class="scroll"><table><thead><tr><th class="hm">Date</th><th>Picked</th><th class="n">Chance</th><th>Winner</th><th class="hm">Top reasons</th></tr></thead><tbody>` +
+      L.misses.map(x => `<tr><td class="hm">${esc(shortDay(x.date))}</td><td>${esc(x.pick)}<br><span class="sub">${esc(x.event)} · ${esc(x.round)}</span>
+          <span class="sm"><br>${x.reasons.map(r => `<span class="chip" style="margin:2px 2px 0 0">${r.for_pick ? "→ pick" : "→ winner"}: ${esc(r.factor)}</span>`).join("")}</span></td><td class="n">${x.prob}%</td>
+        <td>${esc(x.winner)}<br><span class="sub">${esc(x.score)}</span></td>
+        <td class="hm">${x.reasons.map(r => `<span class="chip" style="margin:1px">${r.for_pick ? "→ pick" : "→ winner"}: ${esc(r.factor)}</span>`).join(" ")}</td></tr>`).join("") + `</tbody></table></div>`
+      : `<div class="sub">No misses yet.</div>`}` + modelLine;
+  hBars($("cHold"), L.reasons.slice(0, 10).map(r => ({label: r.factor, v: r.held, n: r.n})), {min: 0, max: 100, fmt: v => v + "%",
+    color: r => r.v >= 50 ? css("--a") : css("--b"), tipf: r => `<b>${esc(r.label)}</b><br>Favoured player won ${r.v}%<br>${r.n} matches`});
+  hBars($("cMain"), L.main.slice(0, 8).map(r => ({label: r.factor, v: r.right, n: r.n})), {min: 0, max: 100, fmt: v => v + "%",
+    tipf: r => `<b>${esc(r.label)}</b> was the main reason<br>Right ${r.v}% of ${r.n} picks`});
 }
 
 /* ---------- odds feed status ---------- */

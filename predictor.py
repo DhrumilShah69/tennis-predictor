@@ -55,11 +55,33 @@ SURFACES = [  # (keyword, surface, indoor, tour or None)
     ("dallas", "hard", True, None), ("sofia", "hard", True, None), ("ostrava", "hard", True, None),
     ("linz", "hard", True, None), ("transylvania", "hard", True, None), ("cluj", "hard", True, None),
     ("belgrade", "hard", True, None), ("davis cup", "hard", True, None), ("billie jean", "hard", True, None),
+    # 28 Nov audit: events whose ESPN name has no city keyword (surface known; doubtful ones left as hard)
+    ("ilkley", "grass", False, None), ("veneto open", "grass", False, None),
+    ("capfinances rouen", "clay", True, None), ("lalla meryem", "clay", False, None), ("valencia", "clay", False, None),
+    ("saint malo", "clay", False, None), ("grand est open", "clay", False, None), ("generali open", "clay", False, None),
+    ("solgirones", "clay", False, None), ("puglie", "clay", False, None), ("makarska", "clay", False, None),
+    ("trophee clarins", "clay", False, None), ("jamor ladies", "clay", False, None), ("oeiras open", "clay", False, None),
+    ("jamor indoor", "hard", True, None), ("megasaray", "clay", False, None), ("hungarian grand prix", "clay", False, None),
+    ("auvergne-rhone-alpes (defunct)", "clay", False, None), ("srpska", "clay", False, None), ("firenze", "clay", False, None),
+    ("istanbul open", "clay", False, None), ("grado", "clay", False, None), ("eugenio fontana", "clay", False, None),
+    ("bolivia open", "clay", False, None), ("tucuman", "clay", False, None), ("lp open", "clay", False, None),
+    ("atv bancomat", "clay", False, None), ("banorte", "clay", False, None),
 ]
 
 
+def best_of(tour, event, slam, rnd):
+    """ESPN says "5 sets" for most ATP events (28 Nov audit). Real best of 5: men's Slam main draw,
+    Wimbledon's last qualifying round, Next Gen Finals (short sets)."""
+    e, r = event.lower(), rnd.lower()
+    if tour != "atp":
+        return 3
+    if slam and ("qual" not in r or ("wimbledon" in e and "final" in r)):
+        return 5
+    return 5 if "next gen" in e else 3
+
+
 def tournament_info(name, tour):
-    n = name.lower()
+    n = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()  # "Libéma" -> "libema"
     for kw, surface, indoor, t in SURFACES:
         if kw in n and (t is None or t == tour):
             return surface, indoor
@@ -183,7 +205,8 @@ def parse_matches(events):
                       "winner": x.get("winner", False)} for x in comps]
                 m = {"id": c["id"], "tour": tour, "date": c["date"], "event": ev["name"], "event_id": ev["id"],
                      "round": (c.get("round") or {}).get("displayName", ""), "surface": surface, "indoor": indoor,
-                     "slam": is_slam, "best_of": (c.get("format") or {}).get("regulation", {}).get("periods", 3),
+                     # ESPN says "5 sets" for most ATP events (28 Nov audit): only men's Slam main draws are best of 5
+                     "slam": is_slam, "best_of": best_of(tour, ev["name"], is_slam, (c.get("round") or {}).get("displayName", "")),
                      "city": city.strip(), "country": country.strip(), "court": (c.get("venue") or {}).get("court", ""),
                      "p": p}
                 if status == "STATUS_FINAL" and (p[0]["winner"] or p[1]["winner"]):
@@ -576,7 +599,7 @@ def build(today):
     cut = (today - timedelta(days=365)).isoformat()
     tr = np.array([b and d < cut for b, (d, *_) in zip(burn, meta)])
     te = np.array([d >= cut for d, *_ in meta])
-    model = LogisticRegression(C=1.0, max_iter=2000).fit(X[tr], y[tr])
+    model = LogisticRegression(C=1.0, max_iter=2000, fit_intercept=False).fit(X[tr], y[tr])
     p = model.predict_proba(X[te])[:, 1]
     elo_only = 1 / (1 + 10 ** (-X[te][:, 0] / 4))
     yt = y[te]
@@ -632,7 +655,9 @@ def build(today):
     print(f"    backtest {backtest['matches']} matches: model {backtest['accuracy']}%, Elo alone {backtest['elo_only_accuracy']}%")
 
     # refit on everything for live predictions
-    final = LogisticRegression(C=1.0, max_iter=2000).fit(X[np.array(burn)], y[np.array(burn)])
+    final = LogisticRegression(C=1.0, max_iter=2000, fit_intercept=False).fit(X[np.array(burn)], y[np.array(burn)])
+    final, model_status = choose_model(final, backtest, int(np.sum(burn)))
+    print("    model:", model_status["action"], "-", model_status["reason"])
     coefs = dict(zip(Engine.FEATURES, final.coef_[0]))
     spread = dict(zip(Engine.FEATURES, X[np.array(burn)].std(0)))  # factors sit on different scales
 
@@ -647,7 +672,7 @@ def build(today):
                          key=lambda x: -abs(x[1]))
         A, B = eng.pl[a], eng.pl[b]
         preds.append({
-            "date": m["date"], "tour": m["tour"].upper(), "event": m["event"], "round": m["round"], "slam": m["slam"],
+            "id": m["id"], "date": m["date"], "tour": m["tour"].upper(), "event": m["event"], "round": m["round"], "slam": m["slam"],
             "surface": m["surface"] + (" (indoor)" if m["indoor"] else ""), "best_of": m["best_of"],
             "city": m["city"], "court": m["court"],
             "weather": None if not w else {"temp": w[0], "wind": w[1], "rain": w[2]},
@@ -658,6 +683,7 @@ def build(today):
             "h2h": eng.h2h[tuple(sorted((a, b)))][::1 if a < b else -1],  # [wins a, wins b]
             "prob_a": round(pa * 100, 1), "confidence": confidence(pa, A.n, B.n),
             "why": [{"factor": k, "favours": "a" if v > 0 else "b", "weight": round(abs(v), 2)} for k, v in contrib[:6]],
+            "contrib": {k: round(float(coefs[k] * v), 3) for k, v in zip(Engine.FEATURES, f) if abs(coefs[k] * v) > 0.02},
         })
 
     odds, odds_status = fetch_odds()
@@ -665,12 +691,123 @@ def build(today):
     log_odds(odds, preds)
     odds_status["matched"] = sum(1 for p in preds if "market_a" in p)
     print("    odds:", odds_status)
+    led, graded = update_ledger(preds, done, model_status["trained_at"])
+    learning = {**review(led), "model": model_status, "graded_now": graded}
+    print(f"    ledger: {learning['graded']} graded ({graded} new), {learning['waiting']} waiting")
+    for p in preds:
+        p.pop("contrib", None)  # kept in the ledger, not needed on the page
     coming = upcoming_events(events, eng, seen, preds, today, bios)
     rankings = player_rankings(eng, seen, bios, today)
     # weight x typical spread of the factor = how much it actually moves a prediction (comparable across factors)
     weights = sorted(({"factor": LABELS[k], "weight": round(float(v * spread[k]), 3)} for k, v in coefs.items()), key=lambda x: -abs(x["weight"]))
     return {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "today": today.isoformat(),
-            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "odds": odds_status, "history_matches": len(done)}
+            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "odds": odds_status, "learning": learning, "history_matches": len(done)}
+
+
+# ---------------------------------------------------------------- learning loop
+LEDGER = os.path.join(ROOT, "ledger.json")  # every prediction, locked before the match, graded after
+MODEL = os.path.join(ROOT, "model.json")    # the model in use (champion) + its backtest score
+GATE_BRIER, GATE_ACC = 0.003, 1.0           # a retrained model may not be worse than this to replace the champion
+
+
+def load_json(path, default):
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            return json.load(f)
+    return default
+
+
+def save_json(path, obj):
+    with open(path, "w", encoding="utf-8") as f:
+        json.dump(obj, f, indent=1)
+
+
+def choose_model(candidate, backtest, n_train, path=MODEL):
+    """Safety check: keep the old model if the newly trained one scores clearly worse on the 12-month backtest
+    (e.g. an ESPN data glitch). New factors or first run -> new model. Returns (model, status)."""
+    champ = load_json(path, None)
+    new = {"features": Engine.FEATURES, "coef": [round(float(c), 6) for c in candidate.coef_[0]],
+           "intercept": round(float(candidate.intercept_[0]), 6), "trained_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
+           "accuracy": backtest["accuracy"], "brier": backtest["brier"], "train_matches": n_train}
+    if champ and champ.get("features") == Engine.FEATURES and (
+            backtest["brier"] > champ["brier"] + GATE_BRIER or backtest["accuracy"] < champ["accuracy"] - GATE_ACC):
+        candidate.coef_ = np.array([champ["coef"]])
+        candidate.intercept_ = np.array([champ["intercept"]])
+        return candidate, {"action": "kept", "reason": f"retrained model scored worse ({backtest['accuracy']}% / Brier {backtest['brier']} vs "
+                                                      f"{champ['accuracy']}% / {champ['brier']})", **{k: champ[k] for k in ("trained_at", "accuracy", "brier")}}
+    save_json(path, new)
+    return candidate, {"action": "updated", "reason": "first model" if not champ else "new factors" if champ.get("features") != Engine.FEATURES
+                       else "passed the safety check", **{k: new[k] for k in ("trained_at", "accuracy", "brier")}}
+
+
+def update_ledger(preds, done, model_tag, path=LEDGER):
+    """Lock: the latest prediction made before a match starts. Grade: once ESPN has the result."""
+    led = load_json(path, {})
+    now = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    for p in preds:
+        old = led.get(p["id"])
+        if old and ("correct" in old or old.get("void")):
+            continue
+        led[p["id"]] = {"date": p["date"], "tour": p["tour"], "event": p["event"], "round": p["round"], "surface": p["surface"],
+                        "a": p["a"]["name"], "b": p["b"]["name"], "prob_a": p["prob_a"], "market_a": p.get("market_a"),
+                        "contrib": p["contrib"], "made_at": now, "model": model_tag}
+    graded = 0
+    for m in done:
+        e = led.get(m["id"])
+        if e and "correct" not in e and not e.get("void"):
+            win = m["p"][0] if m["p"][0]["winner"] else m["p"][1]
+            if not sum(win["sets"]):  # walkover: nobody played, nothing to learn
+                e["void"] = "walkover"
+                continue
+            e["winner"] = win["name"]
+            e["correct"] = (e["prob_a"] >= 50) == (win["name"] == e["a"])
+            e["score"] = " ".join(f"{x}-{y}" for x, y in zip(win["sets"], (m["p"][1] if win is m["p"][0] else m["p"][0])["sets"]))
+            graded += 1
+    stale = (datetime.now(timezone.utc) - timedelta(days=7)).isoformat()
+    for e in led.values():  # cancelled or never reported: stop counting it as waiting
+        if "correct" not in e and not e.get("void") and e["date"] < stale:
+            e["void"] = "no result"
+    save_json(path, led)
+    return led, graded
+
+
+def review(led):
+    """What the locked predictions teach: live record, which reasons hold up, recent misses."""
+    g = sorted((e for e in led.values() if "correct" in e), key=lambda e: e["date"])
+    out = {"graded": len(g), "waiting": sum(1 for e in led.values() if "correct" not in e and not e.get("void"))}
+    if not g:
+        return out
+    conf = [max(e["prob_a"], 100 - e["prob_a"]) / 100 for e in g]
+    out.update({"correct": sum(e["correct"] for e in g), "expected": round(sum(conf), 1),
+                "accuracy": round(100 * sum(e["correct"] for e in g) / len(g), 1)})
+    bands = []
+    for lo in (50, 60, 70, 80, 90):
+        sel = [e for e, c in zip(g, conf) if lo <= c * 100 < lo + 10 or (lo == 90 and c * 100 >= 100)]
+        if sel:
+            bands.append({"range": f"{lo}-{lo + 10}%", "n": len(sel), "right": round(100 * sum(e["correct"] for e in sel) / len(sel), 1),
+                          "said": round(sum(max(e["prob_a"], 100 - e["prob_a"]) for e in sel) / len(sel), 1)})
+    out["bands"] = bands
+    # a reason "holds up" when the player it favoured went on to win
+    hold, main = defaultdict(lambda: [0, 0]), defaultdict(lambda: [0, 0])
+    for e in g:
+        a_won = e["winner"] == e["a"]
+        for k, c in e["contrib"].items():
+            if abs(c) >= 0.05:
+                hold[k][0] += (c > 0) == a_won; hold[k][1] += 1
+        if e["contrib"]:
+            k = max(e["contrib"], key=lambda k: abs(e["contrib"][k]))
+            main[k][0] += e["correct"]; main[k][1] += 1
+    out["reasons"] = sorted(({"factor": LABELS.get(k, k), "n": n, "held": round(100 * w / n, 1)} for k, (w, n) in hold.items()),
+                            key=lambda r: -r["n"])
+    out["main"] = sorted(({"factor": LABELS.get(k, k), "n": n, "right": round(100 * w / n, 1)} for k, (w, n) in main.items()),
+                         key=lambda r: -r["n"])
+    out["misses"] = [{"date": e["date"][:10], "event": e["event"], "round": e["round"],
+                      "pick": e["a"] if e["prob_a"] >= 50 else e["b"], "prob": max(e["prob_a"], round(100 - e["prob_a"], 1)),
+                      "winner": e["winner"], "score": e.get("score", ""),
+                      "reasons": [{"factor": LABELS.get(k, k), "for_pick": (c > 0) == (e["prob_a"] >= 50)}
+                                  for k, c in sorted(e["contrib"].items(), key=lambda kv: -abs(kv[1]))[:3]]}
+                     for e in reversed(g) if not e["correct"]][:25]
+    return out
 
 
 def elo_hist(P):
@@ -769,11 +906,47 @@ def selftest():
     assert tournament_info("Porsche Tennis Grand Prix", "wta") == ("clay", True)
     assert tournament_info("Boss Open Stuttgart", "atp")[0] == "grass"
     assert tournament_info("Rolex Paris Masters", "atp") == ("hard", True)
+    assert tournament_info("Libéma Open", "wta") == ("grass", False) and tournament_info("Generali Open", "atp")[0] == "clay"
+    assert best_of("atp", "US Open", True, "Round 1") == 5 and best_of("atp", "US Open", True, "Qualifying 1st Round") == 3
+    assert best_of("atp", "Wimbledon", True, "Qualifying Final") == 5 and best_of("atp", "Miami Open", False, "Final") == 3
+    assert best_of("wta", "Wimbledon", True, "Final") == 3
     assert same_player("Joao Fonseca", "João Fonseca") and same_player("A. Zverev", "Alexander Zverev")
     assert not same_player("Alexander Zverev", "Mischa Zverev")
     pr = [{"date": "2027-01-20T09:00Z", "a": {"name": "Jannik Sinner"}, "b": {"name": "Carlos Alcaraz"}}]
     attach_odds(pr, [{"home": "Carlos Alcaraz", "away": "Jannik Sinner", "start": "2027-01-20T08:00:00Z", "p_home": 0.4, "books": 9}])
     assert pr[0]["market_a"] == 60.0 and pr[0]["books"] == 9, pr
+    import tempfile
+    tmp = tempfile.mkdtemp()
+    lp, mp = os.path.join(tmp, "l.json"), os.path.join(tmp, "m.json")
+    pr = [{"id": "1", "date": "2027-01-20T09:00Z", "tour": "ATP", "event": "X", "round": "R1", "surface": "hard",
+           "a": {"name": "A"}, "b": {"name": "B"}, "prob_a": 70.0, "contrib": {"elo": 0.4, "rust": -0.1}}]
+    led, _ = update_ledger(pr, [], "t", lp)
+    pr[0]["prob_a"] = 40.0  # a later pre-match run may still change it
+    led, _ = update_ledger(pr, [], "t", lp)
+    assert led["1"]["prob_a"] == 40.0
+    fin = [{"id": "1", "p": [{"name": "A", "winner": True, "sets": [6, 6]}, {"name": "B", "winner": False, "sets": [3, 4]}]}]
+    led, n = update_ledger(pr, fin, "t", lp)
+    assert n == 1 and led["1"]["correct"] is False and led["1"]["score"] == "6-3 6-4", led["1"]  # picked B (40% for A), A won
+    pr[0]["prob_a"] = 90.0
+    led, n = update_ledger(pr, fin, "t", lp)
+    assert n == 0 and led["1"]["prob_a"] == 40.0, "a graded prediction is locked forever"
+    pr2 = [{**pr[0], "id": "2"}]
+    update_ledger(pr2, [], "t", lp)
+    wo = [{"id": "2", "p": [{"name": "A", "winner": True, "sets": []}, {"name": "B", "winner": False, "sets": []}]}]
+    led, n = update_ledger([], wo, "t", lp)
+    assert n == 0 and led["2"]["void"] == "walkover" and "correct" not in led["2"]
+    rv = review(led)
+    assert rv["waiting"] == 0, "a walkover is neither graded nor waiting"
+    assert rv["graded"] == 1 and rv["correct"] == 0 and rv["misses"][0]["pick"] == "B" and rv["misses"][0]["prob"] == 60.0
+    assert {r["factor"]: r["held"] for r in rv["reasons"]}[LABELS["elo"]] == 100.0  # elo favoured A, A won
+    lr = LogisticRegression().fit(np.random.default_rng(0).normal(size=(40, len(Engine.FEATURES))), [0, 1] * 20)
+    _, st = choose_model(lr, {"accuracy": 66.0, "brier": 0.21}, 40, mp)
+    assert st["action"] == "updated"
+    lr2 = LogisticRegression().fit(np.random.default_rng(1).normal(size=(40, len(Engine.FEATURES))), [0, 1] * 20)
+    m2, st = choose_model(lr2, {"accuracy": 60.0, "brier": 0.25}, 40, mp)
+    assert st["action"] == "kept" and np.allclose(m2.coef_[0], lr.coef_[0], atol=1e-5), "worse model must not replace champion"
+    _, st = choose_model(lr2, {"accuracy": 65.5, "brier": 0.211}, 40, mp)
+    assert st["action"] == "updated", "small wobble is allowed"
     print("selftest ok")
 
 

@@ -30,6 +30,6 @@ jobs:
         run: |
           git config user.name "$AUTHOR_NAME"
           git config user.email "$AUTHOR_EMAIL"
-          git add site/index.html data.json cache/athletes
+          git add site/index.html data.json cache/athletes ledger.json model.json
           if [ -f odds_log.jsonl ]; then git add odds_log.jsonl; fi
           git diff --cached --quiet || { git commit -m "update predictions"; git pull --rebase -X theirs -q; git push; }
