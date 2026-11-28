@@ -32,3 +32,25 @@
   Ablation: removing head-to-head and weather+home costs nothing (+0.04e-3) -> drop from model (keep weather on cards).
   F13 Wikipedia: names matched 1,498/2,161 (95% of recent player slots), page views NOT downloaded: Wikimedia rate-limited this IP (429) after the first, unpaced run. Retry later: python -u wiki.py viewsonly.
   Root cause of the burst: experiment.load_all() replaces time.sleep with a no-op for every module.
+- 28 Nov PHASE 3 (exp9.py, live setup 61,528 matches / 26 factors, replay Jul 2024-Nov 2026, 23,249 matches / 418 tournaments, log loss vs shipped LR 0.6098, tournament-clustered CI):
+  Trees (HGB tuned on Jan-Jun 2024 men's, mirrored data, symmetric): 0.6119, WORSE -2.1e-3 [-3.4,-0.9].
+  LR + trees fixing LR's errors: +0.32e-3 [+0.05,+0.62], too small, not significant for men or in Jul 2024-Dec 2025 -> NOT shipped.
+  Bradley-Terry (time-decayed, half-life 365d, weekly refit): alone 0.6299 much WORSE (-20e-3, 63.95% acc); as extra factor +0.38e-3 ns (men +0.04e-3).
+  Calibration: slope (= symmetric Platt = symmetric beta) -0.10e-3 ns; isotonic -0.58e-3 ns. LR already well calibrated (said 54.9/64.8/74.7/84.2/92.5 vs happened 54.1/63.9/74.3/83.6/93.6).
+  Stacks: LR+trees +0.02e-3 ns; all four +0.25e-3 ns.
+  Conclusion: model class is not the limit, information is. Nothing shipped. Next gains can only come from new data (odds, serve/return stats, Wikipedia).
+- 28 Nov PHASE 4 robustness (exp10.py, shipped LR walk-forward preds from exp9, 23,249 matches Jul 2024-Nov 2026, "vs Elo" = log loss gain over plain overall Elo):
+  Stable over time: every half-year, both tours, beats Elo (men +13..+18e-3, women +14..+29e-3); no decay. Beats Elo on every surface (men's grass + women's indoor: CI touches 0, small n).
+  WEAK SPOTS: (1) men's late rounds QF+ (n=964): no gain over Elo (-0.2e-3 [-10.9,+9.4]). (2) Grand Slam main draws, both tours: 71-73% accuracy but no clear gain over Elo (+3.0 / +2.2e-3 ns) and slightly UNDERconfident (said 69.5/71.0, happened 71.3/73.0).
+  (3) Small steady overconfidence outside Slams: said 66.7% vs happened 66.0% overall; worst men with 10-39 past matches (65.4 vs 62.9) and men 2025 H2 (66.9 vs 64.2). Phase 3 slope calibration did not fix it.
+  Close matches (<50 Elo): 55.6% men / 57.5% women = near coin flip, as expected. Biggest edge over Elo: little-known players (<10 matches) and qualifying (women +39e-3).
+  January (season start) fine (66.1%). Retirements: only 63 in window, cannot judge.
+- NOTE: what was logged above as "PHASE 4 robustness" is really part of the PDF's Phase 6 (breakdowns). PDF Phase 4 = weighting; its missing piece (family ablation) is below.
+- 28 Nov PHASE 5 pattern hunt (exp11.py; 10 pre-registered ideas, one feature each added to shipped LR, replay; explore Jul 2024-Dec 2025, confirm Jan-Nov 2026; BH 10%; placebo = shuffled feature):
+  NONE confirmed (no idea passes Benjamini-Hochberg). All placebos ~0 as they should be.
+  Weak, right direction, positive every year: H4 2nd-3rd match back from a 60+ day layoff (3,834 matches; affected player does 3.0 pts worse than model says [-4.4,-1.5]; confirm +0.46e-3 p=0.063). Best candidate, re-test on 2027 data.
+  Weak: H10 rating gap trusted less with thin history (<40 matches) (confirm +0.66e-3 p=0.022 but explore ns, 2025 negative, idea came from the slices = not clean); H9 gap counts more in best-of-5 (+0.2e-3 ns, not clean); H1 long match + short rest (~0); H5 title hangover (341 matches, -3.6 pts ns).
+  Rejected: H2 load x age 30+ (wrong sign), H3 height x fast court, H6 heat x age 30+ (worse in confirm), H7 giant-killer letdown (wrong sign).
+  Untestable: H8 previous opponent retired (0 cases: ESPN barely flags retirements).
+  Family ablation (cost of removing, e-3 log loss, men / women): strength +9.0 / +19.0; career (experience, age) +5.7 / +3.5; form +0.4ns / +1.8; load+rest +0.3ns / +0.9; layoff +0.7ns / +0.7ns; format+pressure records +0.5ns / +0.3ns; venue records +0.4ns / 0.0; entry (qualifier, LL) 0.0 / +0.3ns.
+  => Two families carry the model (strength, career). Format/pressure, venue and entry families are not individually provable; kept (harmless, small positive point estimates).
