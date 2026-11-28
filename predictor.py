@@ -16,6 +16,7 @@ from sklearn.linear_model import LogisticRegression
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(ROOT, "cache")
 START = date(2023, 1, 1)
+AHEAD = 70  # days of schedule to look ahead (tournament list); matchups only exist once draws are out
 TOURS = {"atp": "Men's Singles", "wta": "Women's Singles"}
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/scoreboard?dates={d}"
 
@@ -116,7 +117,7 @@ def slim(data, tour):
                                                      for x in c.get("competitors", [])]}
                                     for c in g.get("competitions", [])]}
                   for g in ev.get("groupings", []) if g["grouping"]["displayName"] == TOURS[tour]]
-        out.append({"id": ev["id"], "name": ev["name"], "major": ev.get("major"), "venue": ev.get("venue"), "groupings": groups})
+        out.append({"id": ev["id"], "name": ev["name"], "major": ev.get("major"), "date": ev.get("date"), "endDate": ev.get("endDate"), "venue": ev.get("venue"), "groupings": groups})
     return {"events": out}
 
 
@@ -127,7 +128,7 @@ def fetch_events(today):
     for tour in TOURS:
         days = []
         d = START
-        while d <= today + timedelta(days=21):
+        while d <= today + timedelta(days=AHEAD):
             days.append(d)
             d += timedelta(days=6)
         days += [today + timedelta(days=i) for i in range(-6, 4)]  # always refresh the current week
@@ -195,6 +196,32 @@ def parse_matches(events):
     return done, upcoming
 
 
+# ---------------------------------------------------------------- player bios (age)
+BIO_URL = "https://sports.core.api.espn.com/v2/sports/tennis/leagues/{t}/athletes/{i}"
+
+
+def fetch_bios(matches):
+    """{(tour, id): {"dob": ...}}. Cached forever; only new players hit ESPN."""
+    ids = {(m["tour"], x["id"]) for m in matches for x in m["p"]}
+
+    def one(ti):
+        t, i = ti
+        path = os.path.join(CACHE, "athletes", t, i + ".json")
+        if not os.path.exists(path):
+            d = get_json(BIO_URL.format(t=t, i=i))
+            if not d:
+                return ti, {}
+            os.makedirs(os.path.dirname(path), exist_ok=True)
+            with open(path, "w", encoding="utf-8") as f:
+                json.dump({"dob": d.get("dateOfBirth"), "height": d.get("height"),
+                           "hand": (d.get("hand") or {}).get("type")}, f)
+        with open(path, encoding="utf-8") as f:
+            return ti, json.load(f)
+
+    with ThreadPoolExecutor(6) as ex:
+        return dict(ex.map(one, sorted(ids)))
+
+
 # ---------------------------------------------------------------- weather
 def geocode(city):
     if not city:
@@ -258,11 +285,12 @@ class Engine:
     FEATURES = ["elo", "surface_elo", "form_last10", "elo_trend_60d", "h2h", "h2h_surface",
                 "best_of_5_skill", "best_of_3_skill", "deciding_set", "tiebreaks", "this_tournament",
                 "grand_slams", "heat", "wind", "indoor", "home", "fatigue_7d", "rust", "experience",
-                "games_share", "games_share_vs_expected", "elo_x_rust", "peak_elo"]
+                "games_share", "games_share_vs_expected", "elo_x_rust", "peak_elo", "age"]
     # tuned 28 Nov 2026 on a validation slice (experiment.py): test 65.4% -> 66.3%, log loss 0.6156 -> 0.6104
     K0, SHAPE, BLEND, MOV = 250, 0.5, 0.3, 4.0
 
-    def __init__(self):
+    def __init__(self, bios=None):
+        self.bios = bios or {}
         self.pl = defaultdict(Player)
         self.h2h = defaultdict(lambda: [0, 0])  # (a,b) -> [wins a, wins b] with a<b
         self.h2hs = defaultdict(lambda: [0, 0])
@@ -326,6 +354,10 @@ class Engine:
         def peak(P):
             return max((e for _, e in P.elo_log), default=1500.0)
 
+        def age(pid):  # 28 Nov round 2 (exp2.py): only new factor that helped both val + test log loss
+            d = (self.bios.get((m.get("tour"), pid)) or {}).get("dob")
+            return (when - datetime.fromisoformat(d.replace("Z", "+00:00"))).days / 365.25 if d else 26.0
+
         return [
             (A.elo - B.elo) / 100,
             (surf(A) - surf(B)) / 100,
@@ -350,6 +382,7 @@ class Engine:
             gs(A, 1) - gs(B, 1),
             (A.elo - B.elo) / 100 * max(rust(A), rust(B)),
             (peak(A) - peak(B)) / 100,
+            (age(a) - age(b)) / 5,
         ]
 
     def update(self, m, wx, when):
@@ -406,7 +439,7 @@ LABELS = {"elo": "Overall strength (Elo)", "surface_elo": "Strength on this surf
           "heat": "Plays well in heat", "wind": "Plays well in wind", "indoor": "Indoor record", "home": "Home crowd",
           "fatigue_7d": "Sets played last 7 days (tiredness)", "rust": "Days since last match (rust)", "experience": "Tour experience",
           "games_share": "Share of games won, last 20", "games_share_vs_expected": "Games won vs expected, last 20",
-          "elo_x_rust": "Rating gap after a layoff", "peak_elo": "Peak rating, recent"}
+          "elo_x_rust": "Rating gap after a layoff", "peak_elo": "Peak rating, recent", "age": "Age (younger = still improving)"}
 
 
 def confidence(p, n_a, n_b):
@@ -419,17 +452,21 @@ def confidence(p, n_a, n_b):
 # ---------------------------------------------------------------- main
 def build(today):
     print("1/5 fetching ESPN results + schedule ...")
-    done, upcoming = parse_matches(fetch_events(today))
+    events = fetch_events(today)
+    done, upcoming = parse_matches(events)
     print(f"    {len(done)} finished singles matches, {len(upcoming)} upcoming")
     print("2/5 weather ...")
     cities = {m["city"] for m in done + upcoming if m["city"] and not m["indoor"]}
     wx = weather_table(cities, today)
     print(f"    {len(cities)} cities, {len(wx)} city-days")
+    bios = fetch_bios(done + upcoming)
+    print(f"    {sum(1 for v in bios.values() if v.get('dob'))}/{len(bios)} players with birth date")
 
     print("3/5 features (walking every match in date order) ...")
-    eng = Engine()
+    eng = Engine(bios)
     X, y, meta = [], [], []
     rng = np.random.default_rng(7)
+    seen = {}  # (tour, id) -> (name, country, last match date)
     for m in done:
         when, w = when_of(m), wx_of(m, wx)
         a, b = m["p"][0]["id"], m["p"][1]["id"]
@@ -438,6 +475,8 @@ def build(today):
         X.append(eng.features(m, a, b, w, when))
         y.append(int(m["p"][0]["winner"] == (m["p"][0]["id"] == a)))
         meta.append((m["date"], eng.pl[a].n, eng.pl[b].n, m["tour"], m, a))
+        for x in m["p"]:
+            seen[(m["tour"], x["id"])] = (x["name"], x["country"], m["date"])
         eng.update(m, w, when)
     X, y = np.array(X), np.array(y)
 
@@ -482,12 +521,29 @@ def build(today):
     backtest = {"high": high, "last100": last, "last100_correct": sum(x["correct"] for x in last), "from": cut[:10], "to": today.isoformat(), "matches": int(te.sum()),
                 "accuracy": round(acc(p) * 100, 1), "elo_only_accuracy": round(acc(elo_only) * 100, 1),
                 "brier": round(brier(p), 4), "coin_flip_brier": 0.25, "buckets": buckets,
-                "train_matches": int(tr.sum())}
+                "train_matches": int(tr.sum()), "monthly": [], "splits": []}
+    # charts: accuracy per month and per tour / surface on the test year
+    ti = np.flatnonzero(te)
+    hit, ehit = (p > 0.5) == yt, (elo_only > 0.5) == yt
+    groups = defaultdict(list)
+    for j, i in enumerate(ti):
+        d, _, _, tour, m, _ = meta[i]
+        groups[("month", d[:7])].append(j)
+        groups[("tour", tour.upper())].append(j)
+        groups[("surface", m["surface"] + (" indoor" if m["indoor"] else ""))].append(j)
+        groups[("level", "Grand Slam" if m["slam"] else "Other events")].append(j)
+    for (kind, key), js in sorted(groups.items()):
+        row = {"key": key, "n": len(js), "acc": round(float(hit[js].mean()) * 100, 1), "elo": round(float(ehit[js].mean()) * 100, 1)}
+        if kind == "month":
+            backtest["monthly"].append(row)
+        elif len(js) >= 50:
+            backtest["splits"].append({"kind": kind, **row})
     print(f"    backtest {backtest['matches']} matches: model {backtest['accuracy']}%, Elo alone {backtest['elo_only_accuracy']}%")
 
     # refit on everything for live predictions
     final = LogisticRegression(C=1.0, max_iter=2000).fit(X[np.array(burn)], y[np.array(burn)])
     coefs = dict(zip(Engine.FEATURES, final.coef_[0]))
+    spread = dict(zip(Engine.FEATURES, X[np.array(burn)].std(0)))  # factors sit on different scales
 
     print("5/5 predicting upcoming ...")
     preds = []
@@ -500,22 +556,85 @@ def build(today):
                          key=lambda x: -abs(x[1]))
         A, B = eng.pl[a], eng.pl[b]
         preds.append({
-            "date": m["date"], "tour": m["tour"].upper(), "event": m["event"], "round": m["round"],
+            "date": m["date"], "tour": m["tour"].upper(), "event": m["event"], "round": m["round"], "slam": m["slam"],
             "surface": m["surface"] + (" (indoor)" if m["indoor"] else ""), "best_of": m["best_of"],
             "city": m["city"], "court": m["court"],
             "weather": None if not w else {"temp": w[0], "wind": w[1], "rain": w[2]},
             "a": {"name": m["p"][0]["name"], "country": m["p"][0]["country"], "elo": round(A.elo), "selo": round(A.selo[m["surface"]]),
-                  "matches": A.n, "form": "".join("W" if x else "L" for x in list(A.recent)[-5:])},
+                  "matches": A.n, "form": "".join("W" if x else "L" for x in list(A.recent)[-5:]), "hist": elo_hist(A)},
             "b": {"name": m["p"][1]["name"], "country": m["p"][1]["country"], "elo": round(B.elo), "selo": round(B.selo[m["surface"]]),
-                  "matches": B.n, "form": "".join("W" if x else "L" for x in list(B.recent)[-5:])},
+                  "matches": B.n, "form": "".join("W" if x else "L" for x in list(B.recent)[-5:]), "hist": elo_hist(B)},
             "h2h": eng.h2h[tuple(sorted((a, b)))][::1 if a < b else -1],  # [wins a, wins b]
             "prob_a": round(pa * 100, 1), "confidence": confidence(pa, A.n, B.n),
             "why": [{"factor": k, "favours": "a" if v > 0 else "b", "weight": round(abs(v), 2)} for k, v in contrib[:6]],
         })
 
-    weights = sorted(({"factor": LABELS[k], "weight": round(float(v), 3)} for k, v in coefs.items()), key=lambda x: -abs(x["weight"]))
+    coming = upcoming_events(events, eng, seen, preds, today, bios)
+    rankings = player_rankings(eng, seen, bios, today)
+    # weight x typical spread of the factor = how much it actually moves a prediction (comparable across factors)
+    weights = sorted(({"factor": LABELS[k], "weight": round(float(v * spread[k]), 3)} for k, v in coefs.items()), key=lambda x: -abs(x["weight"]))
     return {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "today": today.isoformat(),
-            "backtest": backtest, "weights": weights, "matches": preds, "history_matches": len(done)}
+            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "history_matches": len(done)}
+
+
+def elo_hist(P):
+    return [[d.strftime("%Y-%m-%d"), round(e)] for d, e in list(P.elo_log)[-30:]]
+
+
+def player_rankings(eng, seen, bios, today, top=60):
+    """Top players per tour by Elo, active in the last 180 days."""
+    active = (today - timedelta(days=180)).isoformat()
+    out = {}
+    for tour in TOURS:
+        rows = []
+        for (t, pid), (name, country, last) in seen.items():
+            P = eng.pl[pid]
+            if t != tour or last < active or P.n < 15:
+                continue
+            old = [e for d, e in P.elo_log if (today - d.date()).days >= 60]
+            dob = (bios.get((t, pid)) or {}).get("dob")
+            rows.append({"name": name, "country": country, "elo": round(P.elo), "matches": P.n,
+                         "hard": round(P.selo["hard"]), "clay": round(P.selo["clay"]), "grass": round(P.selo["grass"]),
+                         "trend": round(P.elo - old[-1]) if old else 0,
+                         "age": round((today - date.fromisoformat(dob[:10])).days / 365.25, 1) if dob else None,
+                         "form": "".join("W" if x else "L" for x in P.recent), "last": last[:10], "hist": elo_hist(P)})
+        out[tour.upper()] = sorted(rows, key=lambda r: -r["elo"])[:top]
+    return out
+
+
+def upcoming_events(events, eng, seen, preds, today, bios):
+    """Tournaments running now or starting in the next AHEAD days, with today's top 5 on that surface."""
+    now, cut = today.isoformat(), (today + timedelta(days=AHEAD)).isoformat()
+    active = (today - timedelta(days=180)).isoformat()
+    out = []
+    for tour, ev in events:
+        start, end = (ev.get("date") or "")[:10], (ev.get("endDate") or "")[:10]
+        if not start or end < now or start > cut:
+            continue
+        surface, indoor = tournament_info(ev["name"], tour)
+        slam = bool(ev.get("major")) or any(x in ev["name"].lower() for x in SLAMS)
+
+        def rating(pid):
+            P = eng.pl[pid]
+            return P.elo + (P.selo[surface] - P.elo) * min(1.0, P.sn[surface] / 15)
+
+        def eligible(t, pid):  # Next Gen Finals = 20 and under that season
+            if "next gen" not in ev["name"].lower():
+                return True
+            dob = (bios.get((t, pid)) or {}).get("dob") or ""
+            return dob[:4].isdigit() and int(start[:4]) - int(dob[:4]) <= 20
+
+        pool = [(rating(pid), pid, v) for (t, pid), v in seen.items()
+                if t == tour and v[2] >= active and eng.pl[pid].n >= 15 and eligible(t, pid)]
+        top = sorted(pool, key=lambda x: -x[0])[:5]
+        out.append({"tour": tour.upper(), "name": ev["name"], "start": start, "end": end, "slam": slam,
+                    "surface": surface + (" (indoor)" if indoor else ""),
+                    "venue": (ev.get("venue") or {}).get("displayName", ""),
+                    "predicted": sum(1 for p in preds if p["event"] == ev["name"]),
+                    "favourites": [{"name": v[0], "country": v[1], "rating": round(r),
+                                    "form": "".join("W" if x else "L" for x in list(eng.pl[pid].recent)[-5:])} for r, pid, v in top]})
+    out.sort(key=lambda e: (e["start"], not e["slam"], e["tour"]))
+    return out
 
 
 def write_dashboard(data):

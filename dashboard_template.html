@@ -6,140 +6,445 @@
 <meta http-equiv="refresh" content="1800">
 <title>Tennis win predictor</title>
 <style>
-  :root { --bg:#f6f7f9; --card:#fff; --ink:#1b1f24; --mute:#6b7280; --line:#e5e7eb; --a:#2563eb; --b:#e11d48; --ok:#16a34a; --warn:#d97706; }
+  :root {
+    color-scheme: light;
+    --bg:#f4f5f7; --card:#fff; --card2:#f8f9fb; --ink:#0f1115; --ink2:#4b5563; --mute:#6b7280; --line:#e6e8ec; --grid:#eef0f3;
+    --a:#2a78d6; --b:#eb6834; --good:#0f7b0f; --bad:#d13b3a; --accent:#2a78d6; --slam:#6250d6;
+    --shadow:0 1px 2px rgba(16,24,40,.04), 0 1px 3px rgba(16,24,40,.06);
+  }
+  :root[data-theme="dark"] {
+    color-scheme: dark;
+    --bg:#111110; --card:#1a1a19; --card2:#222220; --ink:#f0efec; --ink2:#c3c2b7; --mute:#9a998f; --line:#2e2e2b; --grid:#262624;
+    --a:#3987e5; --b:#d95926; --good:#2fbf4a; --bad:#e66767; --accent:#3987e5; --slam:#9085e9; --shadow:none;
+  }
   * { box-sizing:border-box; }
-  body { margin:0; font:15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); }
-  header { padding:20px 24px 8px; max-width:1100px; margin:auto; }
-  h1 { margin:0 0 4px; font-size:22px; }
-  h2 { font-size:16px; margin:28px 0 10px; }
-  .mute { color:var(--mute); font-size:13px; }
-  main { max-width:1100px; margin:auto; padding:0 24px 40px; }
-  .stats { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:10px; margin-top:14px; }
-  .stat { background:var(--card); border:1px solid var(--line); border-radius:10px; padding:12px 14px; }
-  .stat b { display:block; font-size:22px; }
-  .bar-row { display:flex; gap:8px; flex-wrap:wrap; margin:16px 0; align-items:center; }
-  select, input { font:inherit; padding:6px 8px; border:1px solid var(--line); border-radius:8px; background:#fff; }
-  .match { background:var(--card); border:1px solid var(--line); border-radius:12px; padding:14px 16px; margin-bottom:10px; }
-  .top { display:flex; justify-content:space-between; gap:12px; flex-wrap:wrap; font-size:13px; color:var(--mute); }
-  .players { display:grid; grid-template-columns:1fr auto 1fr; gap:12px; align-items:center; margin:10px 0 6px; }
-  .pl { font-weight:600; font-size:16px; }
-  .pl small { display:block; font-weight:400; color:var(--mute); font-size:12px; }
-  .right { text-align:right; }
-  .pct { font-size:22px; font-weight:700; }
-  .prob { height:10px; border-radius:6px; background:var(--b); overflow:hidden; }
-  .prob span { display:block; height:100%; background:var(--a); }
-  .chip { display:inline-block; padding:2px 9px; border-radius:20px; font-size:12px; font-weight:600; }
-  .Strong { background:#dcfce7; color:#166534; } .Lean { background:#fef3c7; color:#92400e; }
-  .Toss-up { background:#e5e7eb; color:#374151; } .Low.data { background:#fee2e2; color:#991b1b; }
-  details { margin-top:8px; } summary { cursor:pointer; color:var(--a); font-size:13px; }
-  table { border-collapse:collapse; width:100%; font-size:13px; margin-top:8px; }
-  td, th { padding:5px 8px; border-bottom:1px solid var(--line); text-align:left; }
-  th { color:var(--mute); font-weight:500; }
-  .why-a { color:var(--a); } .why-b { color:var(--b); }
-  .note { background:#fff7ed; border:1px solid #fed7aa; border-radius:10px; padding:10px 14px; font-size:13px; margin-top:14px; }
-  .empty { background:var(--card); border:1px dashed var(--line); border-radius:12px; padding:24px; text-align:center; color:var(--mute); }
-  .form i { font-style:normal; display:inline-block; width:16px; text-align:center; border-radius:3px; margin-right:1px; font-size:11px; color:#fff; }
-  .form .W { background:var(--ok); } .form .L { background:#9ca3af; }
+  body { margin:0; font:14.5px/1.5 Inter, system-ui, -apple-system, "Segoe UI", sans-serif; background:var(--bg); color:var(--ink); -webkit-font-smoothing:antialiased; }
+  a { color:var(--accent); }
+  .wrap { max-width:1180px; margin:auto; padding:0 20px; }
+  .top { position:sticky; top:0; z-index:20; background:color-mix(in srgb, var(--bg) 86%, transparent); backdrop-filter:blur(10px); border-bottom:1px solid var(--line); }
+  .bar { display:flex; align-items:center; gap:16px; height:60px; }
+  .brand { display:flex; align-items:center; gap:10px; font-weight:700; font-size:16px; white-space:nowrap; }
+  .ball { width:22px; height:22px; border-radius:50%; background:radial-gradient(circle at 30% 30%, #e8f56b, #b9d128); box-shadow:inset -2px -2px 0 rgba(0,0,0,.08); }
+  nav { display:flex; gap:2px; overflow-x:auto; flex:1; scrollbar-width:none; }
+  nav button { border:0; background:none; font:inherit; color:var(--ink2); padding:8px 12px; border-radius:8px; cursor:pointer; white-space:nowrap; font-weight:500; }
+  nav button:hover { background:var(--card2); color:var(--ink); }
+  nav button[aria-selected="true"] { background:var(--card); color:var(--ink); box-shadow:var(--shadow); outline:1px solid var(--line); }
+  .icon-btn { border:1px solid var(--line); background:var(--card); color:var(--ink2); border-radius:8px; width:36px; height:36px; cursor:pointer; font-size:16px; flex:none; }
+  .hero { padding:22px 0 6px; }
+  .hero h1 { margin:0; font-size:24px; letter-spacing:-.01em; }
+  .sub { color:var(--mute); font-size:13px; }
+  .tiles { display:grid; grid-template-columns:repeat(auto-fit,minmax(180px,1fr)); gap:12px; margin:16px 0 8px; }
+  .tile { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; box-shadow:var(--shadow); }
+  .tile .k { color:var(--mute); font-size:12.5px; }
+  .tile .v { font-size:26px; font-weight:700; letter-spacing:-.02em; margin:2px 0; font-variant-numeric:tabular-nums; }
+  .tile .s { color:var(--mute); font-size:12px; }
+  section[hidden] { display:none; }
+  .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; box-shadow:var(--shadow); margin-top:14px; min-width:0; }
+  .panel h2 { font-size:15px; margin:0 0 2px; }
+  .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr)); gap:14px; }
+  .filters { display:flex; gap:8px; flex-wrap:wrap; align-items:center; margin:16px 0 4px; }
+  select, input[type=search] { font:inherit; font-size:13.5px; padding:7px 10px; border:1px solid var(--line); border-radius:9px; background:var(--card); color:var(--ink); }
+  input[type=search] { min-width:200px; flex:1; max-width:340px; }
+  .seg { display:inline-flex; border:1px solid var(--line); border-radius:9px; overflow:hidden; background:var(--card); }
+  .seg button { border:0; background:none; font:inherit; font-size:13px; padding:7px 12px; color:var(--ink2); cursor:pointer; }
+  .seg button[aria-pressed="true"] { background:var(--ink); color:var(--card); }
+  .toggle { display:inline-flex; gap:6px; align-items:center; font-size:13px; color:var(--ink2); cursor:pointer; user-select:none; }
+  .count { color:var(--mute); font-size:13px; margin-left:auto; }
+  .day { font-size:12px; font-weight:600; text-transform:uppercase; letter-spacing:.06em; color:var(--mute); margin:20px 0 8px; }
+  .match { background:var(--card); border:1px solid var(--line); border-radius:14px; margin-bottom:10px; box-shadow:var(--shadow); overflow:hidden; }
+  .mhead { display:flex; justify-content:space-between; gap:10px; flex-wrap:wrap; padding:10px 16px 0; font-size:12.5px; color:var(--mute); }
+  .mbody { padding:8px 16px 12px; cursor:pointer; }
+  .vs { display:grid; grid-template-columns:1fr auto 1fr; gap:14px; align-items:center; }
+  .pn { font-weight:650; font-size:16px; line-height:1.25; }
+  .pn small { display:block; font-weight:400; color:var(--mute); font-size:12px; margin-top:3px; }
+  .r { text-align:right; }
+  .pct { font-size:24px; font-weight:750; letter-spacing:-.02em; font-variant-numeric:tabular-nums; }
+  .dot { display:inline-block; width:9px; height:9px; border-radius:50%; margin-right:6px; vertical-align:1px; }
+  .pbar { display:flex; gap:2px; height:8px; margin-top:8px; }
+  .pbar span { display:block; height:100%; }
+  .pbar span:first-child { background:var(--a); border-radius:4px 0 0 4px; }
+  .pbar span:last-child { background:var(--b); border-radius:0 4px 4px 0; }
+  .chip { display:inline-flex; align-items:center; gap:4px; padding:2px 9px; border-radius:20px; font-size:11.5px; font-weight:600; border:1px solid var(--line); color:var(--ink2); background:var(--card2); white-space:nowrap; text-decoration:none; }
+  .chip.Strong { color:var(--good); } .chip.Lowdata { color:var(--bad); } .chip.slam { color:var(--slam); }
+  .more { color:var(--accent); font-size:12.5px; margin-top:8px; }
+  .detail { border-top:1px solid var(--line); background:var(--card2); padding:14px 16px; display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:18px; }
+  .detail h3 { font-size:13px; margin:0 0 6px; color:var(--ink2); }
+  .detail th { background:var(--card2); }
+  table { border-collapse:collapse; width:100%; font-size:13px; }
+  th, td { padding:7px 8px; border-bottom:1px solid var(--line); text-align:left; }
+  th { color:var(--mute); font-weight:500; font-size:12px; position:sticky; top:0; background:var(--card); z-index:1; }
+  td.n, th.n { text-align:right; font-variant-numeric:tabular-nums; }
+  tbody tr:hover { background:var(--card2); }
+  .scroll { overflow:auto; max-height:560px; border-radius:10px; }
+  .form { white-space:nowrap; }
+  .form i { font-style:normal; display:inline-block; width:15px; height:15px; line-height:15px; text-align:center; border-radius:4px; margin-right:2px; font-size:10px; font-weight:700; }
+  .form .W { background:color-mix(in srgb, var(--good) 18%, transparent); color:var(--good); }
+  .form .L { background:var(--grid); color:var(--mute); }
+  .ok { color:var(--good); font-weight:600; } .no { color:var(--bad); font-weight:600; }
+  .up { color:var(--good); } .down { color:var(--bad); }
+  .empty { border:1px dashed var(--line); border-radius:14px; padding:28px; text-align:center; color:var(--mute); background:var(--card); line-height:1.8; }
+  .note { border-left:3px solid var(--b); background:var(--card); border-radius:8px; padding:10px 14px; font-size:13px; color:var(--ink2); margin-top:14px; }
+  .evs { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(330px,100%),1fr)); gap:12px; }
+  .ev { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; box-shadow:var(--shadow); }
+  .ev h3 { margin:0 0 4px; font-size:15px; display:flex; gap:8px; align-items:center; flex-wrap:wrap; }
+  .ev ol { margin:8px 0 0; padding-left:20px; font-size:13px; }
+  .ev li { padding:2px 0; }
+  .ev li > div { display:flex; justify-content:space-between; gap:8px; }
+  .ev.slamcard { border-color:color-mix(in srgb, var(--slam) 45%, var(--line)); }
+  svg text { fill:var(--mute); font-size:11px; font-family:inherit; }
+  svg .lbl { fill:var(--ink2); font-size:11.5px; }
+  .tip { position:fixed; pointer-events:none; z-index:50; background:var(--ink); color:var(--card); padding:7px 10px; border-radius:8px; font-size:12px; line-height:1.45; opacity:0; transition:opacity .08s; max-width:260px; }
+  .legend { display:flex; gap:14px; flex-wrap:wrap; font-size:12px; color:var(--ink2); margin:8px 0 2px; }
+  .legend span { display:inline-flex; align-items:center; gap:6px; }
+  .legend i { display:inline-block; width:14px; height:3px; border-radius:2px; }
+  footer { color:var(--mute); font-size:12px; padding:30px 0 40px; }
+  .rankrow { cursor:pointer; }
+  .prose p { margin:8px 0; color:var(--ink2); font-size:13.5px; max-width:820px; }
+  :focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:6px; }
+  @media (max-width:640px) { .brand span.t { display:none; } .pct { font-size:20px; } .pn { font-size:14.5px; } .hero h1 { font-size:20px; } }
 </style>
 </head>
 <body>
-<header>
-  <h1>Tennis win predictor</h1>
-  <div class="mute" id="updated"></div>
-  <div class="stats" id="stats"></div>
-  <div class="note">Win chances only. No bet calls: being right 70% of the time still loses money once the bookmaker's margin is taken out, and real-money betting is illegal in India.</div>
-</header>
-<main>
-  <div class="bar-row">
-    <select id="tour"><option value="">All tours</option><option>ATP</option><option>WTA</option></select>
-    <select id="conf"><option value="">Any confidence</option><option>Strong</option><option>Lean</option><option>Toss-up</option><option>Low data</option></select>
-    <input id="q" placeholder="Search player or event">
-    <label class="mute"><input type="checkbox" id="high"> Only 80%+ picks</label>
-    <span class="mute" id="count"></span>
-  </div>
-  <div id="list"></div>
+<div class="top"><div class="wrap bar">
+  <div class="brand"><span class="ball" aria-hidden="true"></span><span class="t">Tennis predictor</span></div>
+  <nav role="tablist" id="tabs">
+    <button role="tab" data-tab="matches">Matches</button>
+    <button role="tab" data-tab="events">Tournaments</button>
+    <button role="tab" data-tab="rankings">Rankings</button>
+    <button role="tab" data-tab="accuracy">Accuracy</button>
+    <button role="tab" data-tab="model">How it works</button>
+  </nav>
+  <button class="icon-btn" id="theme" title="Light / dark" aria-label="Switch light or dark">◐</button>
+</div></div>
 
-  <h2>How accurate is it? (last 12 months, matches the model had not seen)</h2>
-  <div class="mute">If "Predicted" and "Actually won" are close, the percentages can be trusted.</div>
-  <table id="calib"></table>
+<div class="wrap">
+  <div class="hero"><h1 id="title">Upcoming matches</h1><div class="sub" id="updated"></div></div>
+  <div class="tiles" id="tiles"></div>
 
-  <h2>Test: the last 100 finished matches</h2>
-  <div class="mute" id="last100sum"></div>
-  <table id="last100"></table>
+  <section data-panel="matches">
+    <div class="filters">
+      <div class="seg" id="tourSeg"></div>
+      <select id="conf" aria-label="Confidence"><option value="">Any confidence</option><option>Strong</option><option>Lean</option><option>Toss-up</option><option>Low data</option></select>
+      <select id="sort" aria-label="Sort"><option value="time">Sort: start time</option><option value="conf">Sort: most confident</option><option value="close">Sort: closest matches</option></select>
+      <input type="search" id="q" placeholder="Search player or tournament">
+      <label class="toggle"><input type="checkbox" id="high"> 80%+ picks only</label>
+      <span class="count" id="count"></span>
+    </div>
+    <div id="list"></div>
+    <div class="note">Win chances only. No bet calls: being right 70% of the time still loses money once the bookmaker's margin is taken out, and real-money betting is illegal in India.</div>
+  </section>
 
-  <h2>What the model weighs (bigger = matters more)</h2>
-  <table id="weights"></table>
-</main>
+  <section data-panel="events" hidden>
+    <div class="filters"><div class="seg" id="tourSeg2"></div><input type="search" id="q2" placeholder="Search tournament or player"></div>
+    <div class="sub" style="margin-top:6px">Matchups appear under <b>Matches</b> once the draw is out (usually 1 to 2 days before). Until then each card shows who is strongest on that surface right now.</div>
+    <div id="evlist"></div>
+  </section>
+
+  <section data-panel="rankings" hidden>
+    <div class="filters">
+      <div class="seg" id="rkTour"></div><div class="seg" id="rkSurf"></div>
+      <input type="search" id="q3" placeholder="Search player or country"><span class="count" id="rkcount"></span>
+    </div>
+    <div class="panel"><div class="scroll"><table id="rk"></table></div>
+      <div class="sub" style="margin-top:8px">Elo rating: every 100 points ahead ≈ 64% chance to win. Click a player for their rating over time. Active players only (played in the last 6 months, 15+ matches).</div></div>
+  </section>
+
+  <section data-panel="accuracy" hidden>
+    <div class="grid2">
+      <div class="panel"><h2>Accuracy by month</h2><div class="sub">Share of matches the pick won. Each month was predicted only from earlier results. Dashed line = coin flip.</div>
+        <div class="legend"><span><i style="background:var(--a)"></i>This model</span><span><i style="background:var(--b)"></i>Elo rating alone</span></div>
+        <div id="cMonthly"></div></div>
+      <div class="panel"><h2>Can the percentages be trusted?</h2><div class="sub">Dots on the dashed line = when it says 70%, the pick wins about 70% of the time. Bigger dot = more matches.</div>
+        <div id="cCalib"></div></div>
+    </div>
+    <div class="grid2">
+      <div class="panel"><h2>Where it is strongest</h2><div class="sub">Accuracy over the last 12 months by tour, surface and event level. Hover for Elo-alone comparison.</div>
+        <div id="cSplits"></div></div>
+      <div class="panel"><h2>Hit rate by confidence</h2><div class="sub">How often the pick won in each confidence band. Hover for match counts.</div>
+        <div id="cBuckets"></div></div>
+    </div>
+    <div class="panel"><h2>The last 100 finished matches</h2><div class="sub" id="l100sum"></div>
+      <div class="filters" style="margin-top:8px"><label class="toggle"><input type="checkbox" id="l100high"> 80%+ picks only</label><label class="toggle"><input type="checkbox" id="l100miss"> Misses only</label></div>
+      <div class="scroll"><table id="l100"></table></div></div>
+  </section>
+
+  <section data-panel="model" hidden>
+    <div class="panel"><h2>What moves a prediction</h2>
+      <div class="sub">Learned by the computer from every match since 2024, not set by hand. Bar = learned weight × how much that factor usually differs between two players, so sizes compare fairly. Right (blue) = being ahead on it raises the win chance. Left (orange) = the model leans against it, usually because it overlaps with a bigger factor (for example best-of-3 record vs overall rating) and is correcting it.</div>
+      <div id="cWeights" style="margin-top:10px"></div></div>
+    <div class="panel prose"><h2>How it works</h2>
+      <p><b>Data.</b> Every ATP and WTA tour-level and Grand Slam singles result since 2023 from ESPN, daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
+      <p><b>Ratings.</b> Each player has an Elo rating overall and per surface. Beating a stronger player, or winning by a big score, moves it more. New players move faster.</p>
+      <p><b>Model.</b> 24 factors per match feed a logistic regression. It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
+      <p><b>Honest ceiling.</b> Published studies get about 66% to 70% from this kind of data; betting markets get about 72%. Going higher needs serve and return stats or odds history.</p>
+    </div>
+  </section>
+  <footer>Data: ESPN results, Open-Meteo weather. For fun and analysis, not betting.</footer>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+
 <script>
 const DATA = /*__DATA__*/null;
+const $ = id => document.getElementById(id);
 const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const fmtTime = iso => new Date(iso).toLocaleString(undefined, {weekday:"short", day:"numeric", month:"short", hour:"2-digit", minute:"2-digit"});
-const form = f => `<span class="form">${[...(f||"")].map(x => `<i class="${x}">${x}</i>`).join("")}</span>`;
-
+const fmtHour = iso => new Date(iso).toLocaleTimeString(undefined, {hour:"2-digit", minute:"2-digit"});
+const fmtDay = iso => new Date(iso).toLocaleDateString(undefined, {weekday:"long", day:"numeric", month:"long"});
+const shortDay = d => new Date(d + "T12:00Z").toLocaleDateString(undefined, {day:"numeric", month:"short"});
+const form = f => `<span class="form" aria-label="form ${esc(f)}">${[...(f||"")].map(x => `<i class="${x === "W" ? "W" : "L"}">${x === "W" ? "W" : "L"}</i>`).join("")}</span>`;
+const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const bt = DATA.backtest;
-document.getElementById("updated").textContent =
-  `Updated ${fmtTime(DATA.updated)} · auto-refreshes every 30 min · ${DATA.history_matches.toLocaleString()} past matches since 2023 (ESPN)`;
-document.getElementById("stats").innerHTML = [
-  ["Picked the winner", bt.accuracy + "%", `${bt.matches.toLocaleString()} matches tested`],
-  ["Elo rating alone", bt.elo_only_accuracy + "%", "baseline to beat"],
-  ["Brier score", bt.brier, "lower is better, coin flip = 0.25"],
-  ["80%+ picks were right", bt.high.accuracy + "%", `${bt.high.matches.toLocaleString()} matches, ${bt.high.share}% of all`],
-  ["Upcoming matches", DATA.matches.length, "next 3 weeks on ESPN"],
-].map(([k, v, s]) => `<div class="stat"><span class="mute">${esc(k)}</span><b>${esc(v)}</b><span class="mute">${esc(s)}</span></div>`).join("");
 
-document.getElementById("calib").innerHTML = "<tr><th>Model confidence</th><th>Matches</th><th>Predicted</th><th>Actually won</th></tr>" +
-  bt.buckets.map(b => `<tr><td>${esc(b.range)}</td><td>${b.matches}</td><td>${b.predicted}%</td><td>${b.actual}%</td></tr>`).join("");
-function renderLast100() {
-  const only = document.getElementById("high").checked;
-  const rows = bt.last100.filter(r => !only || r.prob >= 80);
-  document.getElementById("last100sum").textContent =
-    `Picked the right winner in ${rows.filter(r => r.correct).length} of ${rows.length}${only ? " (80%+ picks only)" : ""}. Each pick used only results from before that match.`;
-  document.getElementById("last100").innerHTML = "<tr><th>Date</th><th>Event</th><th>Model picked</th><th>Chance</th><th>Winner</th><th></th></tr>" +
-  rows.map(r => `<tr><td>${esc(r.date.slice(0, 10))}</td><td>${esc(r.tour)} ${esc(r.event)}, ${esc(r.round)}</td><td>${esc(r.pick)} <span class="mute">vs ${esc(r.other)}</span></td><td>${r.prob}%</td><td>${esc(r.winner)}</td><td>${r.correct ? "✅" : "❌"}</td></tr>`).join("");
+/* theme: OS default, toggle remembered */
+document.documentElement.dataset.theme = localStorage.getItem("theme") || (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+$("theme").onclick = () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
+  document.documentElement.dataset.theme = t; localStorage.setItem("theme", t); drawAll(); };
+
+/* tooltip */
+const tip = $("tip");
+function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1;
+  const x = Math.min(e.clientX + 14, innerWidth - tip.offsetWidth - 8);
+  const y = e.clientY + 14 + tip.offsetHeight > innerHeight ? e.clientY - tip.offsetHeight - 10 : e.clientY + 14;
+  tip.style.left = x + "px"; tip.style.top = y + "px"; }
+const hideTip = () => tip.style.opacity = 0;
+const bindTips = root => root.querySelectorAll("[data-tip]").forEach(el => {
+  el.addEventListener("mousemove", e => showTip(e, el.dataset.tip)); el.addEventListener("mouseleave", hideTip); });
+
+/* ---------- charts: plain SVG, one y-axis, crosshair + tooltip ---------- */
+function lineChart(el, series, {h = 220, yFmt = v => v, xFmt = x => x, ref} = {}) {
+  const w = Math.max(el.clientWidth || 500, 260), m = {l: 42, r: 58, t: 12, b: 26};
+  const n = series[0].pts.length;
+  const all = series.flatMap(s => s.pts).concat(ref != null ? [ref] : []);
+  let lo = Math.min(...all), hi = Math.max(...all); const pad = (hi - lo) * .12 || 5; lo -= pad; hi += pad;
+  const X = i => m.l + (n < 2 ? (w - m.l - m.r) / 2 : i * (w - m.l - m.r) / (n - 1));
+  const Y = v => m.t + (hi - v) / (hi - lo) * (h - m.t - m.b);
+  let g = "";
+  for (let i = 0; i <= 4; i++) { const v = lo + i * (hi - lo) / 4;
+    g += `<line x1="${m.l}" x2="${w - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css("--grid")}"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${esc(yFmt(v))}</text>`; }
+  if (ref != null) g += `<line x1="${m.l}" x2="${w - m.r}" y1="${Y(ref)}" y2="${Y(ref)}" stroke="${css("--mute")}" stroke-dasharray="3 4"/>`;
+  const every = Math.ceil(n / Math.max(2, Math.floor((w - m.l - m.r) / 72)));
+  for (let i = 0; i < n; i++) if (i % every === 0 && (n - 1 - i >= every / 2 || i === n - 1)) g += `<text x="${X(i)}" y="${h - 6}" text-anchor="middle">${esc(xFmt(i))}</text>`;
+  series.forEach(s => {
+    g += `<path d="${s.pts.map((v, i) => `${i ? "L" : "M"}${X(i).toFixed(1)},${Y(v).toFixed(1)}`).join("")}" fill="none" stroke="${s.color}" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>`;
+    const L = n - 1;
+    g += `<circle cx="${X(L)}" cy="${Y(s.pts[L])}" r="4" fill="${s.color}" stroke="${css("--card")}" stroke-width="2"/><text class="lbl" x="${X(L) + 8}" y="${Y(s.pts[L]) + 4}">${esc(yFmt(s.pts[L]))}</text>`;
+  });
+  g += `<line class="xh" y1="${m.t}" y2="${h - m.b}" stroke="${css("--mute")}" opacity="0"/>` + series.map((s, k) => `<circle class="hd${k}" r="4" fill="${s.color}" stroke="${css("--card")}" stroke-width="2" opacity="0"/>`).join("");
+  el.innerHTML = `<svg width="${w}" height="${h}" role="img" aria-label="${esc(series.map(s => s.name).join(" and "))}">${g}<rect class="hit" x="${m.l - 10}" y="0" width="${w - m.l - m.r + 20}" height="${h}" fill="transparent"/></svg>`;
+  const svg = el.querySelector("svg"), xh = svg.querySelector(".xh"), hit = svg.querySelector(".hit");
+  hit.addEventListener("mousemove", e => {
+    const r = svg.getBoundingClientRect(), i = Math.max(0, Math.min(n - 1, Math.round((e.clientX - r.left - m.l) / ((w - m.l - m.r) / Math.max(1, n - 1)))));
+    xh.setAttribute("x1", X(i)); xh.setAttribute("x2", X(i)); xh.setAttribute("opacity", .45);
+    series.forEach((s, k) => { const c = svg.querySelector(".hd" + k); c.setAttribute("cx", X(i)); c.setAttribute("cy", Y(s.pts[i])); c.setAttribute("opacity", 1); });
+    showTip(e, `<b>${esc(xFmt(i))}</b>` + series.map(s => `<br><span class="dot" style="background:${s.color}"></span>${esc(s.name)}: ${esc(yFmt(s.pts[i]))}${s.extra ? esc(s.extra(i)) : ""}`).join(""));
+  });
+  hit.addEventListener("mouseleave", () => { hideTip(); xh.setAttribute("opacity", 0); series.forEach((s, k) => svg.querySelector(".hd" + k).setAttribute("opacity", 0)); });
 }
-document.getElementById("weights").innerHTML = "<tr><th>Factor</th><th>Weight</th></tr>" +
-  DATA.weights.map(w => `<tr><td>${esc(w.factor)}</td><td>${w.weight > 0 ? "+" : ""}${w.weight}</td></tr>`).join("");
 
-function card(m) {
-  const pa = m.prob_a, pb = +(100 - pa).toFixed(1);
-  const wx = m.weather ? ` · ${Math.round(m.weather.temp)}°C, wind ${Math.round(m.weather.wind)} km/h${m.weather.rain > 1 ? ", rain " + m.weather.rain + " mm" : ""}` : "";
-  const why = m.why.length ? m.why.map(w => `<tr><td>${esc(w.factor)}</td><td class="why-${w.favours}">${esc(w.favours === "a" ? m.a.name : m.b.name)}</td><td>${w.weight}</td></tr>`).join("")
-                           : `<tr><td colspan="3">No strong edges, ratings are close.</td></tr>`;
-  const row = (k, a, b) => `<tr><td>${esc(k)}</td><td>${a}</td><td>${b}</td></tr>`;
-  return `<div class="match">
-    <div class="top"><span>${esc(fmtTime(m.date))} · ${esc(m.tour)} · ${esc(m.event)} · ${esc(m.round)}</span>
-      <span>${esc(m.surface)} · best of ${m.best_of}${m.city ? " · " + esc(m.city) : ""}${esc(wx)}</span></div>
-    <div class="players">
-      <div class="pl">${esc(m.a.name)}<small>${esc(m.a.country)} · Elo ${m.a.elo}</small></div>
-      <div><span class="chip ${esc(m.confidence)}">${esc(m.confidence)}</span></div>
-      <div class="pl right">${esc(m.b.name)}<small>${esc(m.b.country)} · Elo ${m.b.elo}</small></div>
+function hBars(el, rows, {fmt = v => v, max, min = 0, color = () => css("--a"), tipf, diverge = false} = {}) {
+  const w = Math.max(el.clientWidth || 500, 260), lw = Math.min(210, w * .42), rh = 28, h = rows.length * rh + 6, vw = w - lw - 60;
+  const hi = max ?? Math.max(...rows.map(r => Math.abs(r.v))), z = diverge ? lw + vw / 2 : lw;
+  const S = v => diverge ? v / hi * vw / 2 : (v - min) / (hi - min) * vw;
+  let g = diverge ? `<line x1="${z}" x2="${z}" y1="0" y2="${h}" stroke="${css("--line")}"/>` : "";
+  rows.forEach((r, i) => { const y = i * rh + 3, len = Math.max(2, Math.abs(S(r.v))), neg = diverge && r.v < 0, x = neg ? z - len : z;
+    g += `<g data-tip="${esc(tipf ? tipf(r) : r.label + ": " + fmt(r.v))}"><rect x="0" y="${y}" width="${w}" height="${rh}" fill="transparent"/>
+      <text class="lbl" x="${lw - 10}" y="${y + 18}" text-anchor="end">${esc(r.label)}</text>
+      <rect x="${x}" y="${y + 7}" width="${len}" height="${rh - 14}" rx="4" fill="${color(r)}"/>
+      <text x="${neg ? x - 6 : x + len + 6}" y="${y + 18}" text-anchor="${neg ? "end" : "start"}">${esc(fmt(r.v))}</text></g>`; });
+  el.innerHTML = `<svg width="${w}" height="${h}" role="img">${g}</svg>`; bindTips(el);
+}
+
+function calibChart(el) {
+  const w = Math.max(el.clientWidth || 400, 260), h = 250, m = {l: 42, r: 16, t: 10, b: 30};
+  const X = v => m.l + (v - 50) / 50 * (w - m.l - m.r), Y = v => m.t + (100 - v) / 50 * (h - m.t - m.b);
+  let g = "";
+  [50, 60, 70, 80, 90, 100].forEach(v => g += `<line x1="${m.l}" x2="${w - m.r}" y1="${Y(v)}" y2="${Y(v)}" stroke="${css("--grid")}"/><text x="${m.l - 6}" y="${Y(v) + 4}" text-anchor="end">${v}%</text><text x="${X(v)}" y="${h - 10}" text-anchor="middle">${v}%</text>`);
+  g += `<line x1="${X(50)}" y1="${Y(50)}" x2="${X(100)}" y2="${Y(100)}" stroke="${css("--mute")}" stroke-dasharray="4 4"/>`;
+  g += `<text x="${w - m.r}" y="${h - 26}" text-anchor="end">model said →</text><text x="${m.l + 6}" y="${m.t + 12}">↑ pick actually won</text>`;
+  const mx = Math.max(...bt.buckets.map(b => b.matches));
+  bt.buckets.forEach(b => g += `<g data-tip="<b>${esc(b.range)} sure</b><br>Said ${b.predicted}% · won ${b.actual}%<br>${b.matches.toLocaleString()} matches">
+    <circle cx="${X(b.predicted)}" cy="${Y(b.actual)}" r="${6 + 10 * Math.sqrt(b.matches / mx)}" fill="${css("--a")}" fill-opacity=".85" stroke="${css("--card")}" stroke-width="2"/></g>`);
+  el.innerHTML = `<svg width="${w}" height="${h}" role="img" aria-label="Predicted vs actual">${g}</svg>`; bindTips(el);
+}
+
+function spark(hist) {
+  if (!hist?.length) return "";
+  const v = hist.map(h => h[1]), lo = Math.min(...v), hi = Math.max(...v), w = 90, h = 24;
+  const d = v.map((x, i) => `${i ? "L" : "M"}${(i / Math.max(1, v.length - 1) * (w - 4) + 2).toFixed(1)},${(h - 3 - (x - lo) / ((hi - lo) || 1) * (h - 6)).toFixed(1)}`).join("");
+  return `<svg width="${w}" height="${h}" aria-hidden="true"><path d="${d}" fill="none" stroke="${css("--a")}" stroke-width="1.6" stroke-linejoin="round"/></svg>`;
+}
+
+/* ---------- header tiles ---------- */
+$("tiles").innerHTML = [
+  ["Picked the winner", bt.accuracy + "%", `${bt.matches.toLocaleString()} unseen matches, last 12 months`],
+  ["80%+ picks right", bt.high.accuracy + "%", `${bt.high.share}% of all matches are 80%+`],
+  ["Beats Elo alone by", "+" + (bt.accuracy - bt.elo_only_accuracy).toFixed(1) + " pts", `Elo alone: ${bt.elo_only_accuracy}%`],
+  ["Last 100 matches", bt.last100_correct + " / 100", "picked correctly"],
+  ["Coming up", DATA.matches.length + " matches", `${(DATA.events || []).length} tournaments in the next 10 weeks`],
+].map(([k, v, s]) => `<div class="tile"><div class="k">${esc(k)}</div><div class="v">${esc(v)}</div><div class="s">${esc(s)}</div></div>`).join("");
+$("updated").textContent = `Updated ${fmtTime(DATA.updated)} · refreshes every 6 hours · built from ${DATA.history_matches.toLocaleString()} matches since 2023`;
+
+/* ---------- controls ---------- */
+function seg(el, opts, val, onChange) {
+  el.innerHTML = opts.map(([v, l]) => `<button aria-pressed="${v === val}" data-v="${esc(v)}">${esc(l)}</button>`).join("");
+  el.querySelectorAll("button").forEach(b => b.onclick = () => { el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); onChange(b.dataset.v); });
+}
+const state = {tour: "", tour2: "", rkTour: "ATP", rkSurf: "elo", open: new Set(), rkOpen: null};
+const TOUR_OPTS = [["", "All"], ["ATP", "ATP"], ["WTA", "WTA"], ["SLAM", "Grand Slams"]];
+const tourOk = (x, t) => !t || (t === "SLAM" ? x.slam : x.tour === t);
+const last = name => name.split(" ").slice(-1)[0];
+
+/* ---------- matches ---------- */
+function whyBars(m) {
+  if (!m.why.length) return `<div class="sub">No strong edges, the two are close.</div>`;
+  const mx = Math.max(...m.why.map(w => w.weight));
+  return m.why.map(w => `<div style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;align-items:center;font-size:12.5px;margin:5px 0">
+      <span style="color:var(--ink2)">${esc(w.factor)}</span>
+      <span style="display:flex;align-items:center;gap:6px"><span style="height:10px;width:${Math.max(4, w.weight / mx * 75)}%;background:var(--${w.favours});border-radius:4px"></span><span style="color:var(--mute);white-space:nowrap">${esc(last(w.favours === "a" ? m.a.name : m.b.name))}</span></span></div>`).join("");
+}
+function matchCard(m, idx) {
+  const pa = m.prob_a, pb = +(100 - pa).toFixed(1), open = state.open.has(idx), favA = pa >= 50;
+  const wx = m.weather ? ` · ${Math.round(m.weather.temp)}°C · wind ${Math.round(m.weather.wind)} km/h${m.weather.rain > 1 ? " · rain " + m.weather.rain + " mm" : ""}` : "";
+  const row = (k, a, b) => `<tr><td>${esc(k)}</td><td class="n">${a}</td><td class="n">${b}</td></tr>`;
+  return `<article class="match">
+    <div class="mhead"><span>${esc(fmtHour(m.date))} · <b style="color:var(--ink2)">${esc(m.event)}</b> · ${esc(m.round)} ${m.slam ? '<span class="chip slam">Grand Slam</span>' : ""}</span>
+      <span>${esc(m.tour)} · ${esc(m.surface)} · best of ${m.best_of}${m.city ? " · " + esc(m.city) : ""}${esc(wx)}</span></div>
+    <div class="mbody" data-idx="${idx}" role="button" tabindex="0" aria-expanded="${open}">
+      <div class="vs">
+        <div class="pn"><span class="dot" style="background:var(--a)"></span>${esc(m.a.name)}<small>${esc(m.a.country)} · Elo ${m.a.elo} · ${form(m.a.form)}</small></div>
+        <span class="chip ${esc(m.confidence.replace(" ", ""))}">${esc(m.confidence)}</span>
+        <div class="pn r">${esc(m.b.name)}<span class="dot" style="background:var(--b);margin:0 0 0 6px"></span><small>${form(m.b.form)} · Elo ${m.b.elo} · ${esc(m.b.country)}</small></div>
+      </div>
+      <div class="vs" style="margin-top:4px"><span class="pct" style="${favA ? "" : "color:var(--mute)"}">${pa}%</span><span></span><span class="pct r" style="${favA ? "color:var(--mute)" : ""}">${pb}%</span></div>
+      <div class="pbar" aria-label="${esc(m.a.name)} ${pa}%, ${esc(m.b.name)} ${pb}%"><span style="width:${pa}%"></span><span style="width:${pb}%"></span></div>
+      <div class="more">${open ? "▾ Hide details" : "▸ Why, rating history and head to head"}</div>
     </div>
-    <div class="players" style="margin:0 0 4px"><span class="pct" style="color:var(--a)">${pa}%</span><span></span><span class="pct right" style="color:var(--b)">${pb}%</span></div>
-    <div class="prob"><span style="width:${pa}%"></span></div>
-    <details><summary>Why, and the numbers</summary>
-      <table><tr><th>Biggest reasons</th><th>Favours</th><th>Pull</th></tr>${why}</table>
-      <table><tr><th></th><th>${esc(m.a.name)}</th><th>${esc(m.b.name)}</th></tr>
-        ${row("Overall Elo", m.a.elo, m.b.elo)}
-        ${row("Elo on " + m.surface.split(" ")[0], m.a.selo, m.b.selo)}
-        ${row("Last 5 (newest right)", form(m.a.form), form(m.b.form))}
-        ${row("Head to head", m.h2h[0], m.h2h[1])}
-        ${row("Matches in data", m.a.matches, m.b.matches)}
-      </table></details>
-  </div>`;
+    ${open ? `<div class="detail">
+      <div><h3>Biggest reasons</h3>${whyBars(m)}</div>
+      <div><h3>Rating over their recent matches</h3>
+        <div class="legend"><span><i style="background:var(--a)"></i>${esc(m.a.name)}</span><span><i style="background:var(--b)"></i>${esc(m.b.name)}</span></div>
+        <div class="elochart" data-idx="${idx}"></div></div>
+      <div><h3>Head to head and numbers</h3><table><tr><th></th><th class="n">${esc(last(m.a.name))}</th><th class="n">${esc(last(m.b.name))}</th></tr>
+        ${row("Wins vs each other", m.h2h[0], m.h2h[1])}${row("Overall Elo", m.a.elo, m.b.elo)}
+        ${row("Elo on " + m.surface.split(" ")[0], m.a.selo, m.b.selo)}${row("Matches in data", m.a.matches, m.b.matches)}
+        ${row("Last 5 (newest right)", form(m.a.form), form(m.b.form))}</table></div>
+    </div>` : ""}
+  </article>`;
+}
+function renderMatches() {
+  const c = $("conf").value, q = $("q").value.toLowerCase().trim(), only = $("high").checked, sort = $("sort").value;
+  const conf = m => Math.max(m.prob_a, 100 - m.prob_a);
+  const rows = DATA.matches.map((m, i) => [m, i]).filter(([m]) => tourOk(m, state.tour) && (!c || m.confidence === c) &&
+    (!only || conf(m) >= 80) && (!q || (m.a.name + " " + m.b.name + " " + m.event).toLowerCase().includes(q)));
+  if (sort === "conf") rows.sort((x, y) => conf(y[0]) - conf(x[0]));
+  if (sort === "close") rows.sort((x, y) => conf(x[0]) - conf(y[0]));
+  $("count").textContent = `${rows.length} of ${DATA.matches.length} matches`;
+  let html = "", lastDay = "";
+  rows.forEach(([m, i]) => { const d = fmtDay(m.date); if (sort === "time" && d !== lastDay) { html += `<div class="day">${esc(d)}</div>`; lastDay = d; } html += matchCard(m, i); });
+  const next = (DATA.events || []).find(e => !e.predicted && e.start >= DATA.today && tourOk(e, state.tour));
+  $("list").innerHTML = html || `<div class="empty">${DATA.matches.length ? "No matches fit these filters." :
+    "No singles matches with both players known yet. The tour is in its off-season (late Nov to late Dec)."}
+    ${next ? `<br>Next up: <b>${esc(next.name)}</b> (${esc(next.tour)}), from ${esc(shortDay(next.start))}. <a href="#events">See all tournaments →</a>` : ""}</div>`;
+  $("list").querySelectorAll(".mbody").forEach(el => {
+    const t = () => { const i = +el.dataset.idx; state.open.has(i) ? state.open.delete(i) : state.open.add(i); renderMatches(); };
+    el.onclick = t; el.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t(); } };
+  });
+  $("list").querySelectorAll(".elochart").forEach(el => { const m = DATA.matches[+el.dataset.idx];
+    const n = Math.min(m.a.hist?.length || 0, m.b.hist?.length || 0);
+    if (n < 2) { el.innerHTML = '<div class="sub">Not enough history yet.</div>'; return; }
+    lineChart(el, [{name: m.a.name, color: css("--a"), pts: m.a.hist.slice(-n).map(h => h[1])}, {name: m.b.name, color: css("--b"), pts: m.b.hist.slice(-n).map(h => h[1])}],
+      {h: 180, yFmt: v => Math.round(v), xFmt: i => n - 1 - i ? `${n - 1 - i} matches ago` : "latest"}); });
+}
+seg($("tourSeg"), TOUR_OPTS, "", v => { state.tour = v; renderMatches(); });
+["conf", "sort", "q", "high"].forEach(id => $(id).addEventListener("input", renderMatches));
+
+/* ---------- tournaments ---------- */
+function renderEvents() {
+  const q = $("q2").value.toLowerCase().trim(), groups = {};
+  (DATA.events || []).filter(e => tourOk(e, state.tour2) && (!q || (e.name + " " + e.favourites.map(f => f.name).join(" ")).toLowerCase().includes(q)))
+    .forEach(e => (groups[new Date(e.start + "T12:00Z").toLocaleDateString(undefined, {month: "long", year: "numeric"})] ||= []).push(e));
+  $("evlist").innerHTML = Object.entries(groups).map(([k, list]) => `<div class="day">${esc(k)}</div><div class="evs">` + list.map(e => `<div class="ev ${e.slam ? "slamcard" : ""}">
+      <h3>${esc(e.name)} ${e.slam ? '<span class="chip slam">Grand Slam</span>' : ""}</h3>
+      <div class="sub">${esc(e.tour)} · ${esc(shortDay(e.start))} to ${esc(shortDay(e.end))} · ${esc(e.surface)}${e.venue ? " · " + esc(e.venue) : ""}</div>
+      <div style="margin-top:8px">${e.predicted ? `<a href="#matches" data-ev="${esc(e.name)}" class="chip Strong">${e.predicted} matches predicted →</a>` : '<span class="chip">Draw not out yet</span>'}</div>
+      <div class="sub" style="margin-top:10px">Strongest on ${esc(e.surface.split(" ")[0])} right now${/next gen/i.test(e.name) ? " (20 and under)" : ""}, may not all enter:</div>
+      <ol>${e.favourites.map(f => `<li><div><span>${esc(f.name)} <span class="sub">${esc(f.country)}</span></span><span>${form(f.form)} <b style="font-variant-numeric:tabular-nums">${f.rating}</b></span></div></li>`).join("")}</ol>
+    </div>`).join("") + `</div>`).join("") || `<div class="empty" style="margin-top:12px">No tournaments for this filter.</div>`;
+  $("evlist").querySelectorAll("[data-ev]").forEach(a => a.onclick = () => { $("q").value = a.dataset.ev; });
+}
+seg($("tourSeg2"), TOUR_OPTS, "", v => { state.tour2 = v; renderEvents(); });
+$("q2").addEventListener("input", renderEvents);
+
+/* ---------- rankings ---------- */
+const SURF = [["elo", "Overall"], ["hard", "Hard"], ["clay", "Clay"], ["grass", "Grass"]];
+function renderRankings() {
+  const q = $("q3").value.toLowerCase().trim(), key = state.rkSurf;
+  const rows = [...(DATA.rankings?.[state.rkTour] || [])].sort((a, b) => b[key] - a[key]);
+  const shown = rows.map((r, i) => [r, i + 1]).filter(([r]) => !q || (r.name + " " + r.country).toLowerCase().includes(q));
+  $("rkcount").textContent = `${shown.length} players`;
+  $("rk").innerHTML = `<thead><tr><th class="n">#</th><th>Player</th><th class="n">Age</th><th class="n">${esc(SURF.find(s => s[0] === key)[1])} rating</th><th class="n">Last 60 days</th><th>Last 10</th><th>Trend</th><th class="n">Matches</th></tr></thead><tbody>` +
+    shown.map(([r, rank]) => `<tr class="rankrow" data-name="${esc(r.name)}" tabindex="0" aria-expanded="${state.rkOpen === r.name}"><td class="n">${rank}</td><td><b>${esc(r.name)}</b> <span class="sub">${esc(r.country)}</span></td>
+      <td class="n">${r.age ?? "-"}</td><td class="n"><b>${r[key]}</b></td>
+      <td class="n ${r.trend > 0 ? "up" : r.trend < 0 ? "down" : ""}">${r.trend > 0 ? "▲ +" + r.trend : r.trend < 0 ? "▼ " + r.trend : "no matches"}</td>
+      <td>${form(r.form)}</td><td>${spark(r.hist)}</td><td class="n">${r.matches}</td></tr>` +
+      (state.rkOpen === r.name ? `<tr><td colspan="8" style="background:var(--card2)"><div class="sub">${esc(r.name)}: overall rating over the last ${r.hist.length} matches · last played ${esc(shortDay(r.last))}</div><div class="rkchart"></div></td></tr>` : "")).join("") + "</tbody>";
+  $("rk").querySelectorAll(".rankrow").forEach(tr => { const t = () => { state.rkOpen = state.rkOpen === tr.dataset.name ? null : tr.dataset.name; renderRankings(); };
+    tr.onclick = t; tr.onkeydown = e => { if (e.key === "Enter") t(); }; });
+  const box = $("rk").querySelector(".rkchart");
+  if (box) { const r = rows.find(x => x.name === state.rkOpen);
+    lineChart(box, [{name: r.name, color: css("--a"), pts: r.hist.map(h => h[1])}], {h: 190, yFmt: v => Math.round(v), xFmt: i => shortDay(r.hist[i][0])}); }
+}
+seg($("rkTour"), [["ATP", "ATP"], ["WTA", "WTA"]], "ATP", v => { state.rkTour = v; state.rkOpen = null; renderRankings(); });
+seg($("rkSurf"), SURF, "elo", v => { state.rkSurf = v; renderRankings(); });
+$("q3").addEventListener("input", renderRankings);
+
+/* ---------- accuracy ---------- */
+function renderLast100() {
+  const hiOnly = $("l100high").checked, miss = $("l100miss").checked;
+  const base = bt.last100.filter(r => !hiOnly || r.prob >= 80), rows = base.filter(r => !miss || !r.correct);
+  $("l100sum").textContent = `Right in ${base.filter(r => r.correct).length} of ${base.length}${hiOnly ? " (80%+ picks)" : ""}. Each pick used only results from before that match.`;
+  $("l100").innerHTML = `<thead><tr><th>Date</th><th>Match</th><th>Model picked</th><th class="n">Chance</th><th>Winner</th><th>Result</th></tr></thead><tbody>` +
+    rows.map(r => `<tr><td>${esc(shortDay(r.date.slice(0, 10)))}</td><td>${esc(r.tour)} ${esc(r.event)} <span class="sub">${esc(r.round)}</span></td>
+      <td>${esc(r.pick)} <span class="sub">vs ${esc(r.other)}</span></td><td class="n">${r.prob}%</td><td>${esc(r.winner)}</td>
+      <td>${r.correct ? '<span class="ok">✓ Right</span>' : '<span class="no">✗ Wrong</span>'}</td></tr>`).join("") + "</tbody>";
+}
+["l100high", "l100miss"].forEach(id => $(id).addEventListener("input", renderLast100));
+
+function drawAll() {
+  const vis = p => !document.querySelector(`[data-panel="${p}"]`).hidden;
+  if (vis("matches")) renderMatches();
+  if (vis("rankings")) renderRankings();
+  if (vis("accuracy")) {
+    const mo = (bt.monthly || []).filter(r => r.n >= 50), mf = i => new Date(mo[i].key + "-15").toLocaleDateString(undefined, {month: "short", year: "2-digit"});
+    if (mo.length) lineChart($("cMonthly"), [
+      {name: "This model", color: css("--a"), pts: mo.map(r => r.acc), extra: i => ` (${mo[i].n.toLocaleString()} matches)`},
+      {name: "Elo alone", color: css("--b"), pts: mo.map(r => r.elo)}], {yFmt: v => v.toFixed(0) + "%", xFmt: mf, ref: 50});
+    calibChart($("cCalib"));
+    hBars($("cSplits"), (bt.splits || []).map(s => ({label: s.key[0].toUpperCase() + s.key.slice(1), v: s.acc, n: s.n, elo: s.elo})), {min: 50, max: 80, fmt: v => v + "%",
+      tipf: r => `<b>${esc(r.label)}</b><br>Model ${r.v}% · Elo alone ${r.elo}%<br>${r.n.toLocaleString()} matches`});
+    hBars($("cBuckets"), bt.buckets.map(b => ({label: b.range + " sure", v: b.actual, n: b.matches, p: b.predicted})), {min: 40, max: 100, fmt: v => v + "%",
+      tipf: r => `<b>${esc(r.label)}</b><br>Won ${r.v}% (model said ${r.p}%)<br>${r.n.toLocaleString()} matches`});
+  }
+  if (vis("model")) hBars($("cWeights"), DATA.weights.map(w => ({label: w.factor, v: w.weight})), {diverge: true,
+    color: r => r.v >= 0 ? css("--a") : css("--b"), fmt: v => (v > 0 ? "+" : "") + v,
+    tipf: r => `<b>${esc(r.label)}</b><br>${r.v >= 0 ? "Being ahead on this raises the win chance" : "Model leans against this (corrects overlap with a bigger factor)"}<br>Strength ${Math.abs(r.v)}`});
 }
 
-function render() {
-  const t = tour.value, c = conf.value, q = document.getElementById("q").value.toLowerCase();
-  const only = document.getElementById("high").checked;
-  const rows = DATA.matches.filter(m => (!t || m.tour === t) && (!c || m.confidence === c) &&
-    (!only || Math.max(m.prob_a, 100 - m.prob_a) >= 80) &&
-    (!q || (m.a.name + m.b.name + m.event).toLowerCase().includes(q)));
-  document.getElementById("count").textContent = `${rows.length} matches`;
-  document.getElementById("list").innerHTML = rows.length ? rows.map(card).join("") :
-    `<div class="empty">No ATP or WTA singles matches with both players known in the next 3 weeks.<br>The tour is in its off-season (late Nov to late Dec). Matches appear here as soon as ESPN publishes the draw.</div>`;
+/* ---------- tabs, deep-linkable (#rankings etc.) ---------- */
+const TITLES = {matches: "Upcoming matches", events: "Tournaments coming up", rankings: "Player ratings", accuracy: "How accurate is it?", model: "How the model decides"};
+function show(tab) {
+  if (!TITLES[tab]) tab = DATA.matches.length ? "matches" : "events";
+  document.querySelectorAll("[data-panel]").forEach(s => s.hidden = s.dataset.panel !== tab);
+  document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
+  $("title").textContent = TITLES[tab];
+  if (tab === "events") renderEvents();
+  if (tab === "accuracy") renderLast100();
+  drawAll();
 }
-["tour", "conf", "q", "high"].forEach(id => document.getElementById(id).addEventListener("input", () => { render(); renderLast100(); }));
-render(); renderLast100();
+document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { location.hash = b.dataset.tab; });
+addEventListener("hashchange", () => show(location.hash.slice(1)));
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(drawAll, 150); });
+show(location.hash.slice(1));
 </script>
 </body>
 </html>

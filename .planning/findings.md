@@ -7,3 +7,6 @@
 - 29 Nov 2026: no tour matches (off-season). Next: Next Gen Finals 8 Dec, then late-Dec season start.
 - Open-Meteo: archive + forecast + geocoding free, no key.
 - 28 Nov: experiment 6 (history from 2019, 60k matches) = 66.2%, Brier 0.2120 vs 66.3%/0.2116 from 2023. No gain, not shipped. START stays 2023.
+- 28 Nov round 2: ESPN core API sports.core.api.espn.com/v2/sports/tennis/leagues/{atp|wta}/athletes/{id} gives dateOfBirth, height, hand (LEFT/RIGHT). Cached slim in cache/athletes/. exp2.py tests age/height/lefty/uncertainty/level + MLP.
+- Literature: odds ~72% best, Elo ~70% (Kovalchik 2016, ATP only); 2026 benchmark preprint: tuned Elo 65.9%, best of 10 ML 66.3% on universally available features (= us). Previous round: HGB/blend/per-tour/isotonic all lost to LR.
+- Round 2 results (exp2.py): age = only factor that helped val AND test (test ll 0.6104->0.6080, CI of gain [0.0015,0.0034]); accuracy flat 66.3%. Height, lefty, uncertainty x Elo, tournament level, qualifying, slam K weighting, MLP neural net: no reliable gain. Shipped age + weights table now shows weight x spread (comparable). NOT committed yet (needs user yes).
