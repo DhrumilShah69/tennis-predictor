@@ -38,7 +38,7 @@
   .tile .k { color:var(--mute); font-size:12.5px; }
   .tile .v { font-size:26px; font-weight:700; letter-spacing:-.02em; margin:2px 0; font-variant-numeric:tabular-nums; }
   .tile .s { color:var(--mute); font-size:12px; }
-  section[hidden] { display:none; }
+  section[hidden], .tiles[hidden] { display:none; }
   .panel { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:16px 18px; box-shadow:var(--shadow); margin-top:14px; min-width:0; }
   .panel h2 { font-size:15px; margin:0 0 2px; }
   .grid2 { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr)); gap:14px; }
@@ -101,18 +101,51 @@
   .rankrow { cursor:pointer; }
   .prose p { margin:8px 0; color:var(--ink2); font-size:13.5px; max-width:820px; }
   :focus-visible { outline:2px solid var(--accent); outline-offset:2px; border-radius:6px; }
-  @media (max-width:640px) { .brand span.t { display:none; } .pct { font-size:20px; } .pn { font-size:14.5px; } .hero h1 { font-size:20px; } }
+  nav button .ic { display:none; }
+  .sm { display:none; }
+  /* tablets */
+  @media (max-width:900px) { .wrap { padding:0 16px; } .tiles { grid-template-columns:repeat(3,1fr); } }
+  /* phones: bottom tab bar, compact tiles, slimmer tables */
+  @media (max-width:700px) {
+    body { font-size:14px; padding-bottom:calc(70px + env(safe-area-inset-bottom)); }
+    .top { backdrop-filter:none; background:var(--bg); } /* a filtered parent would trap the fixed tab bar */
+    .bar { height:52px; justify-content:space-between; }
+    nav { position:fixed; left:0; right:0; bottom:0; z-index:30; background:color-mix(in srgb, var(--card) 92%, transparent); backdrop-filter:blur(12px);
+          border-top:1px solid var(--line); padding:6px 4px calc(6px + env(safe-area-inset-bottom)); gap:0; justify-content:space-around; overflow:visible; }
+    nav button { flex:1; display:flex; flex-direction:column; align-items:center; gap:3px; padding:6px 2px; font-size:10.5px; min-height:50px; }
+    nav button .ic { display:block; font-size:18px; line-height:1; }
+    nav button[aria-selected="true"] { outline:0; box-shadow:none; background:none; color:var(--accent); font-weight:700; }
+    .hero { padding:14px 0 2px; } .hero h1 { font-size:20px; }
+    .tiles { grid-template-columns:1fr 1fr; gap:8px; margin:12px 0 4px; }
+    .tiles .tile:last-child { grid-column:1 / -1; }
+    .tile { padding:10px 12px; border-radius:12px; } .tile .v { font-size:20px; } .tile .k, .tile .s { font-size:11.5px; }
+    .filters { gap:6px; } .filters > * { flex:1 1 auto; }
+    input[type=search] { max-width:none; min-width:0; width:100%; flex-basis:100%; order:-1; }
+    .seg { width:100%; } .seg button { flex:1; padding:8px 4px; }
+    .count { width:100%; margin:0; }
+    .panel { padding:14px; } .grid2 { gap:0; }
+    .mhead { flex-direction:column; gap:2px; padding:10px 14px 0; } .mbody { padding:8px 14px 12px; }
+    .vs { gap:8px; } .pn { font-size:14.5px; } .pct { font-size:20px; }
+    .detail { padding:12px 14px; }
+    .scroll { max-height:none; overflow-x:auto; }
+    .hm { display:none; } .sm { display:inline; }
+    td, th { padding:8px 6px; }
+    select, input[type=search] { min-height:42px; font-size:16px; } /* 16px stops iOS zooming on focus */
+    .seg button { min-height:40px; }
+  }
+  @media (max-width:400px) { .hs { display:none; } .tile .s { display:none; } }
+  @media (hover:none) { tbody tr:hover { background:none; } }
 </style>
 </head>
 <body>
 <div class="top"><div class="wrap bar">
   <div class="brand"><span class="ball" aria-hidden="true"></span><span class="t">Tennis predictor</span></div>
   <nav role="tablist" id="tabs">
-    <button role="tab" data-tab="matches">Matches</button>
-    <button role="tab" data-tab="events">Tournaments</button>
-    <button role="tab" data-tab="rankings">Rankings</button>
-    <button role="tab" data-tab="accuracy">Accuracy</button>
-    <button role="tab" data-tab="model">How it works</button>
+    <button role="tab" data-tab="matches"><span class="ic" aria-hidden="true">🎾</span>Matches</button>
+    <button role="tab" data-tab="events"><span class="ic" aria-hidden="true">📅</span>Tournaments</button>
+    <button role="tab" data-tab="rankings"><span class="ic" aria-hidden="true">🏆</span>Rankings</button>
+    <button role="tab" data-tab="accuracy"><span class="ic" aria-hidden="true">📈</span>Accuracy</button>
+    <button role="tab" data-tab="model"><span class="ic" aria-hidden="true">💡</span>How it works</button>
   </nav>
   <button class="icon-btn" id="theme" title="Light / dark" aria-label="Switch light or dark">◐</button>
 </div></div>
@@ -158,9 +191,9 @@
         <div id="cCalib"></div></div>
     </div>
     <div class="grid2">
-      <div class="panel"><h2>Where it is strongest</h2><div class="sub">Accuracy over the last 12 months by tour, surface and event level. Hover for Elo-alone comparison.</div>
+      <div class="panel"><h2>Where it is strongest</h2><div class="sub">Accuracy over the last 12 months by tour, surface and event level. Tap or hover a bar to compare with Elo alone.</div>
         <div id="cSplits"></div></div>
-      <div class="panel"><h2>Hit rate by confidence</h2><div class="sub">How often the pick won in each confidence band. Hover for match counts.</div>
+      <div class="panel"><h2>Hit rate by confidence</h2><div class="sub">How often the pick won in each confidence band. Tap or hover for match counts.</div>
         <div id="cBuckets"></div></div>
     </div>
     <div class="panel"><h2>The last 100 finished matches</h2><div class="sub" id="l100sum"></div>
@@ -207,8 +240,12 @@ function showTip(e, html) { tip.innerHTML = html; tip.style.opacity = 1;
   const y = e.clientY + 14 + tip.offsetHeight > innerHeight ? e.clientY - tip.offsetHeight - 10 : e.clientY + 14;
   tip.style.left = x + "px"; tip.style.top = y + "px"; }
 const hideTip = () => tip.style.opacity = 0;
+let tipTimer; const touchHide = e => { if (e.pointerType !== "mouse") { clearTimeout(tipTimer); tipTimer = setTimeout(hideTip, 2200); } };
+addEventListener("scroll", hideTip, {passive: true});
 const bindTips = root => root.querySelectorAll("[data-tip]").forEach(el => {
-  el.addEventListener("mousemove", e => showTip(e, el.dataset.tip)); el.addEventListener("mouseleave", hideTip); });
+  el.addEventListener("pointermove", e => showTip(e, el.dataset.tip));
+  el.addEventListener("pointerdown", e => { showTip(e, el.dataset.tip); touchHide(e); });
+  el.addEventListener("pointerleave", e => { if (e.pointerType === "mouse") hideTip(); }); });
 
 /* ---------- charts: plain SVG, one y-axis, crosshair + tooltip ---------- */
 function lineChart(el, series, {h = 220, yFmt = v => v, xFmt = x => x, ref} = {}) {
@@ -232,25 +269,30 @@ function lineChart(el, series, {h = 220, yFmt = v => v, xFmt = x => x, ref} = {}
   g += `<line class="xh" y1="${m.t}" y2="${h - m.b}" stroke="${css("--mute")}" opacity="0"/>` + series.map((s, k) => `<circle class="hd${k}" r="4" fill="${s.color}" stroke="${css("--card")}" stroke-width="2" opacity="0"/>`).join("");
   el.innerHTML = `<svg width="${w}" height="${h}" role="img" aria-label="${esc(series.map(s => s.name).join(" and "))}">${g}<rect class="hit" x="${m.l - 10}" y="0" width="${w - m.l - m.r + 20}" height="${h}" fill="transparent"/></svg>`;
   const svg = el.querySelector("svg"), xh = svg.querySelector(".xh"), hit = svg.querySelector(".hit");
-  hit.addEventListener("mousemove", e => {
+  hit.style.touchAction = "pan-y";
+  const move = e => {
     const r = svg.getBoundingClientRect(), i = Math.max(0, Math.min(n - 1, Math.round((e.clientX - r.left - m.l) / ((w - m.l - m.r) / Math.max(1, n - 1)))));
     xh.setAttribute("x1", X(i)); xh.setAttribute("x2", X(i)); xh.setAttribute("opacity", .45);
     series.forEach((s, k) => { const c = svg.querySelector(".hd" + k); c.setAttribute("cx", X(i)); c.setAttribute("cy", Y(s.pts[i])); c.setAttribute("opacity", 1); });
     showTip(e, `<b>${esc(xFmt(i))}</b>` + series.map(s => `<br><span class="dot" style="background:${s.color}"></span>${esc(s.name)}: ${esc(yFmt(s.pts[i]))}${s.extra ? esc(s.extra(i)) : ""}`).join(""));
-  });
-  hit.addEventListener("mouseleave", () => { hideTip(); xh.setAttribute("opacity", 0); series.forEach((s, k) => svg.querySelector(".hd" + k).setAttribute("opacity", 0)); });
+    touchHide(e);
+  };
+  hit.addEventListener("pointermove", move); hit.addEventListener("pointerdown", move);
+  hit.addEventListener("pointerleave", e => { if (e.pointerType !== "mouse") return; hideTip(); xh.setAttribute("opacity", 0); series.forEach((s, k) => svg.querySelector(".hd" + k).setAttribute("opacity", 0)); });
 }
 
 function hBars(el, rows, {fmt = v => v, max, min = 0, color = () => css("--a"), tipf, diverge = false} = {}) {
-  const w = Math.max(el.clientWidth || 500, 260), lw = Math.min(210, w * .42), rh = 28, h = rows.length * rh + 6, vw = w - lw - 60;
+  const w = Math.max(el.clientWidth || 500, 240), stack = w < 480; // narrow screens: label above its bar
+  const lw = stack ? (diverge ? 46 : 0) : Math.min(210, w * .42), rh = stack ? 38 : 28, h = rows.length * rh + 6, vw = w - lw - 60;
   const hi = max ?? Math.max(...rows.map(r => Math.abs(r.v))), z = diverge ? lw + vw / 2 : lw;
   const S = v => diverge ? v / hi * vw / 2 : (v - min) / (hi - min) * vw;
+  const ly = stack ? 12 : 18, by = stack ? 18 : 7, bh = stack ? 12 : 14, vy = stack ? 28 : 18;
   let g = diverge ? `<line x1="${z}" x2="${z}" y1="0" y2="${h}" stroke="${css("--line")}"/>` : "";
   rows.forEach((r, i) => { const y = i * rh + 3, len = Math.max(2, Math.abs(S(r.v))), neg = diverge && r.v < 0, x = neg ? z - len : z;
     g += `<g data-tip="${esc(tipf ? tipf(r) : r.label + ": " + fmt(r.v))}"><rect x="0" y="${y}" width="${w}" height="${rh}" fill="transparent"/>
-      <text class="lbl" x="${lw - 10}" y="${y + 18}" text-anchor="end">${esc(r.label)}</text>
-      <rect x="${x}" y="${y + 7}" width="${len}" height="${rh - 14}" rx="4" fill="${color(r)}"/>
-      <text x="${neg ? x - 6 : x + len + 6}" y="${y + 18}" text-anchor="${neg ? "end" : "start"}">${esc(fmt(r.v))}</text></g>`; });
+      <text class="lbl" x="${stack ? 0 : lw - 10}" y="${y + ly}" text-anchor="${stack ? "start" : "end"}">${esc(r.label)}</text>
+      <rect x="${x}" y="${y + by}" width="${len}" height="${bh}" rx="4" fill="${color(r)}"/>
+      <text x="${neg ? x - 6 : x + len + 6}" y="${y + vy}" text-anchor="${neg ? "end" : "start"}">${esc(fmt(r.v))}</text></g>`; });
   el.innerHTML = `<svg width="${w}" height="${h}" role="img">${g}</svg>`; bindTips(el);
 }
 
@@ -382,11 +424,11 @@ function renderRankings() {
   const rows = [...(DATA.rankings?.[state.rkTour] || [])].sort((a, b) => b[key] - a[key]);
   const shown = rows.map((r, i) => [r, i + 1]).filter(([r]) => !q || (r.name + " " + r.country).toLowerCase().includes(q));
   $("rkcount").textContent = `${shown.length} players`;
-  $("rk").innerHTML = `<thead><tr><th class="n">#</th><th>Player</th><th class="n">Age</th><th class="n">${esc(SURF.find(s => s[0] === key)[1])} rating</th><th class="n">Last 60 days</th><th>Last 10</th><th>Trend</th><th class="n">Matches</th></tr></thead><tbody>` +
-    shown.map(([r, rank]) => `<tr class="rankrow" data-name="${esc(r.name)}" tabindex="0" aria-expanded="${state.rkOpen === r.name}"><td class="n">${rank}</td><td><b>${esc(r.name)}</b> <span class="sub">${esc(r.country)}</span></td>
-      <td class="n">${r.age ?? "-"}</td><td class="n"><b>${r[key]}</b></td>
+  $("rk").innerHTML = `<thead><tr><th class="n">#</th><th>Player</th><th class="n hm">Age</th><th class="n">${esc(SURF.find(s => s[0] === key)[1])} rating</th><th class="n">60 days</th><th class="hs">Last 10</th><th class="hm">Trend</th><th class="n hm">Matches</th></tr></thead><tbody>` +
+    shown.map(([r, rank]) => `<tr class="rankrow" data-name="${esc(r.name)}" tabindex="0" aria-expanded="${state.rkOpen === r.name}"><td class="n">${rank}</td><td><b>${esc(r.name)}</b> <span class="sub">${esc(r.country)}${r.age ? '<span class="sm"> · ' + r.age + ' yrs</span>' : ""}</span></td>
+      <td class="n hm">${r.age ?? "-"}</td><td class="n"><b>${r[key]}</b></td>
       <td class="n ${r.trend > 0 ? "up" : r.trend < 0 ? "down" : ""}">${r.trend > 0 ? "▲ +" + r.trend : r.trend < 0 ? "▼ " + r.trend : "no matches"}</td>
-      <td>${form(r.form)}</td><td>${spark(r.hist)}</td><td class="n">${r.matches}</td></tr>` +
+      <td class="hs">${form(r.form)}</td><td class="hm">${spark(r.hist)}</td><td class="n hm">${r.matches}</td></tr>` +
       (state.rkOpen === r.name ? `<tr><td colspan="8" style="background:var(--card2)"><div class="sub">${esc(r.name)}: overall rating over the last ${r.hist.length} matches · last played ${esc(shortDay(r.last))}</div><div class="rkchart"></div></td></tr>` : "")).join("") + "</tbody>";
   $("rk").querySelectorAll(".rankrow").forEach(tr => { const t = () => { state.rkOpen = state.rkOpen === tr.dataset.name ? null : tr.dataset.name; renderRankings(); };
     tr.onclick = t; tr.onkeydown = e => { if (e.key === "Enter") t(); }; });
@@ -403,10 +445,10 @@ function renderLast100() {
   const hiOnly = $("l100high").checked, miss = $("l100miss").checked;
   const base = bt.last100.filter(r => !hiOnly || r.prob >= 80), rows = base.filter(r => !miss || !r.correct);
   $("l100sum").textContent = `Right in ${base.filter(r => r.correct).length} of ${base.length}${hiOnly ? " (80%+ picks)" : ""}. Each pick used only results from before that match.`;
-  $("l100").innerHTML = `<thead><tr><th>Date</th><th>Match</th><th>Model picked</th><th class="n">Chance</th><th>Winner</th><th>Result</th></tr></thead><tbody>` +
-    rows.map(r => `<tr><td>${esc(shortDay(r.date.slice(0, 10)))}</td><td>${esc(r.tour)} ${esc(r.event)} <span class="sub">${esc(r.round)}</span></td>
-      <td>${esc(r.pick)} <span class="sub">vs ${esc(r.other)}</span></td><td class="n">${r.prob}%</td><td>${esc(r.winner)}</td>
-      <td>${r.correct ? '<span class="ok">✓ Right</span>' : '<span class="no">✗ Wrong</span>'}</td></tr>`).join("") + "</tbody>";
+  $("l100").innerHTML = `<thead><tr><th class="hm">Date</th><th>Match</th><th>Model picked</th><th class="n">Chance</th><th class="hm">Winner</th><th>Result</th></tr></thead><tbody>` +
+    rows.map(r => `<tr><td class="hm">${esc(shortDay(r.date.slice(0, 10)))}</td><td>${esc(r.tour)} ${esc(r.event)} <span class="sub">${esc(r.round)}</span></td>
+      <td>${esc(r.pick)} <span class="sub">vs ${esc(r.other)}</span></td><td class="n">${r.prob}%</td><td class="hm">${esc(r.winner)}</td>
+      <td>${r.correct ? '<span class="ok">✓<span class="hs"> Right</span></span>' : '<span class="no">✗<span class="hs"> Wrong</span></span>'}</td></tr>`).join("") + "</tbody>";
 }
 ["l100high", "l100miss"].forEach(id => $(id).addEventListener("input", renderLast100));
 
@@ -437,6 +479,7 @@ function show(tab) {
   document.querySelectorAll("[data-panel]").forEach(s => s.hidden = s.dataset.panel !== tab);
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
   $("title").textContent = TITLES[tab];
+  $("tiles").hidden = !["matches", "accuracy"].includes(tab);
   if (tab === "events") renderEvents();
   if (tab === "accuracy") renderLast100();
   drawAll();
