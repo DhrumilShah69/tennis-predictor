@@ -7,25 +7,26 @@
   "surface": "clay",
   "a": "Varvara Lepchenko",
   "b": "Guiomar Maristany Zuleta De Reales",
-  "prob_a": 30.9,
+  "prob_a": 30.8,
   "market_a": null,
   "contrib": {
-   "elo": -0.592,
-   "surface_elo": -0.119,
-   "form_last10": 0.158,
-   "best_of_3_skill": 0.14,
+   "elo": -0.594,
+   "surface_elo": -0.12,
+   "form_last10": 0.163,
+   "best_of_3_skill": 0.143,
+   "this_tournament": 0.02,
    "fatigue_7d": -0.087,
    "experience": 0.158,
-   "games_share": 0.215,
-   "games_share_vs_expected": -0.141,
+   "games_share": 0.21,
+   "games_share_vs_expected": -0.14,
    "peak_elo": -0.187,
-   "age": -0.226,
-   "games_1d": -0.022,
-   "games_3d": -0.068,
-   "games_14d": -0.053
+   "age": -0.227,
+   "games_1d": -0.023,
+   "games_3d": -0.069,
+   "games_14d": -0.054
   },
-  "made_at": "2026-11-28T09:46+00:00",
-  "model": "2026-11-28T09:46+00:00"
+  "made_at": "2026-11-28T10:51+00:00",
+  "model": "2026-11-28T10:51+00:00"
  },
  "186842": {
   "date": "2026-11-28T17:00Z",
@@ -35,23 +36,23 @@
   "surface": "clay",
   "a": "Julia Riera",
   "b": "Veronika Erjavec",
-  "prob_a": 58.7,
+  "prob_a": 58.6,
   "market_a": null,
   "contrib": {
-   "elo": 0.21,
-   "surface_elo": 0.202,
-   "form_last10": -0.211,
+   "elo": 0.211,
+   "surface_elo": 0.203,
+   "form_last10": -0.217,
    "fatigue_7d": 0.087,
-   "games_share": -0.138,
-   "games_share_vs_expected": 0.286,
+   "games_share": -0.135,
+   "games_share_vs_expected": 0.282,
    "peak_elo": -0.048,
    "age": 0.043,
-   "games_1d": -0.083,
-   "games_3d": -0.204,
+   "games_1d": -0.086,
+   "games_3d": -0.207,
    "back_to_back": -0.163,
-   "rest_days": 0.352
+   "rest_days": 0.355
   },
-  "made_at": "2026-11-28T09:46+00:00",
-  "model": "2026-11-28T09:46+00:00"
+  "made_at": "2026-11-28T10:51+00:00",
+  "model": "2026-11-28T10:51+00:00"
  }
 }
