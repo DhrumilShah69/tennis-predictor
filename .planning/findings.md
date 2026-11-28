@@ -54,3 +54,11 @@
   Untestable: H8 previous opponent retired (0 cases: ESPN barely flags retirements).
   Family ablation (cost of removing, e-3 log loss, men / women): strength +9.0 / +19.0; career (experience, age) +5.7 / +3.5; form +0.4ns / +1.8; load+rest +0.3ns / +0.9; layoff +0.7ns / +0.7ns; format+pressure records +0.5ns / +0.3ns; venue records +0.4ns / 0.0; entry (qualifier, LL) 0.0 / +0.3ns.
   => Two families carry the model (strength, career). Format/pressure, venue and entry families are not individually provable; kept (harmless, small positive point estimates).
+- 28 Nov PHASE 6 (exp12.py): yearly expanding window + leakage audit.
+  BUG FOUND: ESPN lists ~1,250 men's matches of 2014-2022 twice (two competition ids, sometimes two event ids; 650 in 2022). Second copy was predicted after the first copy's result = leak in old years
+  (2022 looked like 68.1%, really 65.8%) and double-counted Elo/training rows. Not in the Jul 2024+ test windows. FIX in parse_matches: same two players within 36h = one match (keep the copy with a round name). 61,528 -> 60,275 matches.
+  After fix, last-12-months: 66.3% / log loss 0.6065 (was 66.2 / 0.6068 in this harness). Phase 3/5 conclusions were on pre-fix training rows; test window unaffected, not re-run.
+  Yearly (men, train < Y, test Y): 2017 66.8, 2018 65.4, 2019 65.5, 2020 64.6, 2021 65.0, 2022 65.8, 2023 65.2, 2024 65.6, 2025 64.3, 2026 65.7; beats plain Elo every year (+12..+25e-3, all CIs > 0). Women 2024 65.5, 2025 66.3, 2026 66.6.
+  Overconfident in early years with little training data (2017 said 69.9 / happened 66.8); fine from 2021. 2026 is not an untouched holdout (seen in earlier rounds).
+  Audit: truncation test IDENTICAL (factors rebuilt from pre-2025 matches only == full run, max diff 0); scrambled labels -> 49.2% / 0.695; planted leak -> 97.8%; independent plain Elo 63.0% vs our Elo gap 64.5%, corr 0.949; side balance 49.85%; 66% is in line with literature (65.9-67.5), not "too good".
+  Wikipedia views: download works again but slow (rate limited), running.

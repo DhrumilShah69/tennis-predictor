@@ -229,7 +229,15 @@ def parse_matches(events):
                 elif (c["status"]["type"]["state"] == "pre" and m["date"] >= now
                       and "TBD" not in (p[0]["name"], p[1]["name"])):
                     upcoming.append(m)
-    done.sort(key=lambda m: m["date"])
+    # ESPN lists some 2014-2022 matches twice under two ids, sometimes under two event ids (28 Nov leakage audit:
+    # ~1,200 extra rows, 650 in 2022). Same two players within 36 hours = one match; keep the copy with a round name.
+    kept = {}
+    for m in sorted(done, key=lambda m: (not m["round"], m["date"])):
+        ts = when_of(m).timestamp()
+        seen = kept.setdefault((m["tour"],) + tuple(sorted(x["id"] for x in m["p"])), [])
+        if all(abs(ts - t) > 36 * 3600 for t, _ in seen):
+            seen.append((ts, m))
+    done = sorted((m for v in kept.values() for _, m in v), key=lambda m: m["date"])
     upcoming.sort(key=lambda m: m["date"])
     return done, upcoming
 
