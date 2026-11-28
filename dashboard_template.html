@@ -64,6 +64,10 @@
   .pbar span { display:block; height:100%; }
   .pbar span:first-child { background:var(--a); border-radius:4px 0 0 4px; }
   .pbar span:last-child { background:var(--b); border-radius:0 4px 4px 0; }
+  .mkt { display:flex; align-items:center; gap:8px; margin-top:8px; font-size:12px; color:var(--mute); }
+  .mkt .mbar { flex:1; display:flex; gap:2px; height:4px; opacity:.55; }
+  .mkt .mbar span:first-child { background:var(--a); border-radius:2px 0 0 2px; } .mkt .mbar span:last-child { background:var(--b); border-radius:0 2px 2px 0; }
+  .mkt b { color:var(--ink2); font-variant-numeric:tabular-nums; }
   .chip { display:inline-flex; align-items:center; gap:4px; padding:2px 9px; border-radius:20px; font-size:11.5px; font-weight:600; border:1px solid var(--line); color:var(--ink2); background:var(--card2); white-space:nowrap; text-decoration:none; }
   .chip.Strong { color:var(--good); } .chip.Lowdata { color:var(--bad); } .chip.slam { color:var(--slam); }
   .more { color:var(--accent); font-size:12.5px; margin-top:8px; }
@@ -209,6 +213,7 @@
       <p><b>Data.</b> Every ATP and WTA tour-level and Grand Slam singles result since 2023 from ESPN, daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
       <p><b>Ratings.</b> Each player has an Elo rating overall and per surface. Beating a stronger player, or winning by a big score, moves it more. New players move faster.</p>
       <p><b>Model.</b> 24 factors per match feed a logistic regression. It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
+      <p id="oddsStatus"></p>
       <p><b>Honest ceiling.</b> Published studies get about 66% to 70% from this kind of data; betting markets get about 72%. Going higher needs serve and return stats or odds history.</p>
     </div>
   </section>
@@ -359,6 +364,9 @@ function matchCard(m, idx) {
       </div>
       <div class="vs" style="margin-top:4px"><span class="pct" style="${favA ? "" : "color:var(--mute)"}">${pa}%</span><span></span><span class="pct r" style="${favA ? "color:var(--mute)" : ""}">${pb}%</span></div>
       <div class="pbar" aria-label="${esc(m.a.name)} ${pa}%, ${esc(m.b.name)} ${pb}%"><span style="width:${pa}%"></span><span style="width:${pb}%"></span></div>
+      ${m.market_a != null ? `<div class="mkt" title="Bookmakers' average chance, margin removed"><span>Bookmakers (${m.books})</span><b>${m.market_a}%</b>
+        <span class="mbar"><span style="width:${m.market_a}%"></span><span style="width:${100 - m.market_a}%"></span></span><b>${(100 - m.market_a).toFixed(1)}%</b>
+        ${Math.abs(m.market_a - pa) >= 10 ? `<span class="chip" title="Model and bookmakers disagree by 10+ points">Big gap</span>` : ""}</div>` : ""}
       <div class="more">${open ? "▾ Hide details" : "▸ Why, rating history and head to head"}</div>
     </div>
     ${open ? `<div class="detail">
@@ -471,6 +479,14 @@ function drawAll() {
     color: r => r.v >= 0 ? css("--a") : css("--b"), fmt: v => (v > 0 ? "+" : "") + v,
     tipf: r => `<b>${esc(r.label)}</b><br>${r.v >= 0 ? "Being ahead on this raises the win chance" : "Model leans against this (corrects overlap with a bigger factor)"}<br>Strength ${Math.abs(r.v)}`});
 }
+
+/* ---------- odds feed status ---------- */
+{ const o = DATA.odds || {};
+  $("oddsStatus").innerHTML = "<b>Bookmaker odds.</b> " + (!o.connected ? "Not connected yet." :
+    `Connected (The Odds API, free plan, covers Grand Slams and ATP/WTA 1000 and 500 events). Right now: ${o.open_tournaments} tennis tournament${o.open_tournaments === 1 ? "" : "s"} open for betting, ${o.matched} of our matches priced${o.credits_left != null ? `, ${o.credits_left} free calls left this month` : ""}. ` +
+    "Shown next to the model's chance for comparison only; once a few months of odds are saved, they will be tested as a factor and added only if accuracy improves."); }
+const mk = DATA.matches.filter(m => m.market_a != null);
+if (mk.length) document.querySelector("#tiles .tile:last-child .s").textContent += ` · ${mk.length} with bookmaker odds`;
 
 /* ---------- tabs, deep-linkable (#rankings etc.) ---------- */
 const TITLES = {matches: "Upcoming matches", events: "Tournaments coming up", rankings: "Player ratings", accuracy: "How accurate is it?", model: "How the model decides"};

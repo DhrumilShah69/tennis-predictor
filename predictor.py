@@ -3,7 +3,7 @@
 Run:  python predictor.py            (fetch new data, retrain, rebuild dashboard)
       python predictor.py --selftest (asserts on the feature engine, no network)
 """
-import json, math, os, sys, time, html
+import json, math, os, sys, time, html, statistics, unicodedata
 from collections import defaultdict, deque
 from concurrent.futures import ThreadPoolExecutor
 from datetime import date, datetime, timedelta, timezone
@@ -220,6 +220,97 @@ def fetch_bios(matches):
 
     with ThreadPoolExecutor(6) as ex:
         return dict(ex.map(one, sorted(ids)))
+
+
+# ---------------------------------------------------------------- bookmaker odds (The Odds API, free plan)
+# Free plan = 500 credits/month. /sports is free; each /odds call = 1 credit (1 region x 1 market).
+# 4 runs/day x up to 3 open tennis tournaments = <=12/day. Stops itself when credits run low.
+ODDS_API = "https://api.the-odds-api.com/v4"
+ODDS_LOG = os.path.join(ROOT, "odds_log.jsonl")  # every snapshot, kept to train a model+market blend later
+MAX_ODDS_CALLS, MIN_CREDITS = 3, 40
+
+
+def name_key(n):
+    n = unicodedata.normalize("NFKD", n or "").encode("ascii", "ignore").decode().lower()
+    return "".join(ch for ch in n if ch.isalpha() or ch == " ").split()
+
+
+def same_player(a, b):
+    """Odds API and ESPN spell names a bit differently: match on surname + first initial."""
+    ka, kb = name_key(a), name_key(b)
+    return bool(ka and kb) and ka[-1] == kb[-1] and ka[0][0] == kb[0][0]
+
+
+def fetch_odds():
+    """-> (list of {home, away, start, p_home, books, sport}, status dict). No key -> nothing, site still works."""
+    key = os.environ.get("ODDS_API_KEY", "").strip()
+    if not key:
+        return [], {"connected": False, "note": "no key"}
+
+    def call(path):
+        with urlopen(Request(f"{ODDS_API}{path}{'&' if '?' in path else '?'}apiKey={quote(key)}",
+                             headers={"User-Agent": "tennis-predictor/1.0"}), timeout=30) as r:
+            return json.load(r), r.headers.get("x-requests-remaining")
+
+    try:
+        sports, left = call("/sports")
+    except Exception as e:  # never print the url: it carries the key
+        return [], {"connected": False, "note": f"odds feed error ({type(e).__name__})"}
+    open_ = [x["key"] for x in sports if x["key"].startswith("tennis_") and x.get("active")]
+    out, used = [], 0
+    for sk in open_[:MAX_ODDS_CALLS]:
+        if left is not None and left.isdigit() and int(left) < MIN_CREDITS:
+            break
+        try:
+            events, left = call(f"/sports/{sk}/odds?regions=eu&markets=h2h&oddsFormat=decimal")
+            used += 1
+        except Exception as e:
+            print("  odds failed for", sk, type(e).__name__)
+            continue
+        for ev in events:
+            probs = []
+            for bk in ev.get("bookmakers", []):
+                for mk in bk.get("markets", []):
+                    prices = {o["name"]: o["price"] for o in mk.get("outcomes", []) if o.get("price")}
+                    if mk.get("key") == "h2h" and len(prices) == 2 and ev["home_team"] in prices:
+                        inv = {k: 1 / v for k, v in prices.items()}
+                        probs.append(inv[ev["home_team"]] / sum(inv.values()))  # strip the bookmaker margin
+            if probs:
+                out.append({"sport": sk, "home": ev["home_team"], "away": ev["away_team"], "start": ev["commence_time"],
+                            "p_home": round(statistics.median(probs), 4), "books": len(probs)})
+    status = {"connected": True, "open_tournaments": len(open_), "matches_priced": len(out), "calls": used,
+              "credits_left": int(left) if left and left.isdigit() else None}
+    return out, status
+
+
+def attach_odds(preds, odds):
+    for p in preds:
+        for o in odds:
+            if abs((datetime.fromisoformat(o["start"].replace("Z", "+00:00")) - datetime.fromisoformat(p["date"].replace("Z", "+00:00"))).total_seconds()) > 36 * 3600:
+                continue
+            if same_player(o["home"], p["a"]["name"]) and same_player(o["away"], p["b"]["name"]):
+                p["market_a"] = round(o["p_home"] * 100, 1)
+            elif same_player(o["home"], p["b"]["name"]) and same_player(o["away"], p["a"]["name"]):
+                p["market_a"] = round((1 - o["p_home"]) * 100, 1)
+            else:
+                continue
+            p["books"] = o["books"]
+            break
+
+
+def log_odds(odds, preds):
+    if not odds:
+        return
+    now = datetime.now(timezone.utc).isoformat(timespec="minutes")
+    with open(ODDS_LOG, "a", encoding="utf-8") as f:
+        for o in odds:
+            mh = None  # model's chance for the odds' "home" player, when the match is in our list
+            for p in preds:
+                if same_player(o["home"], p["a"]["name"]) and same_player(o["away"], p["b"]["name"]):
+                    mh = p["prob_a"]
+                elif same_player(o["home"], p["b"]["name"]) and same_player(o["away"], p["a"]["name"]):
+                    mh = round(100 - p["prob_a"], 1)
+            f.write(json.dumps({"at": now, **o, "model_home": mh}) + "\n")
 
 
 # ---------------------------------------------------------------- weather
@@ -569,12 +660,17 @@ def build(today):
             "why": [{"factor": k, "favours": "a" if v > 0 else "b", "weight": round(abs(v), 2)} for k, v in contrib[:6]],
         })
 
+    odds, odds_status = fetch_odds()
+    attach_odds(preds, odds)
+    log_odds(odds, preds)
+    odds_status["matched"] = sum(1 for p in preds if "market_a" in p)
+    print("    odds:", odds_status)
     coming = upcoming_events(events, eng, seen, preds, today, bios)
     rankings = player_rankings(eng, seen, bios, today)
     # weight x typical spread of the factor = how much it actually moves a prediction (comparable across factors)
     weights = sorted(({"factor": LABELS[k], "weight": round(float(v * spread[k]), 3)} for k, v in coefs.items()), key=lambda x: -abs(x["weight"]))
     return {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "today": today.isoformat(),
-            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "history_matches": len(done)}
+            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "odds": odds_status, "history_matches": len(done)}
 
 
 def elo_hist(P):
@@ -673,6 +769,11 @@ def selftest():
     assert tournament_info("Porsche Tennis Grand Prix", "wta") == ("clay", True)
     assert tournament_info("Boss Open Stuttgart", "atp")[0] == "grass"
     assert tournament_info("Rolex Paris Masters", "atp") == ("hard", True)
+    assert same_player("Joao Fonseca", "João Fonseca") and same_player("A. Zverev", "Alexander Zverev")
+    assert not same_player("Alexander Zverev", "Mischa Zverev")
+    pr = [{"date": "2027-01-20T09:00Z", "a": {"name": "Jannik Sinner"}, "b": {"name": "Carlos Alcaraz"}}]
+    attach_odds(pr, [{"home": "Carlos Alcaraz", "away": "Jannik Sinner", "start": "2027-01-20T08:00:00Z", "p_home": 0.4, "books": 9}])
+    assert pr[0]["market_a"] == 60.0 and pr[0]["books"] == 9, pr
     print("selftest ok")
 
 

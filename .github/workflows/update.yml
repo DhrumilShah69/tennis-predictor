@@ -3,6 +3,9 @@ on:
   schedule:
     - cron: "17 */6 * * *"   # every 6 hours (GitHub may start it a few minutes late)
   workflow_dispatch:          # "Run workflow" button for a manual refresh
+  push:                       # code changes go live straight away (the Action's own pushes never re-trigger it)
+    branches: [main]
+    paths: ["predictor.py", "dashboard_template.html", ".github/workflows/update.yml"]
 permissions:
   contents: write
 concurrency: update
@@ -17,6 +20,8 @@ jobs:
           python-version: "3.12"
       - run: pip install -r requirements.txt
       - run: python predictor.py
+        env:
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
       - name: commit if changed (Vercel redeploys on push)
         env:
           AUTHOR_NAME: ${{ vars.AUTHOR_NAME }}
@@ -24,5 +29,6 @@ jobs:
         run: |
           git config user.name "$AUTHOR_NAME"
           git config user.email "$AUTHOR_EMAIL"
-          git add site/index.html data.json
-          git diff --cached --quiet || { git commit -m "update predictions"; git push; }
+          git add site/index.html data.json cache/athletes
+          if [ -f odds_log.jsonl ]; then git add odds_log.jsonl; fi
+          git diff --cached --quiet || { git commit -m "update predictions"; git pull --rebase -q; git push; }

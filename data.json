@@ -1701,7 +1701,9 @@
      "favours": "a",
      "weight": 0.16
     }
-   ]
+   ],
+   "market_a": 41.2,
+   "books": 11
   },
   {
    "date": "2026-11-28T17:00Z",
@@ -18940,5 +18942,9 @@
    }
   ]
  },
- "history_matches": 37214
+ "history_matches": 37214,
+ "odds": {
+  "connected": false,
+  "note": "no key"
+ }
 }
