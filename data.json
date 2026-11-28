@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T06:00+00:00",
+ "updated": "2026-11-28T06:41+00:00",
  "today": "2026-11-28",
  "backtest": {
   "high": {
@@ -18939,6 +18939,14 @@
     ]
    }
   ]
+ },
+ "odds": {
+  "connected": true,
+  "open_tournaments": 0,
+  "matches_priced": 0,
+  "calls": 0,
+  "credits_left": 500,
+  "matched": 0
  },
  "history_matches": 37214
 }
