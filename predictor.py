@@ -411,18 +411,23 @@ class Player:
 
 class Engine:
     """Walks matches in date order. features() only sees matches before this one (no peeking)."""
-    FEATURES = ["elo", "surface_elo", "form_last10", "elo_trend_60d", "h2h", "h2h_surface",
+    # 28 Nov Phase 2 (exp6/exp7): head-to-head, heat, wind and home crowd added nothing -> removed;
+    # recent workload (games 1/3/14 days, back-to-back, rest) and qualifier / lucky loser -> added
+    FEATURES = ["elo", "surface_elo", "form_last10", "elo_trend_60d",
                 "best_of_5_skill", "best_of_3_skill", "deciding_set", "tiebreaks", "this_tournament",
-                "grand_slams", "heat", "wind", "indoor", "home", "fatigue_7d", "rust", "experience",
-                "games_share", "games_share_vs_expected", "elo_x_rust", "peak_elo", "age"]
+                "grand_slams", "indoor", "fatigue_7d", "rust", "experience",
+                "games_share", "games_share_vs_expected", "elo_x_rust", "peak_elo", "age",
+                "games_1d", "games_3d", "games_14d", "back_to_back", "rest_days", "qualifier", "lucky_loser"]
     # tuned 28 Nov 2026 on a validation slice (experiment.py): test 65.4% -> 66.3%, log loss 0.6156 -> 0.6104
     K0, SHAPE, BLEND, MOV = 250, 0.5, 0.3, 4.0
 
     def __init__(self, bios=None):
         self.bios = bios or {}
         self.pl = defaultdict(Player)
-        self.h2h = defaultdict(lambda: [0, 0])  # (a,b) -> [wins a, wins b] with a<b
+        self.h2h = defaultdict(lambda: [0, 0])  # (a,b) -> [wins a, wins b] with a<b (shown on cards, not a factor)
         self.h2hs = defaultdict(lambda: [0, 0])
+        self.load = defaultdict(lambda: deque(maxlen=40))  # player -> (when, games in that match)
+        self.qual, self.lost_qual = set(), set()           # (event id, player) who played / lost qualifying there
 
     @staticmethod
     def k(n):
@@ -445,9 +450,6 @@ class Engine:
     def features(self, m, a, b, wx, when):
         A, B = self.pl[a], self.pl[b]
         s = m["surface"]
-        key = tuple(sorted((a, b)))
-        hh, hs = self.h2h[key], self.h2hs[(key, s)]
-        sign = 1 if a == key[0] else -1
         ctx = self.contexts(m, wx)
 
         def r(P, c):
@@ -469,10 +471,21 @@ class Engine:
         def rate(x):
             return shrunk(x[0] - x[1] / 2, x[1])
 
-        nat = {x["id"]: norm_country(x["country"]) for x in m["p"]}
-        here = norm_country(m["country"])
-        home_a, home_b = int(bool(here) and nat[a] == here), int(bool(here) and nat[b] == here)
         bo5 = m["best_of"] == 5
+
+        def games(pid, days):
+            return sum(g for d, g in self.load[pid] if (when - d).total_seconds() <= days * 86400)
+
+        def rest(pid):
+            return min((when - self.load[pid][-1][0]).total_seconds() / 86400, 3) if self.load[pid] else 3
+
+        def b2b(pid):
+            return int(bool(self.load[pid]) and (when - self.load[pid][-1][0]).total_seconds() <= 30 * 3600)
+
+        main, ev = "qual" not in m.get("round", "").lower(), m.get("event_id")
+
+        def q(pid, pool):
+            return int(main and (ev, pid) in pool)
 
         def surf(P):  # thin surface record leans on overall Elo
             return P.elo + (P.selo[s] - P.elo) * min(1.0, P.sn[s] / 15)
@@ -492,18 +505,13 @@ class Engine:
             (surf(A) - surf(B)) / 100,
             (sum(A.recent) - len(A.recent) / 2) / 10 - (sum(B.recent) - len(B.recent) / 2) / 10,
             trend(A) - trend(B),
-            sign * shrunk(hh[0] - hh[1], hh[0] + hh[1], 3),
-            sign * shrunk(hs[0] - hs[1], hs[0] + hs[1], 3),
             (r(A, "bo5") - r(B, "bo5")) if bo5 else 0.0,
             (r(A, "bo3") - r(B, "bo3")) if not bo5 else 0.0,
             rate(A.decider) - rate(B.decider),
             rate(A.tb) - rate(B.tb),
             r(A, ctx[1]) - r(B, ctx[1]),
             (r(A, "slam") - r(B, "slam")) if m["slam"] else 0.0,
-            (r(A, "heat") - r(B, "heat")) if "heat" in ctx else 0.0,
-            (r(A, "wind") - r(B, "wind")) if "wind" in ctx else 0.0,
             (r(A, "indoor") - r(B, "indoor")) if m["indoor"] else 0.0,
-            home_a - home_b,
             (fatigue(A) - fatigue(B)) / 10,
             rust(A) - rust(B),
             math.log1p(A.n) - math.log1p(B.n),
@@ -512,6 +520,9 @@ class Engine:
             (A.elo - B.elo) / 100 * max(rust(A), rust(B)),
             (peak(A) - peak(B)) / 100,
             (age(a) - age(b)) / 5,
+            (games(a, 1) - games(b, 1)) / 20, (games(a, 3) - games(b, 3)) / 40, (games(a, 14) - games(b, 14)) / 100,
+            b2b(a) - b2b(b), rest(a) - rest(b),
+            q(a, self.qual) - q(b, self.qual), q(a, self.lost_qual) - q(b, self.lost_qual),
         ]
 
     def update(self, m, wx, when):
@@ -550,6 +561,13 @@ class Engine:
         if gw + gl:
             sh, es = gw / (gw + gl), 0.5 + 0.35 * (exp - 0.5)  # win prob .9 -> ~.64 games share
             W.gs.append((sh - 0.5, sh - es)); L.gs.append((0.5 - sh, es - sh))
+        qround = "qual" in m.get("round", "").lower()
+        for x in (w, l):
+            self.load[x["id"]].append((when, gw + gl))
+            if qround:
+                self.qual.add((m.get("event_id"), x["id"]))
+        if qround:
+            self.lost_qual.add((m.get("event_id"), l["id"]))
 
 
 def when_of(m):
@@ -568,7 +586,10 @@ LABELS = {"elo": "Overall strength (Elo)", "surface_elo": "Strength on this surf
           "heat": "Plays well in heat", "wind": "Plays well in wind", "indoor": "Indoor record", "home": "Home crowd",
           "fatigue_7d": "Sets played last 7 days (tiredness)", "rust": "Days since last match (rust)", "experience": "Tour experience",
           "games_share": "Share of games won, last 20", "games_share_vs_expected": "Games won vs expected, last 20",
-          "elo_x_rust": "Rating gap after a layoff", "peak_elo": "Peak rating, recent", "age": "Age (younger = still improving)"}
+          "elo_x_rust": "Rating gap after a layoff", "peak_elo": "Peak rating, recent", "age": "Age (younger = still improving)",
+          "games_1d": "Games played yesterday", "games_3d": "Games played, last 3 days", "games_14d": "Games played, last 14 days",
+          "back_to_back": "Played the day before", "rest_days": "Rest since last match",
+          "qualifier": "Came through qualifying", "lucky_loser": "Lucky loser (lost in qualifying)"}
 
 
 def confidence(p, n_a, n_b):
@@ -946,7 +967,8 @@ def selftest():
         m = mk(i, "A", "B")
         f = eng.features(m, "A", "B", None, t0 + timedelta(days=i))
         eng.update(m, None, t0 + timedelta(days=i))
-    assert f[0] > 0 and f[4] > 0, "A beat B 19 times before: Elo and H2H must favour A"
+    assert f[0] > 0 and f[2] > 0, "A beat B 19 times before: Elo and form must favour A"
+    assert len(f) == len(Engine.FEATURES) and all(k in LABELS for k in Engine.FEATURES)
     fb = eng.features(mk(99, "A", "B"), "B", "A", None, t0 + timedelta(days=30))
     fa = eng.features(mk(99, "A", "B"), "A", "B", None, t0 + timedelta(days=30))
     assert all(abs(x + y) < 1e-9 for x, y in zip(fa, fb)), "swapping players must flip every feature"

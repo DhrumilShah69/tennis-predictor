@@ -3,7 +3,8 @@
 2. download daily views 2023-01-01 -> yesterday, cached in cache/wiki/
 Polite by design: ~1 request/second to Wikipedia, waits when told to (HTTP 429), saves progress as it goes,
 and a failed request never counts as "no article".
-Run: python -u wiki.py
+Run: python -u wiki.py            (match names + views)
+     python -u wiki.py viewsonly   (views only, after a rate-limit block)
 """
 import json, os, threading, time
 from concurrent.futures import ThreadPoolExecutor
@@ -101,7 +102,7 @@ def views(title, end):
         if old.get("_end", "") >= end:
             return old
     d = get("https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/en.wikipedia/all-access/user/"
-            f"{quote(title.replace(' ', '_'), safe='')}/daily/20230101/{end.replace('-', '')}", gap=0.25)
+            f"{quote(title.replace(' ', '_'), safe='')}/daily/20230101/{end.replace('-', '')}", gap=1.0)
     if d is FAILED:
         return {}
     v = {it["timestamp"][:8]: it["views"] for it in (d or {}).get("items", [])}
@@ -116,7 +117,7 @@ if __name__ == "__main__":
     names = {x["name"] for m in done for x in m["p"]}
     os.makedirs(DIR, exist_ok=True)
     known = json.load(open(TITLES, encoding="utf-8")) if os.path.exists(TITLES) else {}
-    todo = names - set(known)
+    todo = set() if "viewsonly" in __import__("sys").argv else names - set(known)  # viewsonly: skip name matching
     print(f"{len(names)} players, {len(todo)} to match", flush=True)
 
     def save(part):

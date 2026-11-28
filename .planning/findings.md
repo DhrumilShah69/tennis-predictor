@@ -26,3 +26,9 @@
   Replay Jul 2024-Nov 2026 (9,084 men's, log loss, tournament-clustered CI): ratings from 2019 +2.9e-3 BETTER; ratings from 2014 +2.7e-3 BETTER (acc 65.0 -> 65.4);
   ratings 2014 + train 2015+ +4.8e-3; + 2y half-life +4.4e-3; ratings 2014 + MEN-ONLY train 2015+ 2y half-life +6.4e-3 [+3.5,+9.5] BEST (80%+ 82.5 -> 85.0).
   Last-12-months holdout (3,757): all directionally better, none significant; men-only decay +2.6e-3 [-2.9,+7.9]; ratings-2014 warm-up acc 65.1 -> 66.0.
+- 28 Nov PHASE 2 (exp6.py + exp7.py, replay Jul 2024-Nov 2026, 23,249 matches / 418 tournaments, log loss, tournament-clustered CI, 2023+ data):
+  KEEP (weak but consistent in both periods): F6 load (games 1/3/14d, back-to-back, rest) + F11 qualifier/lucky loser: +0.76e-3 [+0.19,+1.36]; lean version +0.82e-3 [+0.21,+1.48].
+  No effect: F7 travel, F1 extra strength (Elo change 30/90/180, decay), F10 career (age^2, young rising). Worse: F8 recent retirement; dropping retirements from training.
+  Ablation: removing head-to-head and weather+home costs nothing (+0.04e-3) -> drop from model (keep weather on cards).
+  F13 Wikipedia: names matched 1,498/2,161 (95% of recent player slots), page views NOT downloaded: Wikimedia rate-limited this IP (429) after the first, unpaced run. Retry later: python -u wiki.py viewsonly.
+  Root cause of the burst: experiment.load_all() replaces time.sleep with a no-op for every module.

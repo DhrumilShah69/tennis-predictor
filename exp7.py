@@ -58,5 +58,8 @@ def show(name, cols):
 show("+ load + qualifier", base + f6 + f11)
 show("- h2h - weather/home (lean)", lean)
 show("lean + load + qualifier", lean + f6 + f11)
-show("+ Wikipedia buzz", base + [WIKI])
-show("lean + load + qualifier + wiki", lean + f6 + f11 + [WIKI])
+if views:
+    show("+ Wikipedia buzz", base + [WIKI])
+    show("lean + load + qualifier + wiki", lean + f6 + f11 + [WIKI])
+else:
+    print("Wikipedia views NOT AVAILABLE yet (rate-limited): F13 not tested")
