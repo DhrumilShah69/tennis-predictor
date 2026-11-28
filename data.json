@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T09:34+00:00",
+ "updated": "2026-11-28T09:46+00:00",
  "today": "2026-11-28",
  "backtest": {
   "high": {
@@ -19089,8 +19089,11 @@
   ]
  },
  "odds": {
-  "connected": false,
-  "note": "no key",
+  "connected": true,
+  "open_tournaments": 0,
+  "matches_priced": 0,
+  "calls": 0,
+  "credits_left": 500,
   "matched": 0
  },
  "learning": {
@@ -19098,8 +19101,8 @@
   "waiting": 2,
   "model": {
    "action": "updated",
-   "reason": "new setup",
-   "trained_at": "2026-11-28T09:34+00:00",
+   "reason": "passed the safety check",
+   "trained_at": "2026-11-28T09:46+00:00",
    "accuracy": 66.3,
    "brier": 0.2101
   },
