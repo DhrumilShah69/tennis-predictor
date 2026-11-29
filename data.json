@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T20:08+00:00",
- "today": "2026-11-28",
+ "updated": "2026-11-29T07:30+00:00",
+ "today": "2026-11-29",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1339,
+   "matches": 1338,
    "share": 13.3,
    "accuracy": 86.6
   },
@@ -16,7 +16,7 @@
     "round": "Semifinal",
     "pick": "Julia Riera",
     "other": "Veronika Erjavec",
-    "prob": 56.5,
+    "prob": 56.4,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -38,7 +38,7 @@
     "round": "Quarterfinal",
     "pick": "Alicia Herrero Linana",
     "other": "Julia Riera",
-    "prob": 55.3,
+    "prob": 55.4,
     "winner": "Julia Riera",
     "correct": false
    },
@@ -49,7 +49,7 @@
     "round": "Quarterfinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Maria Lourdes Carle",
-    "prob": 60.4,
+    "prob": 60.5,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -60,7 +60,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Samson",
     "other": "Varvara Lepchenko",
-    "prob": 61.7,
+    "prob": 61.8,
     "winner": "Varvara Lepchenko",
     "correct": false
    },
@@ -71,7 +71,7 @@
     "round": "Round 2",
     "pick": "Nadia Podoroska",
     "other": "Maria Lourdes Carle",
-    "prob": 59.9,
+    "prob": 60.0,
     "winner": "Maria Lourdes Carle",
     "correct": false
    },
@@ -104,7 +104,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Nuria Brancaccio",
-    "prob": 66.4,
+    "prob": 66.6,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -115,7 +115,7 @@
     "round": "Round 2",
     "pick": "Solana Sierra",
     "other": "Carole Monnet",
-    "prob": 55.8,
+    "prob": 55.7,
     "winner": "Carole Monnet",
     "correct": false
    },
@@ -137,7 +137,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Alicia Herrero Linana",
-    "prob": 53.3,
+    "prob": 53.1,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -148,7 +148,7 @@
     "round": "Round 1",
     "pick": "Maria Lourdes Carle",
     "other": "Sol Ailin Larraya Guidi",
-    "prob": 84.8,
+    "prob": 84.9,
     "winner": "Maria Lourdes Carle",
     "correct": true
    },
@@ -159,7 +159,7 @@
     "round": "Round 1",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 66.4,
+    "prob": 66.5,
     "winner": "Nadia Podoroska",
     "correct": false
    },
@@ -181,7 +181,7 @@
     "round": "Round 1",
     "pick": "Lucia Bronzetti",
     "other": "Alicia Herrero Linana",
-    "prob": 60.6,
+    "prob": 60.5,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -192,7 +192,7 @@
     "round": "Round 1",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Luna Maria Cinalli",
-    "prob": 80.6,
+    "prob": 80.7,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -203,7 +203,7 @@
     "round": "Round 1",
     "pick": "Veronika Erjavec",
     "other": "Zhibek Kulambayeva",
-    "prob": 72.1,
+    "prob": 71.8,
     "winner": "Veronika Erjavec",
     "correct": true
    },
@@ -225,7 +225,7 @@
     "round": "Round 1",
     "pick": "Julia Riera",
     "other": "Despina Papamichail",
-    "prob": 67.0,
+    "prob": 66.9,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -258,7 +258,7 @@
     "round": "Round 1",
     "pick": "Ipek Oz",
     "other": "Alexandra Osborne",
-    "prob": 82.3,
+    "prob": 82.4,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -269,7 +269,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Josefina Estevez",
-    "prob": 72.9,
+    "prob": 72.7,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -291,7 +291,7 @@
     "round": "Round 1",
     "pick": "Martina Trevisan",
     "other": "Ayana Akli",
-    "prob": 71.8,
+    "prob": 71.9,
     "winner": "Martina Trevisan",
     "correct": true
    },
@@ -324,7 +324,7 @@
     "round": "Qualifying Final",
     "pick": "Zhibek Kulambayeva",
     "other": "Guadalupe Rondinoni",
-    "prob": 66.6,
+    "prob": 66.7,
     "winner": "Zhibek Kulambayeva",
     "correct": true
    },
@@ -335,7 +335,7 @@
     "round": "Qualifying Final",
     "pick": "Lourdes Ayala",
     "other": "Marina Bulbarella",
-    "prob": 72.4,
+    "prob": 72.5,
     "winner": "Lourdes Ayala",
     "correct": true
    },
@@ -346,7 +346,7 @@
     "round": "Qualifying Final",
     "pick": "Abigail Rencheli",
     "other": "Alexandra Osborne",
-    "prob": 59.6,
+    "prob": 59.5,
     "winner": "Abigail Rencheli",
     "correct": true
    },
@@ -412,7 +412,7 @@
     "round": "Quarterfinal",
     "pick": "Rebeka Masarova",
     "other": "Laura Samson",
-    "prob": 57.0,
+    "prob": 56.9,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -423,7 +423,7 @@
     "round": "Quarterfinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Andrea Lazaro Garcia",
-    "prob": 64.4,
+    "prob": 64.6,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -445,7 +445,7 @@
     "round": "Quarterfinal",
     "pick": "Lucia Bronzetti",
     "other": "Valeriya Strakhova",
-    "prob": 84.7,
+    "prob": 84.8,
     "winner": "Lucia Bronzetti",
     "correct": true
    },
@@ -456,7 +456,7 @@
     "round": "Quarterfinal",
     "pick": "Leyre Romero Gormaz",
     "other": "Irene Burillo",
-    "prob": 74.7,
+    "prob": 74.8,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -500,7 +500,7 @@
     "round": "Round 2",
     "pick": "Irene Burillo",
     "other": "Anastasia Zolotareva",
-    "prob": 59.1,
+    "prob": 59.3,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -511,7 +511,7 @@
     "round": "Round 2",
     "pick": "Veronika Erjavec",
     "other": "Valeriya Strakhova",
-    "prob": 83.1,
+    "prob": 83.2,
     "winner": "Valeriya Strakhova",
     "correct": false
    },
@@ -522,7 +522,7 @@
     "round": "Round 2",
     "pick": "Lucia Bronzetti",
     "other": "Carole Monnet",
-    "prob": 66.9,
+    "prob": 67.0,
     "winner": "Lucia Bronzetti",
     "correct": true
    },
@@ -566,7 +566,7 @@
     "round": "Round 2",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 61.6,
+    "prob": 61.8,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -577,7 +577,7 @@
     "round": "Round 2",
     "pick": "Rebeka Masarova",
     "other": "Polona Hercog",
-    "prob": 64.6,
+    "prob": 64.7,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -610,7 +610,7 @@
     "round": "Round 1",
     "pick": "Antonia Vergara Rivera",
     "other": "Fernanda Labrana",
-    "prob": 58.0,
+    "prob": 58.1,
     "winner": "Fernanda Labrana",
     "correct": false
    },
@@ -621,7 +621,7 @@
     "round": "Round 1",
     "pick": "Andrea Lazaro Garcia",
     "other": "Barbara Gatica",
-    "prob": 81.0,
+    "prob": 80.9,
     "winner": "Andrea Lazaro Garcia",
     "correct": true
    },
@@ -654,7 +654,7 @@
     "round": "Round 1",
     "pick": "Maria Lourdes Carle",
     "other": "Veronika Erjavec",
-    "prob": 53.0,
+    "prob": 53.1,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -665,7 +665,7 @@
     "round": "Round 1",
     "pick": "Polona Hercog",
     "other": "Miriam Bulgaru",
-    "prob": 67.7,
+    "prob": 67.6,
     "winner": "Polona Hercog",
     "correct": true
    },
@@ -676,7 +676,7 @@
     "round": "Round 1",
     "pick": "Lucia Bronzetti",
     "other": "Alicia Herrero Linana",
-    "prob": 57.8,
+    "prob": 57.6,
     "winner": "Lucia Bronzetti",
     "correct": true
    },
@@ -687,7 +687,7 @@
     "round": "Round 1",
     "pick": "Nadia Podoroska",
     "other": "Varvara Lepchenko",
-    "prob": 59.2,
+    "prob": 59.1,
     "winner": "Nadia Podoroska",
     "correct": true
    },
@@ -698,7 +698,7 @@
     "round": "Round 1",
     "pick": "Darja Semenistaja",
     "other": "Irene Burillo",
-    "prob": 51.7,
+    "prob": 51.6,
     "winner": "Irene Burillo",
     "correct": false
    },
@@ -720,7 +720,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Luisina Giovannini",
-    "prob": 52.9,
+    "prob": 52.7,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -731,7 +731,7 @@
     "round": "Round 1",
     "pick": "Anastasia Tikhonova",
     "other": "Valeriya Strakhova",
-    "prob": 52.2,
+    "prob": 52.4,
     "winner": "Valeriya Strakhova",
     "correct": false
    },
@@ -753,7 +753,7 @@
     "round": "Round 1",
     "pick": "Carole Monnet",
     "other": "Victoria Jimenez Kasintseva",
-    "prob": 54.4,
+    "prob": 54.5,
     "winner": "Carole Monnet",
     "correct": true
    },
@@ -775,7 +775,7 @@
     "round": "Round 1",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Martina Trevisan",
-    "prob": 54.1,
+    "prob": 53.9,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -786,7 +786,7 @@
     "round": "Round 1",
     "pick": "Sofia Costoulas",
     "other": "Nuria Brancaccio",
-    "prob": 56.0,
+    "prob": 56.1,
     "winner": "Sofia Costoulas",
     "correct": true
    },
@@ -808,7 +808,7 @@
     "round": "Round 1",
     "pick": "Katrina Scott",
     "other": "Anastasia Zolotareva",
-    "prob": 59.3,
+    "prob": 59.2,
     "winner": "Anastasia Zolotareva",
     "correct": false
    },
@@ -852,7 +852,7 @@
     "round": "Qualifying Final",
     "pick": "Zhibek Kulambayeva",
     "other": "Valeriya Strakhova",
-    "prob": 62.9,
+    "prob": 63.0,
     "winner": "Valeriya Strakhova",
     "correct": false
    },
@@ -863,7 +863,7 @@
     "round": "Qualifying Final",
     "pick": "Ariana Geerlings",
     "other": "Camila Rodero Contreras",
-    "prob": 81.1,
+    "prob": 80.9,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -874,7 +874,7 @@
     "round": "Qualifying Final",
     "pick": "Martina Trevisan",
     "other": "Samantha Alvarez",
-    "prob": 75.9,
+    "prob": 76.1,
     "winner": "Martina Trevisan",
     "correct": true
    },
@@ -885,7 +885,7 @@
     "round": "Qualifying Final",
     "pick": "Diletta Cherubini",
     "other": "Alexandra Osborne",
-    "prob": 74.1,
+    "prob": 74.0,
     "winner": "Diletta Cherubini",
     "correct": true
    },
@@ -907,7 +907,7 @@
     "round": "Semifinal",
     "pick": "Linda Noskova",
     "other": "Elina Svitolina",
-    "prob": 50.8,
+    "prob": 50.9,
     "winner": "Elina Svitolina",
     "correct": false
    },
@@ -918,7 +918,7 @@
     "round": "Semifinal",
     "pick": "Mirra Andreeva",
     "other": "Jessica Pegula",
-    "prob": 51.7,
+    "prob": 51.5,
     "winner": "Mirra Andreeva",
     "correct": true
    },
@@ -1017,7 +1017,7 @@
     "round": "Group Stage",
     "pick": "Jessica Pegula",
     "other": "Linda Noskova",
-    "prob": 58.3,
+    "prob": 58.2,
     "winner": "Jessica Pegula",
     "correct": true
    },
@@ -1028,7 +1028,7 @@
     "round": "Group Stage",
     "pick": "Coco Gauff",
     "other": "Marta Kostyuk",
-    "prob": 66.4,
+    "prob": 66.6,
     "winner": "Coco Gauff",
     "correct": true
    },
@@ -1050,7 +1050,7 @@
     "round": "Quarterfinal",
     "pick": "Alice Tubello",
     "other": "Polona Hercog",
-    "prob": 74.1,
+    "prob": 73.9,
     "winner": "Polona Hercog",
     "correct": false
    },
@@ -1061,7 +1061,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Samson",
     "other": "Irene Burillo",
-    "prob": 64.0,
+    "prob": 63.9,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -1072,7 +1072,7 @@
     "round": "Quarterfinal",
     "pick": "Andrea Lazaro Garcia",
     "other": "Elizabeth Mandlik",
-    "prob": 51.3,
+    "prob": 51.2,
     "winner": "Elizabeth Mandlik",
     "correct": false
    },
@@ -1111,9 +1111,9 @@
    }
   ],
   "last100_correct": 75,
-  "from": "2025-11-28",
-  "to": "2026-11-28",
-  "matches": 10090,
+  "from": "2025-11-29",
+  "to": "2026-11-29",
+  "matches": 10086,
   "accuracy": 66.3,
   "elo_only_accuracy": 64.5,
   "brier": 0.21,
@@ -1121,70 +1121,70 @@
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3550,
+    "matches": 3549,
     "predicted": 54.9,
-    "actual": 54.3
+    "actual": 54.4
    },
    {
     "range": "60-70%",
-    "matches": 2989,
+    "matches": 2984,
     "predicted": 64.9,
-    "actual": 64.3
+    "actual": 64.1
    },
    {
     "range": "70-80%",
-    "matches": 2212,
+    "matches": 2215,
     "predicted": 74.6,
-    "actual": 75.9
+    "actual": 75.8
    },
    {
     "range": "80-90%",
     "matches": 1118,
     "predicted": 84.3,
-    "actual": 85.1
+    "actual": 85.2
    },
    {
     "range": "90-100%",
-    "matches": 221,
+    "matches": 220,
     "predicted": 92.7,
     "actual": 94.1
    }
   ],
-  "logloss": 0.6063,
-  "train_matches": 42755,
+  "logloss": 0.6064,
+  "train_matches": 42759,
   "monthly": [
    {
     "key": "2025-11",
-    "n": 9,
-    "acc": 66.7,
-    "elo": 44.4,
-    "ll": 0.6544
+    "n": 5,
+    "acc": 40.0,
+    "elo": 20.0,
+    "ll": 0.8116
    },
    {
     "key": "2025-12",
     "n": 99,
     "acc": 68.7,
     "elo": 56.6,
-    "ll": 0.6162
+    "ll": 0.616
    },
    {
     "key": "2026-01",
     "n": 945,
-    "acc": 66.7,
+    "acc": 66.6,
     "elo": 65.5,
     "ll": 0.5927
    },
    {
     "key": "2026-02",
     "n": 965,
-    "acc": 67.7,
+    "acc": 67.8,
     "elo": 66.0,
-    "ll": 0.6039
+    "ll": 0.604
    },
    {
     "key": "2026-03",
     "n": 812,
-    "acc": 66.6,
+    "acc": 66.7,
     "elo": 65.1,
     "ll": 0.598
    },
@@ -1200,19 +1200,19 @@
     "n": 1043,
     "acc": 65.2,
     "elo": 63.1,
-    "ll": 0.6154
+    "ll": 0.6153
    },
    {
     "key": "2026-06",
     "n": 1121,
-    "acc": 62.0,
+    "acc": 62.1,
     "elo": 61.2,
-    "ll": 0.6396
+    "ll": 0.6395
    },
    {
     "key": "2026-07",
     "n": 980,
-    "acc": 67.9,
+    "acc": 67.8,
     "elo": 65.7,
     "ll": 0.5933
    },
@@ -1226,14 +1226,14 @@
    {
     "key": "2026-09",
     "n": 908,
-    "acc": 69.7,
+    "acc": 69.8,
     "elo": 65.9,
     "ll": 0.5712
    },
    {
     "key": "2026-10",
     "n": 1049,
-    "acc": 65.4,
+    "acc": 65.3,
     "elo": 64.3,
     "ll": 0.6159
    },
@@ -1252,23 +1252,23 @@
     "n": 1863,
     "acc": 67.1,
     "elo": 66.9,
-    "ll": 0.5849
+    "ll": 0.5848
    },
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8227,
+    "n": 8223,
     "acc": 66.1,
     "elo": 63.9,
-    "ll": 0.6112
+    "ll": 0.6113
    },
    {
     "kind": "surface",
     "key": "clay",
-    "n": 2828,
+    "n": 2824,
     "acc": 66.5,
     "elo": 63.3,
-    "ll": 0.6139
+    "ll": 0.614
    },
    {
     "kind": "surface",
@@ -1276,7 +1276,7 @@
     "n": 86,
     "acc": 72.1,
     "elo": 74.4,
-    "ll": 0.537
+    "ll": 0.5375
    },
    {
     "kind": "surface",
@@ -1284,7 +1284,7 @@
     "n": 1173,
     "acc": 63.9,
     "elo": 63.2,
-    "ll": 0.619
+    "ll": 0.6189
    },
    {
     "kind": "surface",
@@ -1300,7 +1300,7 @@
     "n": 584,
     "acc": 67.0,
     "elo": 67.6,
-    "ll": 0.6008
+    "ll": 0.6007
    },
    {
     "kind": "tour",
@@ -1313,7 +1313,7 @@
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6334,
+    "n": 6330,
     "acc": 66.6,
     "elo": 64.7,
     "ll": 0.601
@@ -1547,8 +1547,8 @@
    "city": "Buenos Aires",
    "court": "Cancha Central",
    "weather": {
-    "temp": 31.8,
-    "wind": 12.5,
+    "temp": 31.9,
+    "wind": 13.0,
     "rain": 0
    },
    "a": {
@@ -1862,8 +1862,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -2177,8 +2177,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -2492,8 +2492,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -2715,8 +2715,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -3006,8 +3006,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -3141,8 +3141,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -3456,8 +3456,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -3771,8 +3771,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -4078,8 +4078,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -4305,8 +4305,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -4536,8 +4536,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -4847,8 +4847,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -5058,8 +5058,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -5261,8 +5261,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -5576,8 +5576,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -5775,8 +5775,8 @@
    "city": "Angers",
    "court": "",
    "weather": {
-    "temp": 6.9,
-    "wind": 10.2,
+    "temp": 6.3,
+    "wind": 10.8,
     "rain": 0
    },
    "a": {
@@ -7155,7 +7155,7 @@
     "hard": 2120,
     "clay": 2039,
     "grass": 2079,
-    "trend": -13,
+    "trend": -14,
     "age": 39.5,
     "form": "LWWWWLWLWL",
     "last": "2026-11-04",
@@ -7425,7 +7425,7 @@
     "hard": 1909,
     "clay": 1962,
     "grass": 1667,
-    "trend": -32,
+    "trend": -34,
     "age": 22.5,
     "form": "LWLWWWLLWL",
     "last": "2026-11-19",
@@ -8100,7 +8100,7 @@
     "hard": 1906,
     "clay": 1868,
     "grass": 1814,
-    "trend": 14,
+    "trend": 29,
     "age": 29.5,
     "form": "WWLWWLWWWL",
     "last": "2026-11-06",
@@ -8775,7 +8775,7 @@
     "hard": 1905,
     "clay": 1783,
     "grass": 1735,
-    "trend": -6,
+    "trend": 5,
     "age": 26.3,
     "form": "WLWWLWLLWW",
     "last": "2026-10-12",
@@ -9991,7 +9991,7 @@
     "clay": 1781,
     "grass": 1804,
     "trend": 8,
-    "age": 29.4,
+    "age": 29.5,
     "form": "WLWWLLWWLW",
     "last": "2026-10-23",
     "hist": [
@@ -10125,7 +10125,7 @@
     "hard": 1821,
     "clay": 1683,
     "grass": 1542,
-    "trend": 78,
+    "trend": 64,
     "age": 28.0,
     "form": "LWLLWWWWWL",
     "last": "2026-11-03",
@@ -10935,7 +10935,7 @@
     "hard": 1888,
     "clay": 1390,
     "grass": 1507,
-    "trend": 62,
+    "trend": 50,
     "age": 21.9,
     "form": "LWWWLWWWWL",
     "last": "2026-11-03",
@@ -11340,7 +11340,7 @@
     "hard": 1808,
     "clay": 1785,
     "grass": 1738,
-    "trend": 8,
+    "trend": -1,
     "age": 30.5,
     "form": "WLWWLWWLLL",
     "last": "2026-11-04",
@@ -11880,7 +11880,7 @@
     "hard": 1643,
     "clay": 1809,
     "grass": 1599,
-    "trend": -29,
+    "trend": -14,
     "age": 21.6,
     "form": "LLWLWWWWLL",
     "last": "2026-10-09",
@@ -12285,7 +12285,7 @@
     "hard": 1755,
     "clay": 1739,
     "grass": 1577,
-    "trend": 14,
+    "trend": 16,
     "age": 29.8,
     "form": "LWWLWLWWWL",
     "last": "2026-11-06",
@@ -13230,7 +13230,7 @@
     "hard": 1717,
     "clay": 1703,
     "grass": 1665,
-    "trend": 54,
+    "trend": 44,
     "age": 36.6,
     "form": "WWLWWWLWWL",
     "last": "2026-11-05",
@@ -14175,7 +14175,7 @@
     "hard": 1740,
     "clay": 1709,
     "grass": 1531,
-    "trend": 3,
+    "trend": -17,
     "age": 29.5,
     "form": "LLWLLLLWWL",
     "last": "2026-11-13",
@@ -14988,7 +14988,7 @@
     "clay": 2021,
     "grass": 1814,
     "trend": -2,
-    "age": 27.4,
+    "age": 27.5,
     "form": "WWWWWLWWWW",
     "last": "2026-10-29",
     "hist": [
@@ -19982,7 +19982,7 @@
     "hard": 1743,
     "clay": 1757,
     "grass": 1732,
-    "trend": 2,
+    "trend": 20,
     "age": 25.0,
     "form": "LWLWLLWWWL",
     "last": "2026-10-14",
@@ -20252,7 +20252,7 @@
     "hard": 1763,
     "clay": 1673,
     "grass": 1807,
-    "trend": 2,
+    "trend": -8,
     "age": 29.1,
     "form": "LWLWLWWLWL",
     "last": "2026-10-02",
@@ -20784,7 +20784,7 @@
     "hard": 1778,
     "clay": 1744,
     "grass": 1420,
-    "trend": 45,
+    "trend": 64,
     "age": 18.8,
     "form": "LLWWLWWWWL",
     "last": "2026-11-01",
@@ -21054,7 +21054,7 @@
     "hard": 1795,
     "clay": 1500,
     "grass": 1451,
-    "trend": 264,
+    "trend": 221,
     "age": 21.2,
     "form": "WWWLWWWWWL",
     "last": "2026-11-07",
@@ -21415,7 +21415,7 @@
     "hard": 1758,
     "clay": 1668,
     "grass": 1691,
-    "trend": -23,
+    "trend": -27,
     "age": 24.7,
     "form": "LWWWLWLWLL",
     "last": "2026-10-26",
@@ -21820,7 +21820,7 @@
     "hard": 1760,
     "clay": 1730,
     "grass": 1558,
-    "trend": 1,
+    "trend": -11,
     "age": 23.0,
     "form": "WWWWWWLWLL",
     "last": "2026-11-03",
@@ -22090,7 +22090,7 @@
     "hard": 1802,
     "clay": 1638,
     "grass": 1608,
-    "trend": 70,
+    "trend": 56,
     "age": 32.7,
     "form": "LWWWLWWWWL",
     "last": "2026-11-06",
@@ -23174,11 +23174,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-11-28T20:08+00:00",
+   "trained_at": "2026-11-29T07:30+00:00",
    "accuracy": 66.3,
    "brier": 0.21
   },
-  "graded_now": 2
+  "graded_now": 0
  },
  "history_matches": 60277
 }
