@@ -92,7 +92,7 @@
    "intercept": 0.0
   }
  },
- "trained_at": "2026-12-02T02:37+00:00",
+ "trained_at": "2026-12-02T06:49+00:00",
  "accuracy": 66.2,
  "brier": 0.21,
  "train_matches": 52879

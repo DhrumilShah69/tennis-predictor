@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T02:37+00:00",
+ "updated": "2026-12-02T06:49+00:00",
  "today": "2026-12-02",
  "backtest": {
   "high": {
@@ -23664,11 +23664,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-02T02:37+00:00",
+   "trained_at": "2026-12-02T06:49+00:00",
    "accuracy": 66.2,
    "brier": 0.21
   },
-  "graded_now": 18
+  "graded_now": 0
  },
  "history_matches": 60311
 }
