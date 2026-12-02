@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T07:35+00:00",
+ "updated": "2026-12-02T08:44+00:00",
  "today": "2026-12-02",
  "backtest": {
   "high": {
@@ -1547,7 +1547,7 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 28.8,
+    "temp": 29.3,
     "wind": 21.7,
     "rain": 0
    },
@@ -1854,7 +1854,7 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 28.8,
+    "temp": 29.3,
     "wind": 21.7,
     "rain": 0
    },
@@ -2145,7 +2145,7 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 28.8,
+    "temp": 29.3,
     "wind": 21.7,
     "rain": 0
    },
@@ -2460,7 +2460,7 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 28.8,
+    "temp": 29.3,
     "wind": 21.7,
     "rain": 0
    },
@@ -2775,9 +2775,9 @@
    "city": "Quito",
    "court": "Center Court",
    "weather": {
-    "temp": 19.1,
-    "wind": 8.2,
-    "rain": 38.3
+    "temp": 17.2,
+    "wind": 9.4,
+    "rain": 48.3
    },
    "a": {
     "name": "Polona Hercog",
@@ -3090,9 +3090,9 @@
    "city": "Quito",
    "court": "Court 1",
    "weather": {
-    "temp": 19.1,
-    "wind": 8.2,
-    "rain": 38.3
+    "temp": 17.2,
+    "wind": 9.4,
+    "rain": 48.3
    },
    "a": {
     "name": "Anastasia Zolotareva",
@@ -3397,9 +3397,9 @@
    "city": "Quito",
    "court": "Court 1",
    "weather": {
-    "temp": 19.1,
-    "wind": 8.2,
-    "rain": 38.3
+    "temp": 17.2,
+    "wind": 9.4,
+    "rain": 48.3
    },
    "a": {
     "name": "Carolina Alves",
@@ -3712,9 +3712,9 @@
    "city": "Quito",
    "court": "Center Court",
    "weather": {
-    "temp": 19.1,
-    "wind": 8.2,
-    "rain": 38.3
+    "temp": 17.2,
+    "wind": 9.4,
+    "rain": 48.3
    },
    "a": {
     "name": "Laura Pigossi",
@@ -4027,7 +4027,7 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 28.8,
+    "temp": 29.3,
     "wind": 21.7,
     "rain": 0
    },
@@ -4262,7 +4262,7 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 28.8,
+    "temp": 29.3,
     "wind": 21.7,
     "rain": 0
    },
@@ -4577,9 +4577,9 @@
    "city": "Central",
    "court": "",
    "weather": {
-    "temp": 34.9,
-    "wind": 23.4,
-    "rain": 0.7
+    "temp": 35.3,
+    "wind": 17.7,
+    "rain": 0.3
    },
    "a": {
     "name": "Aliona Falei",
@@ -4892,9 +4892,9 @@
    "city": "Central",
    "court": "",
    "weather": {
-    "temp": 34.9,
-    "wind": 23.4,
-    "rain": 0.7
+    "temp": 35.3,
+    "wind": 17.7,
+    "rain": 0.3
    },
    "a": {
     "name": "Mina Hodzic",
@@ -5187,9 +5187,9 @@
    "city": "Quito",
    "court": "",
    "weather": {
-    "temp": 19.4,
-    "wind": 9.7,
-    "rain": 49.3
+    "temp": 18.8,
+    "wind": 10.3,
+    "rain": 50.0
    },
    "a": {
     "name": "Miriana Tona",
@@ -5394,9 +5394,9 @@
    "city": "Quito",
    "court": "",
    "weather": {
-    "temp": 19.4,
-    "wind": 9.7,
-    "rain": 49.3
+    "temp": 18.8,
+    "wind": 10.3,
+    "rain": 50.0
    },
    "a": {
     "name": "Diletta Cherubini",
@@ -5605,9 +5605,9 @@
    "city": "Quito",
    "court": "",
    "weather": {
-    "temp": 19.4,
-    "wind": 9.7,
-    "rain": 49.3
+    "temp": 18.8,
+    "wind": 10.3,
+    "rain": 50.0
    },
    "a": {
     "name": "Mell Reasco Gonzalez",
@@ -5824,9 +5824,9 @@
    "city": "Quito",
    "court": "",
    "weather": {
-    "temp": 19.4,
-    "wind": 9.7,
-    "rain": 49.3
+    "temp": 18.8,
+    "wind": 10.3,
+    "rain": 50.0
    },
    "a": {
     "name": "Darja Semenistaja",
@@ -23664,7 +23664,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-02T07:35+00:00",
+   "trained_at": "2026-12-02T08:44+00:00",
    "accuracy": 66.2,
    "brier": 0.21
   },
