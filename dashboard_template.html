@@ -247,6 +247,15 @@
     .lit::after { opacity:1; }
   }
 
+  /* scoreboard digit reels */
+  .odo { display:inline-flex; flex-direction:column; height:1em; line-height:1em; vertical-align:baseline; clip-path:inset(0 -2px); }
+  .reel { display:flex; flex-direction:column; transform:translateY(0); }
+  .reel > span { height:1em; }
+  .rolling .reel { transform:translateY(calc(var(--n) * -1em)); transition:transform 1.3s cubic-bezier(.2,.85,.25,1.02); transition-delay:calc(var(--k) * 110ms); }
+  /* shimmer sweeping across the live label */
+  .shimmer { background:linear-gradient(100deg, var(--accent) 40%, var(--ink) 50%, var(--accent) 60%); background-size:300% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:shim 3.2s linear infinite; }
+  @keyframes shim { from { background-position:100% 0; } to { background-position:0 0; } }
+
   /* big screens */
   @media (min-width:1800px) { .wrap { max-width:1400px; } body { font-size:15.5px; } }
   /* tablets */
@@ -311,7 +320,7 @@
       <line class="dr net" pathLength="1" x1="260" y1="2" x2="260" y2="238"/>
       <g id="rally"></g>
     </svg>
-    <div class="kicker lab rv" style="--d:0"><span class="live"><span class="pulse" aria-hidden="true"></span>Live model</span><span id="ago"></span></div>
+    <div class="kicker lab rv" style="--d:0"><span class="live"><span class="pulse" aria-hidden="true"></span><span class="shimmer">Live model</span></span><span id="ago"></span></div>
     <h1 id="title" class="rv" style="--d:1">Upcoming matches</h1>
     <div class="sub rv" id="updated" style="--d:2"></div>
   </div>
@@ -406,15 +415,32 @@ $("theme").onclick = () => { const t = document.documentElement.dataset.theme ==
 /* motion helpers: ANIM is true only while a tab is being shown, so resizes and theme flips redraw without replaying */
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
 let ANIM = false;
+/* scoreboard digits: each digit is a reel of 0-9 twice that spins down to its value, left to right */
 function countUp(root) {
   if (RM) return;
   root.querySelectorAll("[data-count]").forEach(el => {
-    const html = el.innerHTML, m = html.match(/\d+(\.\d+)?/); if (!m) return;
-    const end = +m[0], dec = m[1] ? m[1].length - 1 : 0, t0 = performance.now(), dur = 1100;
-    const step = now => { const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-      el.innerHTML = html.replace(m[0], (end * e).toFixed(dec)); if (k < 1) requestAnimationFrame(step); };
-    requestAnimationFrame(step);
+    const html = el.dataset.html || (el.dataset.html = el.innerHTML), m = html.match(/\d+(\.\d+)?/); if (!m) return;
+    let k = 0;
+    const reels = [...m[0]].map(c => c === "." ? "." :
+      `<span class="odo"><span class="reel" style="--n:${10 + +c};--k:${k++}">${"01234567890123456789".split("").map(d => `<span>${d}</span>`).join("")}</span></span>`).join("");
+    el.setAttribute("aria-label", el.textContent);
+    el.innerHTML = html.replace(m[0], reels);
+    requestAnimationFrame(() => requestAnimationFrame(() => el.classList.add("rolling")));
+    clearTimeout(el._odo);
+    el._odo = setTimeout(() => { el.innerHTML = html; el.classList.remove("rolling"); el.removeAttribute("aria-label"); }, 1500 + k * 110);
   });
+}
+/* broadcast text: letters decode from random characters, left to right (keeps case so widths barely move) */
+const UP = "ABCDEFGHIJKLMNOPQRSTUVWXYZ", LO = UP.toLowerCase();
+function scramble(el, dur = 650) {
+  if (RM || !el) return;
+  const txt = el.dataset.txt || (el.dataset.txt = el.textContent), t0 = performance.now();
+  cancelAnimationFrame(el._scr);
+  const step = now => { const k = Math.min(1, (now - t0) / dur), done = Math.floor(k * txt.length);
+    el.textContent = [...txt].map((c, i) => i < done || !/[A-Za-z]/.test(c) ? c :
+      (c === c.toUpperCase() ? UP : LO)[Math.floor(Math.random() * 26)]).join("");
+    if (k < 1) el._scr = requestAnimationFrame(step); };
+  el._scr = requestAnimationFrame(step);
 }
 
 /* tooltip */
@@ -561,9 +587,9 @@ function matchCard(m, idx, pos = 0) {
       <span>${esc(m.tour)} · ${esc(m.surface)} · best of ${m.best_of}${m.city ? " · " + esc(m.city) : ""}${esc(wx)}</span></div>
     <div class="mbody" data-idx="${idx}" role="button" tabindex="0" aria-expanded="${open}">
       <div class="vs">
-        <div class="pn"><span class="dot" style="background:var(--a)"></span>${esc(m.a.name)}<small>${esc(m.a.country)} · Elo ${m.a.elo} · ${form(m.a.form)}</small></div>
+        <div class="pn"><span class="dot" style="background:var(--a)"></span><span class="sc">${esc(m.a.name)}</span><small>${esc(m.a.country)} · Elo ${m.a.elo} · ${form(m.a.form)}</small></div>
         <span class="chip ${esc(m.confidence.replace(" ", ""))}">${esc(m.confidence)}</span>
-        <div class="pn r">${esc(m.b.name)}<span class="dot" style="background:var(--b);margin:0 0 0 6px"></span><small>${form(m.b.form)} · Elo ${m.b.elo} · ${esc(m.b.country)}</small></div>
+        <div class="pn r"><span class="sc">${esc(m.b.name)}</span><span class="dot" style="background:var(--b);margin:0 0 0 6px"></span><small>${form(m.b.form)} · Elo ${m.b.elo} · ${esc(m.b.country)}</small></div>
       </div>
       <div class="vs" style="margin-top:10px"><span class="pct${favA ? " fav" : ""}" data-count>${pa}<sup>%</sup></span><span></span><span class="pct r${favA ? "" : " fav"}" data-count>${pb}<sup>%</sup></span></div>
       <div class="pbar" aria-label="${esc(m.a.name)} ${pa}%, ${esc(m.b.name)} ${pb}%"><span style="width:${pa}%"></span><span style="width:${pb}%"></span><i class="pball" style="left:${pa}%" aria-hidden="true"></i></div>
@@ -599,7 +625,7 @@ function renderMatches(anim = true) {
   $("list").innerHTML = html || `<div class="empty">${DATA.matches.length ? "No matches fit these filters." :
     "No singles matches with both players known yet. The tour is in its off-season (late Nov to late Dec)."}
     ${next ? `<br>Next up: <b>${esc(next.name)}</b> (${esc(next.tour)}), from ${esc(shortDay(next.start))}. <a href="#events">See all tournaments →</a>` : ""}</div>`;
-  if (anim) countUp($("list"));
+  if (anim) { countUp($("list")); [...$("list").querySelectorAll(".sc")].slice(0, 16).forEach((el, i) => setTimeout(() => scramble(el, 550), 120 + i * 35)); }
   $("list").querySelectorAll(".mbody").forEach(el => {
     const t = () => { const i = +el.dataset.idx; state.justOpened = state.open.has(i) ? null : i; state.open.has(i) ? state.open.delete(i) : state.open.add(i); renderMatches(false); };
     el.onclick = t; el.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t(); } };
@@ -741,7 +767,7 @@ function show(tab) {
   $("tiles").hidden = !["matches", "accuracy"].includes(tab);
   moveInk(true);
   ANIM = !RM;
-  if (!RM && shown) $("title").animate([{opacity: 0, transform: "translateY(10px)"}, {opacity: 1, transform: "none"}], {duration: 550, easing: "cubic-bezier(.2,.7,.2,1)"});
+  delete $("title").dataset.txt; scramble($("title"), 700);
   if (tab === "events") renderEvents();
   if (tab === "accuracy") renderLast100();
   drawAll();
