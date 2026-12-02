@@ -1,14 +1,212 @@
 {
- "updated": "2026-12-01T02:14+00:00",
- "today": "2026-12-01",
+ "updated": "2026-12-02T02:37+00:00",
+ "today": "2026-12-02",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1336,
-   "share": 13.2,
-   "accuracy": 86.7
+   "matches": 1350,
+   "share": 13.4,
+   "accuracy": 86.6
   },
   "last100": [
+   {
+    "date": "2026-12-01T19:55Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Alexandra Osborne",
+    "other": "Mell Reasco Gonzalez",
+    "prob": 52.7,
+    "winner": "Mell Reasco Gonzalez",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T19:45Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Alice Tubello",
+    "other": "Oceane Dodin",
+    "prob": 76.3,
+    "winner": "Oceane Dodin",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T19:20Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Valeriya Strakhova",
+    "other": "Vivian Wolff",
+    "prob": 66.7,
+    "winner": "Valeriya Strakhova",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T18:50Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Despina Papamichail",
+    "other": "Miriana Tona",
+    "prob": 74.1,
+    "winner": "Miriana Tona",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T18:00Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Marie Vogt",
+    "other": "Camila Romero",
+    "prob": 69.7,
+    "winner": "Marie Vogt",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T17:40Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Varvara Lepchenko",
+    "other": "Abigail Rencheli",
+    "prob": 68.1,
+    "winner": "Abigail Rencheli",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T17:35Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Clara Burel",
+    "other": "Clervie Ngounoue",
+    "prob": 74.1,
+    "winner": "Clara Burel",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T17:10Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Ayana Akli",
+    "other": "Diletta Cherubini",
+    "prob": 51.1,
+    "winner": "Diletta Cherubini",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T16:25Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Tatjana Maria",
+    "other": "Sol Ailin Larraya Guidi",
+    "prob": 88.0,
+    "winner": "Tatjana Maria",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T16:15Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Darja Semenistaja",
+    "other": "Daria Egorova",
+    "prob": 68.3,
+    "winner": "Darja Semenistaja",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T15:10Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Lourdes Ayala",
+    "other": "Fernanda Labrana",
+    "prob": 54.8,
+    "winner": "Fernanda Labrana",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T15:05Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Julia Riera",
+    "other": "Justina Gonzalez Daniele",
+    "prob": 85.4,
+    "winner": "Julia Riera",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T15:05Z",
+    "tour": "WTA",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Ipek Oz",
+    "other": "Bianca Jolie Fernandez",
+    "prob": 78.4,
+    "winner": "Ipek Oz",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T14:50Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Aliona Falei",
+    "other": "Alice Soulie",
+    "prob": 83.5,
+    "winner": "Aliona Falei",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T13:35Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Elsa Jacquemot",
+    "other": "Liv Boulard",
+    "prob": 77.9,
+    "winner": "Elsa Jacquemot",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T12:10Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Greet Minnen",
+    "other": "Lidia Encheva",
+    "prob": 62.9,
+    "winner": "Greet Minnen",
+    "correct": true
+   },
+   {
+    "date": "2026-12-01T10:40Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Rositsa Dencheva",
+    "other": "Weronika Falkowska",
+    "prob": 60.8,
+    "winner": "Weronika Falkowska",
+    "correct": false
+   },
+   {
+    "date": "2026-12-01T09:00Z",
+    "tour": "WTA",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Samira De Stefano",
+    "other": "Mina Hodzic",
+    "prob": 53.5,
+    "winner": "Mina Hodzic",
+    "correct": false
+   },
    {
     "date": "2026-11-30T21:50Z",
     "tour": "WTA",
@@ -16,7 +214,7 @@
     "round": "Round 1",
     "pick": "Carolina Alves",
     "other": "Aran Teixido Garcia",
-    "prob": 57.2,
+    "prob": 57.5,
     "winner": "Carolina Alves",
     "correct": true
    },
@@ -27,7 +225,7 @@
     "round": "Round 1",
     "pick": "Laura Pigossi",
     "other": "Valentina Vargas",
-    "prob": 75.0,
+    "prob": 75.4,
     "winner": "Laura Pigossi",
     "correct": true
    },
@@ -38,7 +236,7 @@
     "round": "Round 1",
     "pick": "Teodora Kostovic",
     "other": "Manon Leonard",
-    "prob": 83.1,
+    "prob": 83.0,
     "winner": "Teodora Kostovic",
     "correct": true
    },
@@ -49,7 +247,7 @@
     "round": "Round 1",
     "pick": "Sonay Kartal",
     "other": "Barbora Palicova",
-    "prob": 90.9,
+    "prob": 90.8,
     "winner": "Sonay Kartal",
     "correct": true
    },
@@ -60,7 +258,7 @@
     "round": "Qualifying Final",
     "pick": "Abigail Rencheli",
     "other": "Dulce Maria Villarreal",
-    "prob": 54.0,
+    "prob": 54.4,
     "winner": "Abigail Rencheli",
     "correct": true
    },
@@ -82,7 +280,7 @@
     "round": "Round 1",
     "pick": "Martina Colmegna",
     "other": "Zhibek Kulambayeva",
-    "prob": 51.6,
+    "prob": 51.5,
     "winner": "Zhibek Kulambayeva",
     "correct": false
    },
@@ -93,7 +291,7 @@
     "round": "Round 1",
     "pick": "Polona Hercog",
     "other": "Lea Ma",
-    "prob": 69.3,
+    "prob": 69.7,
     "winner": "Polona Hercog",
     "correct": true
    },
@@ -104,7 +302,7 @@
     "round": "Qualifying Final",
     "pick": "Ana Isabel Martin Morales",
     "other": "Alexandra Osborne",
-    "prob": 56.9,
+    "prob": 56.1,
     "winner": "Alexandra Osborne",
     "correct": false
    },
@@ -115,7 +313,7 @@
     "round": "Qualifying Final",
     "pick": "Marie Vogt",
     "other": "Tania Varela",
-    "prob": 78.8,
+    "prob": 78.7,
     "winner": "Marie Vogt",
     "correct": true
    },
@@ -126,7 +324,7 @@
     "round": "Qualifying Final",
     "pick": "Fernanda Labrana",
     "other": "Rafaella Bernal",
-    "prob": 56.1,
+    "prob": 56.7,
     "winner": "Fernanda Labrana",
     "correct": true
    },
@@ -170,7 +368,7 @@
     "round": "Round 1",
     "pick": "Elena Pridankina",
     "other": "Valentina Ryser",
-    "prob": 74.3,
+    "prob": 74.4,
     "winner": "Elena Pridankina",
     "correct": true
    },
@@ -181,7 +379,7 @@
     "round": "Final",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Veronika Erjavec",
-    "prob": 56.1,
+    "prob": 55.8,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -192,7 +390,7 @@
     "round": "Semifinal",
     "pick": "Julia Riera",
     "other": "Veronika Erjavec",
-    "prob": 56.5,
+    "prob": 56.3,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -203,7 +401,7 @@
     "round": "Semifinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Varvara Lepchenko",
-    "prob": 67.8,
+    "prob": 67.6,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -214,7 +412,7 @@
     "round": "Quarterfinal",
     "pick": "Alicia Herrero Linana",
     "other": "Julia Riera",
-    "prob": 55.2,
+    "prob": 55.4,
     "winner": "Julia Riera",
     "correct": false
    },
@@ -225,7 +423,7 @@
     "round": "Quarterfinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Maria Lourdes Carle",
-    "prob": 60.6,
+    "prob": 60.4,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -236,7 +434,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Samson",
     "other": "Varvara Lepchenko",
-    "prob": 61.8,
+    "prob": 61.7,
     "winner": "Varvara Lepchenko",
     "correct": false
    },
@@ -258,7 +456,7 @@
     "round": "Round 2",
     "pick": "Laura Samson",
     "other": "Irene Burillo",
-    "prob": 55.4,
+    "prob": 55.3,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -280,7 +478,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Nuria Brancaccio",
-    "prob": 66.4,
+    "prob": 66.3,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -291,7 +489,7 @@
     "round": "Round 2",
     "pick": "Solana Sierra",
     "other": "Carole Monnet",
-    "prob": 55.7,
+    "prob": 55.6,
     "winner": "Carole Monnet",
     "correct": false
    },
@@ -313,7 +511,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Alicia Herrero Linana",
-    "prob": 53.4,
+    "prob": 53.3,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -324,7 +522,7 @@
     "round": "Round 1",
     "pick": "Maria Lourdes Carle",
     "other": "Sol Ailin Larraya Guidi",
-    "prob": 84.8,
+    "prob": 85.0,
     "winner": "Maria Lourdes Carle",
     "correct": true
    },
@@ -335,7 +533,7 @@
     "round": "Round 1",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 66.5,
+    "prob": 66.4,
     "winner": "Nadia Podoroska",
     "correct": false
    },
@@ -346,7 +544,7 @@
     "round": "Round 1",
     "pick": "Irene Burillo",
     "other": "Lourdes Ayala",
-    "prob": 67.8,
+    "prob": 67.7,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -368,7 +566,7 @@
     "round": "Round 1",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Luna Maria Cinalli",
-    "prob": 80.7,
+    "prob": 80.6,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -379,7 +577,7 @@
     "round": "Round 1",
     "pick": "Veronika Erjavec",
     "other": "Zhibek Kulambayeva",
-    "prob": 71.9,
+    "prob": 71.8,
     "winner": "Veronika Erjavec",
     "correct": true
    },
@@ -412,7 +610,7 @@
     "round": "Round 1",
     "pick": "Varvara Lepchenko",
     "other": "Abigail Rencheli",
-    "prob": 75.2,
+    "prob": 75.1,
     "winner": "Varvara Lepchenko",
     "correct": true
    },
@@ -423,7 +621,7 @@
     "round": "Round 1",
     "pick": "Nuria Brancaccio",
     "other": "Anastasia Zolotareva",
-    "prob": 58.1,
+    "prob": 58.0,
     "winner": "Nuria Brancaccio",
     "correct": true
    },
@@ -445,7 +643,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Josefina Estevez",
-    "prob": 72.9,
+    "prob": 72.7,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -467,7 +665,7 @@
     "round": "Round 1",
     "pick": "Martina Trevisan",
     "other": "Ayana Akli",
-    "prob": 71.8,
+    "prob": 72.0,
     "winner": "Martina Trevisan",
     "correct": true
    },
@@ -478,7 +676,7 @@
     "round": "Final",
     "pick": "Rebeka Masarova",
     "other": "Leyre Romero Gormaz",
-    "prob": 50.6,
+    "prob": 50.7,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -500,7 +698,7 @@
     "round": "Qualifying Final",
     "pick": "Zhibek Kulambayeva",
     "other": "Guadalupe Rondinoni",
-    "prob": 66.7,
+    "prob": 67.1,
     "winner": "Zhibek Kulambayeva",
     "correct": true
    },
@@ -511,7 +709,7 @@
     "round": "Qualifying Final",
     "pick": "Lourdes Ayala",
     "other": "Marina Bulbarella",
-    "prob": 72.4,
+    "prob": 72.6,
     "winner": "Lourdes Ayala",
     "correct": true
    },
@@ -522,7 +720,7 @@
     "round": "Qualifying Final",
     "pick": "Abigail Rencheli",
     "other": "Alexandra Osborne",
-    "prob": 59.6,
+    "prob": 59.0,
     "winner": "Abigail Rencheli",
     "correct": true
    },
@@ -544,7 +742,7 @@
     "round": "Semifinal",
     "pick": "Rebeka Masarova",
     "other": "Guiomar Maristany Zuleta De Reales",
-    "prob": 59.0,
+    "prob": 59.1,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -555,7 +753,7 @@
     "round": "Semifinal",
     "pick": "Leyre Romero Gormaz",
     "other": "Lucia Bronzetti",
-    "prob": 58.0,
+    "prob": 57.9,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -588,7 +786,7 @@
     "round": "Quarterfinal",
     "pick": "Rebeka Masarova",
     "other": "Laura Samson",
-    "prob": 57.2,
+    "prob": 57.1,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -599,7 +797,7 @@
     "round": "Quarterfinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Andrea Lazaro Garcia",
-    "prob": 64.6,
+    "prob": 64.5,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -632,7 +830,7 @@
     "round": "Quarterfinal",
     "pick": "Leyre Romero Gormaz",
     "other": "Irene Burillo",
-    "prob": 74.9,
+    "prob": 74.8,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -676,7 +874,7 @@
     "round": "Round 2",
     "pick": "Irene Burillo",
     "other": "Anastasia Zolotareva",
-    "prob": 59.1,
+    "prob": 59.2,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -687,7 +885,7 @@
     "round": "Round 2",
     "pick": "Veronika Erjavec",
     "other": "Valeriya Strakhova",
-    "prob": 83.1,
+    "prob": 83.2,
     "winner": "Valeriya Strakhova",
     "correct": false
    },
@@ -720,7 +918,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Laura Samson",
-    "prob": 51.6,
+    "prob": 51.7,
     "winner": "Laura Samson",
     "correct": false
    },
@@ -742,7 +940,7 @@
     "round": "Round 2",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 61.6,
+    "prob": 61.7,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -764,7 +962,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Sofia Costoulas",
-    "prob": 57.7,
+    "prob": 57.8,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -808,7 +1006,7 @@
     "round": "Round 1",
     "pick": "Laura Samson",
     "other": "Despina Papamichail",
-    "prob": 69.5,
+    "prob": 69.4,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -830,7 +1028,7 @@
     "round": "Round 1",
     "pick": "Maria Lourdes Carle",
     "other": "Veronika Erjavec",
-    "prob": 53.0,
+    "prob": 52.9,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -852,7 +1050,7 @@
     "round": "Round 1",
     "pick": "Lucia Bronzetti",
     "other": "Alicia Herrero Linana",
-    "prob": 57.7,
+    "prob": 57.8,
     "winner": "Lucia Bronzetti",
     "correct": true
    },
@@ -863,7 +1061,7 @@
     "round": "Round 1",
     "pick": "Nadia Podoroska",
     "other": "Varvara Lepchenko",
-    "prob": 59.3,
+    "prob": 59.1,
     "winner": "Nadia Podoroska",
     "correct": true
    },
@@ -874,7 +1072,7 @@
     "round": "Round 1",
     "pick": "Darja Semenistaja",
     "other": "Irene Burillo",
-    "prob": 51.7,
+    "prob": 51.5,
     "winner": "Irene Burillo",
     "correct": false
    },
@@ -896,7 +1094,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Luisina Giovannini",
-    "prob": 53.0,
+    "prob": 53.1,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -907,305 +1105,107 @@
     "round": "Round 1",
     "pick": "Anastasia Tikhonova",
     "other": "Valeriya Strakhova",
-    "prob": 52.3,
+    "prob": 51.9,
     "winner": "Valeriya Strakhova",
     "correct": false
-   },
-   {
-    "date": "2026-11-16T19:55Z",
-    "tour": "ATP",
-    "event": "Nitto ATP Finals",
-    "round": "Group Stage",
-    "pick": "Daniil Medvedev",
-    "other": "Flavio Cobolli",
-    "prob": 74.0,
-    "winner": "Daniil Medvedev",
-    "correct": true
-   },
-   {
-    "date": "2026-11-16T17:45Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Round 1",
-    "pick": "Carole Monnet",
-    "other": "Victoria Jimenez Kasintseva",
-    "prob": 54.4,
-    "winner": "Carole Monnet",
-    "correct": true
-   },
-   {
-    "date": "2026-11-16T17:40Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Round 1",
-    "pick": "Leyre Romero Gormaz",
-    "other": "Ipek Oz",
-    "prob": 84.5,
-    "winner": "Leyre Romero Gormaz",
-    "correct": true
-   },
-   {
-    "date": "2026-11-16T16:10Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Round 1",
-    "pick": "Guiomar Maristany Zuleta De Reales",
-    "other": "Martina Trevisan",
-    "prob": 54.1,
-    "winner": "Guiomar Maristany Zuleta De Reales",
-    "correct": true
-   },
-   {
-    "date": "2026-11-16T15:50Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Round 1",
-    "pick": "Sofia Costoulas",
-    "other": "Nuria Brancaccio",
-    "prob": 55.9,
-    "winner": "Sofia Costoulas",
-    "correct": true
-   },
-   {
-    "date": "2026-11-16T14:05Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Round 1",
-    "pick": "Rebeka Masarova",
-    "other": "Diletta Cherubini",
-    "prob": 86.7,
-    "winner": "Rebeka Masarova",
-    "correct": true
-   },
-   {
-    "date": "2026-11-16T14:05Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Round 1",
-    "pick": "Katrina Scott",
-    "other": "Anastasia Zolotareva",
-    "prob": 59.2,
-    "winner": "Anastasia Zolotareva",
-    "correct": false
-   },
-   {
-    "date": "2026-11-16T13:10Z",
-    "tour": "ATP",
-    "event": "Nitto ATP Finals",
-    "round": "Group Stage",
-    "pick": "Carlos Alcaraz",
-    "other": "Frances Tiafoe",
-    "prob": 84.5,
-    "winner": "Carlos Alcaraz",
-    "correct": true
-   },
-   {
-    "date": "2026-11-15T20:10Z",
-    "tour": "WTA",
-    "event": "FAGE WTA Finals Indian Wells",
-    "round": "Final",
-    "pick": "Mirra Andreeva",
-    "other": "Elina Svitolina",
-    "prob": 60.6,
-    "winner": "Mirra Andreeva",
-    "correct": true
-   },
-   {
-    "date": "2026-11-15T19:40Z",
-    "tour": "ATP",
-    "event": "Nitto ATP Finals",
-    "round": "Group Stage",
-    "pick": "Ben Shelton",
-    "other": "Arthur Fils",
-    "prob": 54.8,
-    "winner": "Ben Shelton",
-    "correct": true
-   },
-   {
-    "date": "2026-11-15T18:35Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Qualifying Final",
-    "pick": "Zhibek Kulambayeva",
-    "other": "Valeriya Strakhova",
-    "prob": 62.8,
-    "winner": "Valeriya Strakhova",
-    "correct": false
-   },
-   {
-    "date": "2026-11-15T17:35Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Qualifying Final",
-    "pick": "Ariana Geerlings",
-    "other": "Camila Rodero Contreras",
-    "prob": 81.1,
-    "winner": "Ariana Geerlings",
-    "correct": true
-   },
-   {
-    "date": "2026-11-15T17:25Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Qualifying Final",
-    "pick": "Martina Trevisan",
-    "other": "Samantha Alvarez",
-    "prob": 76.0,
-    "winner": "Martina Trevisan",
-    "correct": true
-   },
-   {
-    "date": "2026-11-15T16:00Z",
-    "tour": "WTA",
-    "event": "LP Open by IND",
-    "round": "Qualifying Final",
-    "pick": "Diletta Cherubini",
-    "other": "Alexandra Osborne",
-    "prob": 74.1,
-    "winner": "Diletta Cherubini",
-    "correct": true
-   },
-   {
-    "date": "2026-11-15T13:25Z",
-    "tour": "ATP",
-    "event": "Nitto ATP Finals",
-    "round": "Group Stage",
-    "pick": "Alexander Zverev",
-    "other": "Rafael Jodar",
-    "prob": 67.4,
-    "winner": "Alexander Zverev",
-    "correct": true
-   },
-   {
-    "date": "2026-11-14T22:00Z",
-    "tour": "WTA",
-    "event": "FAGE WTA Finals Indian Wells",
-    "round": "Semifinal",
-    "pick": "Linda Noskova",
-    "other": "Elina Svitolina",
-    "prob": 50.8,
-    "winner": "Elina Svitolina",
-    "correct": false
-   },
-   {
-    "date": "2026-11-14T20:10Z",
-    "tour": "WTA",
-    "event": "FAGE WTA Finals Indian Wells",
-    "round": "Semifinal",
-    "pick": "Mirra Andreeva",
-    "other": "Jessica Pegula",
-    "prob": 51.5,
-    "winner": "Mirra Andreeva",
-    "correct": true
-   },
-   {
-    "date": "2026-11-14T17:10Z",
-    "tour": "WTA",
-    "event": "DIRECTV Open Presentado por Compesar",
-    "round": "Final",
-    "pick": "Bianca Andreescu",
-    "other": "Elizabeth Mandlik",
-    "prob": 77.1,
-    "winner": "Bianca Andreescu",
-    "correct": true
    }
   ],
-  "last100_correct": 75,
-  "from": "2025-12-01",
-  "to": "2026-12-01",
-  "matches": 10097,
-  "accuracy": 66.3,
+  "last100_correct": 70,
+  "from": "2025-12-02",
+  "to": "2026-12-02",
+  "matches": 10099,
+  "accuracy": 66.2,
   "elo_only_accuracy": 64.5,
-  "brier": 0.2099,
+  "brier": 0.21,
   "coin_flip_brier": 0.25,
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3552,
+    "matches": 3544,
     "predicted": 54.9,
     "actual": 54.3
    },
    {
     "range": "60-70%",
-    "matches": 2987,
+    "matches": 2991,
     "predicted": 64.9,
-    "actual": 64.3
+    "actual": 64.2
    },
    {
     "range": "70-80%",
-    "matches": 2222,
-    "predicted": 74.6,
-    "actual": 75.9
+    "matches": 2214,
+    "predicted": 74.5,
+    "actual": 75.7
    },
    {
     "range": "80-90%",
-    "matches": 1115,
+    "matches": 1130,
     "predicted": 84.3,
-    "actual": 85.2
+    "actual": 85.1
    },
    {
     "range": "90-100%",
-    "matches": 221,
+    "matches": 220,
     "predicted": 92.7,
     "actual": 94.1
    }
   ],
-  "logloss": 0.6062,
-  "train_matches": 42764,
+  "logloss": 0.6063,
+  "train_matches": 42780,
   "monthly": [
    {
     "key": "2025-12",
-    "n": 99,
-    "acc": 67.7,
-    "elo": 56.6,
-    "ll": 0.6161
+    "n": 83,
+    "acc": 68.7,
+    "elo": 57.8,
+    "ll": 0.6213
    },
    {
     "key": "2026-01",
     "n": 945,
-    "acc": 66.6,
+    "acc": 66.3,
     "elo": 65.5,
-    "ll": 0.5927
+    "ll": 0.593
    },
    {
     "key": "2026-02",
     "n": 965,
     "acc": 67.9,
     "elo": 66.0,
-    "ll": 0.6039
+    "ll": 0.604
    },
    {
     "key": "2026-03",
     "n": 812,
-    "acc": 66.6,
+    "acc": 66.7,
     "elo": 65.1,
-    "ll": 0.5981
+    "ll": 0.598
    },
    {
     "key": "2026-04",
     "n": 842,
-    "acc": 66.7,
+    "acc": 66.6,
     "elo": 63.9,
-    "ll": 0.6154
+    "ll": 0.6153
    },
    {
     "key": "2026-05",
     "n": 1043,
     "acc": 65.1,
     "elo": 63.1,
-    "ll": 0.6153
+    "ll": 0.6154
    },
    {
     "key": "2026-06",
     "n": 1121,
     "acc": 62.0,
     "elo": 61.2,
-    "ll": 0.6395
+    "ll": 0.6397
    },
    {
     "key": "2026-07",
     "n": 980,
-    "acc": 68.0,
+    "acc": 67.8,
     "elo": 65.7,
     "ll": 0.5934
    },
@@ -1214,7 +1214,7 @@
     "n": 944,
     "acc": 63.7,
     "elo": 65.4,
-    "ll": 0.6194
+    "ll": 0.6195
    },
    {
     "key": "2026-09",
@@ -1226,16 +1226,23 @@
    {
     "key": "2026-10",
     "n": 1049,
-    "acc": 65.4,
+    "acc": 65.6,
     "elo": 64.3,
-    "ll": 0.6159
+    "ll": 0.616
    },
    {
     "key": "2026-11",
     "n": 389,
-    "acc": 71.2,
+    "acc": 71.0,
     "elo": 65.3,
-    "ll": 0.5738
+    "ll": 0.5735
+   },
+   {
+    "key": "2026-12",
+    "n": 18,
+    "acc": 55.6,
+    "elo": 66.7,
+    "ll": 0.598
    }
   ],
   "splits": [
@@ -1243,25 +1250,25 @@
     "kind": "level",
     "key": "Grand Slam",
     "n": 1863,
-    "acc": 67.1,
+    "acc": 67.0,
     "elo": 66.9,
-    "ll": 0.5848
+    "ll": 0.585
    },
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8234,
+    "n": 8236,
     "acc": 66.1,
-    "elo": 63.9,
+    "elo": 64.0,
     "ll": 0.611
    },
    {
     "kind": "surface",
     "key": "clay",
     "n": 2822,
-    "acc": 66.6,
+    "acc": 66.5,
     "elo": 63.3,
-    "ll": 0.6139
+    "ll": 0.614
    },
    {
     "kind": "surface",
@@ -1269,7 +1276,7 @@
     "n": 86,
     "acc": 72.1,
     "elo": 74.4,
-    "ll": 0.5378
+    "ll": 0.5374
    },
    {
     "kind": "surface",
@@ -1277,15 +1284,15 @@
     "n": 1173,
     "acc": 63.9,
     "elo": 63.2,
-    "ll": 0.6189
+    "ll": 0.6191
    },
    {
     "kind": "surface",
     "key": "hard",
-    "n": 5432,
+    "n": 5434,
     "acc": 66.4,
     "elo": 64.9,
-    "ll": 0.6011
+    "ll": 0.6012
    },
    {
     "kind": "surface",
@@ -1293,7 +1300,7 @@
     "n": 584,
     "acc": 67.0,
     "elo": 67.6,
-    "ll": 0.6007
+    "ll": 0.6008
    },
    {
     "kind": "tour",
@@ -1306,10 +1313,10 @@
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6341,
+    "n": 6343,
     "acc": 66.6,
     "elo": 64.7,
-    "ll": 0.6007
+    "ll": 0.6009
    }
   ]
  },
@@ -1423,51 +1430,51 @@
   "WTA": [
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.544
+    "weight": 0.547
    },
    {
     "factor": "Strength on this surface",
-    "weight": 0.268
+    "weight": 0.272
    },
    {
     "factor": "Tour experience",
-    "weight": 0.267
+    "weight": 0.27
    },
    {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.243
+    "weight": 0.244
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.193
+    "weight": 0.19
    },
    {
     "factor": "Share of games won, last 20",
     "weight": -0.142
    },
    {
+    "factor": "Form, last 10 matches",
+    "weight": -0.114
+   },
+   {
     "factor": "Age (younger = still improving)",
     "weight": -0.114
    },
    {
-    "factor": "Form, last 10 matches",
-    "weight": -0.109
-   },
-   {
     "factor": "Rest since last match",
-    "weight": -0.107
+    "weight": -0.111
    },
    {
     "factor": "Came through qualifying",
-    "weight": -0.098
+    "weight": -0.095
    },
    {
     "factor": "Rating gap after a layoff",
-    "weight": -0.091
+    "weight": -0.093
    },
    {
     "factor": "Days since last match (rust)",
-    "weight": -0.09
+    "weight": -0.089
    },
    {
     "factor": "Record in best-of-3",
@@ -1475,27 +1482,27 @@
    },
    {
     "factor": "Games played, last 3 days",
-    "weight": -0.071
+    "weight": -0.072
+   },
+   {
+    "factor": "Played the day before",
+    "weight": -0.061
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
     "weight": 0.059
    },
    {
-    "factor": "Played the day before",
-    "weight": -0.059
-   },
-   {
     "factor": "Games played, last 14 days",
-    "weight": 0.057
+    "weight": 0.056
    },
    {
     "factor": "Past results at this tournament",
-    "weight": 0.039
+    "weight": 0.036
    },
    {
     "factor": "Games played yesterday",
-    "weight": -0.033
+    "weight": -0.034
    },
    {
     "factor": "Grand Slam record",
@@ -1503,15 +1510,15 @@
    },
    {
     "factor": "Lucky loser (lost in qualifying)",
-    "weight": 0.019
+    "weight": 0.021
    },
    {
     "factor": "Tiebreak record",
-    "weight": -0.013
+    "weight": -0.014
    },
    {
     "factor": "Deciding-set record",
-    "weight": -0.009
+    "weight": -0.01
    },
    {
     "factor": "Indoor record",
@@ -1529,8 +1536,8 @@
  },
  "matches": [
   {
-   "id": "186871",
-   "date": "2026-12-01T09:00Z",
+   "id": "186866",
+   "date": "2026-12-02T09:30Z",
    "tour": "WTA",
    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
    "round": "Round 1",
@@ -1540,2663 +1547,215 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
+    "temp": 28.8,
+    "wind": 21.7,
     "rain": 0
    },
    "a": {
-    "name": "Mina Hodzic",
-    "country": "Germany",
-    "elo": 1443,
-    "selo": 1456,
-    "matches": 24,
-    "form": "LLLLL",
-    "hist": [
-     [
-      "2025-06-08",
-      1449
-     ],
-     [
-      "2025-07-06",
-      1356
-     ],
-     [
-      "2025-07-13",
-      1314
-     ],
-     [
-      "2025-07-19",
-      1288
-     ],
-     [
-      "2025-10-04",
-      1364
-     ],
-     [
-      "2025-10-05",
-      1426
-     ],
-     [
-      "2025-10-07",
-      1419
-     ],
-     [
-      "2026-01-10",
-      1498
-     ],
-     [
-      "2026-01-10",
-      1480
-     ],
-     [
-      "2026-04-05",
-      1448
-     ],
-     [
-      "2026-04-11",
-      1427
-     ],
-     [
-      "2026-07-11",
-      1450
-     ],
-     [
-      "2026-07-12",
-      1484
-     ],
-     [
-      "2026-07-13",
-      1462
-     ],
-     [
-      "2026-07-18",
-      1492
-     ],
-     [
-      "2026-07-19",
-      1513
-     ],
-     [
-      "2026-07-21",
-      1539
-     ],
-     [
-      "2026-07-23",
-      1569
-     ],
-     [
-      "2026-07-24",
-      1538
-     ],
-     [
-      "2026-09-07",
-      1512
-     ],
-     [
-      "2026-09-15",
-      1499
-     ],
-     [
-      "2026-09-22",
-      1477
-     ],
-     [
-      "2026-09-28",
-      1458
-     ],
-     [
-      "2026-10-13",
-      1443
-     ]
-    ]
-   },
-   "b": {
-    "name": "Samira De Stefano",
-    "country": "Italy",
-    "elo": 1597,
-    "selo": 1630,
-    "matches": 13,
-    "form": "WWWWL",
-    "hist": [
-     [
-      "2025-09-16",
-      1445
-     ],
-     [
-      "2025-10-21",
-      1388
-     ],
-     [
-      "2026-05-04",
-      1376
-     ],
-     [
-      "2026-09-06",
-      1457
-     ],
-     [
-      "2026-09-07",
-      1519
-     ],
-     [
-      "2026-09-08",
-      1451
-     ],
-     [
-      "2026-09-14",
-      1489
-     ],
-     [
-      "2026-09-16",
-      1528
-     ],
-     [
-      "2026-09-18",
-      1550
-     ],
-     [
-      "2026-09-19",
-      1582
-     ],
-     [
-      "2026-09-20",
-      1620
-     ],
-     [
-      "2026-09-22",
-      1636
-     ],
-     [
-      "2026-09-24",
-      1597
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 46.5,
-   "confidence": "Toss-up",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.5
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.3
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "a",
-     "weight": 0.21
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "a",
-     "weight": 0.18
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "a",
-     "weight": 0.15
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.12
-    }
-   ]
-  },
-  {
-   "id": "186864",
-   "date": "2026-12-01T10:30Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "Central",
-   "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
-    "rain": 0
-   },
-   "a": {
-    "name": "Weronika Falkowska",
-    "country": "Poland",
-    "elo": 1544,
-    "selo": 1555,
-    "matches": 32,
+    "name": "Mariam Bolkvadze",
+    "country": "Georgia",
+    "elo": 1640,
+    "selo": 1589,
+    "matches": 39,
     "form": "LWWWL",
     "hist": [
      [
-      "2023-09-11",
-      1325
+      "2024-12-04",
+      1542
      ],
      [
-      "2023-10-14",
-      1273
-     ],
-     [
-      "2024-07-23",
-      1236
-     ],
-     [
-      "2024-09-01",
-      1223
-     ],
-     [
-      "2025-07-29",
-      1218
-     ],
-     [
-      "2025-09-28",
-      1282
-     ],
-     [
-      "2025-09-29",
-      1325
-     ],
-     [
-      "2025-10-01",
-      1301
-     ],
-     [
-      "2025-10-12",
-      1268
-     ],
-     [
-      "2026-04-26",
-      1312
-     ],
-     [
-      "2026-04-27",
-      1294
-     ],
-     [
-      "2026-07-12",
-      1357
-     ],
-     [
-      "2026-07-13",
-      1406
-     ],
-     [
-      "2026-07-14",
-      1432
-     ],
-     [
-      "2026-07-15",
-      1422
-     ],
-     [
-      "2026-08-03",
-      1474
-     ],
-     [
-      "2026-08-05",
-      1495
-     ],
-     [
-      "2026-08-06",
-      1480
-     ],
-     [
-      "2026-09-07",
-      1463
-     ],
-     [
-      "2026-09-15",
-      1483
-     ],
-     [
-      "2026-09-16",
-      1464
-     ],
-     [
-      "2026-09-21",
-      1499
-     ],
-     [
-      "2026-09-22",
-      1532
-     ],
-     [
-      "2026-09-23",
-      1513
-     ],
-     [
-      "2026-10-04",
-      1537
-     ],
-     [
-      "2026-10-05",
-      1517
-     ],
-     [
-      "2026-10-31",
-      1539
-     ],
-     [
-      "2026-11-01",
-      1555
-     ],
-     [
-      "2026-11-03",
-      1576
-     ],
-     [
-      "2026-11-04",
-      1544
-     ]
-    ]
-   },
-   "b": {
-    "name": "Rositsa Dencheva",
-    "country": "Bulgaria",
-    "elo": 1720,
-    "selo": 1737,
-    "matches": 8,
-    "form": "WWWWL",
-    "hist": [
-     [
-      "2026-09-06",
-      1558
-     ],
-     [
-      "2026-09-07",
-      1610
-     ],
-     [
-      "2026-09-08",
-      1642
-     ],
-     [
-      "2026-09-10",
-      1688
-     ],
-     [
-      "2026-09-11",
-      1725
-     ],
-     [
-      "2026-09-12",
-      1737
-     ],
-     [
-      "2026-09-13",
-      1769
-     ],
-     [
-      "2026-10-26",
-      1720
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 41.1,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.58
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.3
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.26
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "a",
-     "weight": 0.19
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "a",
-     "weight": 0.12
-    }
-   ]
-  },
-  {
-   "id": "186851",
-   "date": "2026-12-01T12:00Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "Central",
-   "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
-    "rain": 0
-   },
-   "a": {
-    "name": "Greet Minnen",
-    "country": "Belgium",
-    "elo": 1649,
-    "selo": 1542,
-    "matches": 158,
-    "form": "WWLLL",
-    "hist": [
-     [
-      "2025-10-01",
-      1690
-     ],
-     [
-      "2025-10-12",
-      1695
-     ],
-     [
-      "2025-10-13",
-      1689
-     ],
-     [
-      "2026-01-12",
-      1694
-     ],
-     [
-      "2026-01-14",
-      1698
-     ],
-     [
-      "2026-01-15",
-      1684
-     ],
-     [
-      "2026-02-02",
-      1675
-     ],
-     [
-      "2026-02-10",
-      1679
-     ],
-     [
-      "2026-02-12",
-      1666
-     ],
-     [
-      "2026-02-17",
-      1652
-     ],
-     [
-      "2026-04-14",
-      1662
-     ],
-     [
-      "2026-04-15",
-      1645
-     ],
-     [
-      "2026-05-18",
-      1655
-     ],
-     [
-      "2026-05-20",
-      1667
-     ],
-     [
-      "2026-05-21",
-      1649
-     ],
-     [
-      "2026-05-30",
-      1655
-     ],
-     [
-      "2026-05-31",
-      1662
-     ],
-     [
-      "2026-06-02",
-      1648
-     ],
-     [
-      "2026-06-06",
-      1662
-     ],
-     [
-      "2026-06-07",
-      1674
-     ],
-     [
-      "2026-06-09",
-      1689
-     ],
-     [
-      "2026-06-11",
-      1678
-     ],
-     [
-      "2026-06-23",
-      1694
-     ],
-     [
-      "2026-06-24",
-      1675
-     ],
-     [
-      "2026-07-09",
-      1681
-     ],
-     [
-      "2026-07-09",
-      1691
-     ],
-     [
-      "2026-07-10",
-      1697
-     ],
-     [
-      "2026-07-11",
-      1686
-     ],
-     [
-      "2026-07-29",
-      1664
-     ],
-     [
-      "2026-08-24",
-      1649
-     ]
-    ]
-   },
-   "b": {
-    "name": "Lidia Encheva",
-    "country": "Bulgaria",
-    "elo": 1556,
-    "selo": 1500,
-    "matches": 4,
-    "form": "WLWL",
-    "hist": [
-     [
-      "2026-10-11",
-      1547
-     ],
-     [
-      "2026-10-12",
-      1513
-     ],
-     [
-      "2026-10-13",
-      1583
-     ],
-     [
-      "2026-10-14",
-      1556
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 65.0,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.7
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.3
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.21
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.16
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "b",
-     "weight": 0.11
-    }
-   ]
-  },
-  {
-   "id": "186858",
-   "date": "2026-12-01T13:30Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "Central",
-   "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
-    "rain": 0
-   },
-   "a": {
-    "name": "Liv Boulard",
-    "country": "France",
-    "elo": 1495,
-    "selo": 1500,
-    "matches": 2,
-    "form": "WL",
-    "hist": [
-     [
-      "2026-07-05",
-      1585
-     ],
-     [
-      "2026-07-06",
-      1495
-     ]
-    ]
-   },
-   "b": {
-    "name": "Elsa Jacquemot",
-    "country": "France",
-    "elo": 1569,
-    "selo": 1562,
-    "matches": 193,
-    "form": "LWWWL",
-    "hist": [
-     [
-      "2026-06-07",
-      1594
-     ],
-     [
-      "2026-06-20",
-      1599
-     ],
-     [
-      "2026-06-21",
-      1593
-     ],
-     [
-      "2026-06-29",
-      1592
-     ],
-     [
-      "2026-07-07",
-      1567
-     ],
-     [
-      "2026-07-15",
-      1573
-     ],
-     [
-      "2026-07-15",
-      1560
-     ],
-     [
-      "2026-07-22",
-      1570
-     ],
-     [
-      "2026-07-23",
-      1562
-     ],
-     [
-      "2026-08-04",
-      1552
-     ],
-     [
-      "2026-08-12",
-      1545
-     ],
-     [
-      "2026-08-23",
-      1538
-     ],
-     [
-      "2026-08-31",
-      1535
-     ],
-     [
-      "2026-09-07",
-      1540
-     ],
-     [
-      "2026-09-08",
-      1546
-     ],
-     [
-      "2026-09-09",
-      1560
-     ],
-     [
-      "2026-09-10",
-      1569
-     ],
-     [
-      "2026-09-11",
-      1560
-     ],
-     [
-      "2026-09-15",
-      1557
-     ],
-     [
-      "2026-09-28",
-      1566
-     ],
-     [
-      "2026-09-29",
-      1573
-     ],
-     [
-      "2026-09-30",
-      1568
-     ],
-     [
-      "2026-10-05",
-      1560
-     ],
-     [
-      "2026-10-11",
-      1572
-     ],
-     [
-      "2026-10-12",
-      1554
-     ],
-     [
-      "2026-10-13",
-      1548
-     ],
-     [
-      "2026-10-28",
-      1553
-     ],
-     [
-      "2026-10-29",
-      1565
-     ],
-     [
-      "2026-10-30",
-      1575
-     ],
-     [
-      "2026-10-31",
-      1569
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 20.5,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.84
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.15
-    },
-    {
-     "factor": "Days since last match (rust)",
-     "favours": "b",
-     "weight": 0.14
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.12
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "a",
-     "weight": 0.09
-    }
-   ]
-  },
-  {
-   "id": "186856",
-   "date": "2026-12-01T15:00Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "Central",
-   "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
-    "rain": 0
-   },
-   "a": {
-    "name": "Alice Soulie",
-    "country": "France",
-    "elo": 1398,
-    "selo": 1404,
-    "matches": 1,
-    "form": "L",
-    "hist": [
-     [
-      "2024-12-01",
-      1398
-     ]
-    ]
-   },
-   "b": {
-    "name": "Aliona Falei",
-    "country": "Belarus",
-    "elo": 1574,
-    "selo": 1568,
-    "matches": 45,
-    "form": "WLWWL",
-    "hist": [
-     [
-      "2024-09-24",
-      1527
-     ],
-     [
-      "2024-12-29",
-      1489
-     ],
-     [
-      "2025-01-07",
-      1456
-     ],
-     [
-      "2025-07-13",
-      1485
-     ],
-     [
-      "2025-07-14",
-      1511
-     ],
-     [
-      "2025-07-15",
-      1489
-     ],
-     [
-      "2025-09-23",
-      1480
-     ],
-     [
-      "2025-10-13",
-      1510
-     ],
-     [
-      "2025-10-13",
-      1491
-     ],
-     [
-      "2025-10-25",
-      1509
-     ],
-     [
-      "2025-10-26",
-      1548
-     ],
-     [
-      "2025-10-27",
-      1529
-     ],
-     [
-      "2026-05-04",
-      1519
-     ],
-     [
-      "2026-05-18",
-      1487
-     ],
-     [
-      "2026-07-14",
-      1521
-     ],
-     [
-      "2026-07-15",
-      1534
-     ],
-     [
-      "2026-07-17",
-      1508
-     ],
-     [
-      "2026-08-03",
-      1535
-     ],
-     [
-      "2026-08-05",
-      1518
-     ],
-     [
-      "2026-08-24",
-      1498
-     ],
-     [
-      "2026-09-21",
-      1478
-     ],
-     [
-      "2026-09-29",
-      1522
-     ],
-     [
-      "2026-10-01",
-      1543
-     ],
-     [
-      "2026-10-02",
-      1578
-     ],
-     [
-      "2026-10-03",
-      1562
-     ],
-     [
-      "2026-10-06",
+      "2024-12-09",
       1577
      ],
      [
-      "2026-10-09",
-      1561
-     ],
-     [
-      "2026-10-31",
-      1569
-     ],
-     [
-      "2026-11-01",
-      1585
-     ],
-     [
-      "2026-11-03",
-      1574
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 15.7,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.63
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.58
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.29
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.26
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "b",
-     "weight": 0.23
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "a",
-     "weight": 0.21
-    }
-   ]
-  },
-  {
-   "id": "186898",
-   "date": "2026-12-01T15:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Center Court",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Bianca Jolie Fernandez",
-    "country": "Canada",
-    "elo": 1433,
-    "selo": 1430,
-    "matches": 2,
-    "form": "LL",
-    "hist": [
-     [
-      "2023-08-05",
-      1471
-     ],
-     [
-      "2025-08-16",
-      1433
-     ]
-    ]
-   },
-   "b": {
-    "name": "Ipek Oz",
-    "country": "T\u00fcrkiye",
-    "elo": 1440,
-    "selo": 1514,
-    "matches": 62,
-    "form": "WLLWL",
-    "hist": [
-     [
-      "2024-09-10",
-      1406
-     ],
-     [
-      "2024-09-11",
-      1388
-     ],
-     [
-      "2024-12-01",
-      1425
-     ],
-     [
-      "2024-12-02",
-      1417
-     ],
-     [
-      "2024-12-08",
-      1441
-     ],
-     [
-      "2024-12-10",
-      1433
+      "2024-12-11",
+      1553
      ],
      [
       "2024-12-28",
-      1468
+      1533
      ],
      [
-      "2024-12-29",
-      1507
+      "2025-01-06",
+      1564
      ],
      [
-      "2024-12-31",
-      1484
-     ],
-     [
-      "2025-02-07",
-      1471
-     ],
-     [
-      "2025-03-16",
-      1429
-     ],
-     [
-      "2025-03-26",
-      1423
-     ],
-     [
-      "2025-04-02",
-      1405
-     ],
-     [
-      "2025-09-08",
-      1441
-     ],
-     [
-      "2025-09-09",
-      1430
-     ],
-     [
-      "2025-09-14",
-      1412
-     ],
-     [
-      "2025-10-01",
-      1405
-     ],
-     [
-      "2026-02-25",
-      1395
-     ],
-     [
-      "2026-03-04",
-      1428
-     ],
-     [
-      "2026-03-05",
-      1408
-     ],
-     [
-      "2026-03-11",
-      1396
-     ],
-     [
-      "2026-07-12",
-      1430
-     ],
-     [
-      "2026-07-13",
-      1422
-     ],
-     [
-      "2026-07-14",
-      1417
-     ],
-     [
-      "2026-09-06",
-      1436
-     ],
-     [
-      "2026-09-07",
-      1457
-     ],
-     [
-      "2026-09-08",
-      1447
-     ],
-     [
-      "2026-11-16",
-      1441
-     ],
-     [
-      "2026-11-23",
-      1449
-     ],
-     [
-      "2026-11-25",
-      1440
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 19.8,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.61
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.36
-    },
-    {
-     "factor": "Days since last match (rust)",
-     "favours": "b",
-     "weight": 0.26
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.14
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "a",
-     "weight": 0.12
-    },
-    {
-     "factor": "Sets played last 7 days (tiredness)",
-     "favours": "b",
-     "weight": 0.09
-    }
-   ]
-  },
-  {
-   "id": "186902",
-   "date": "2026-12-01T15:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 2",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Laura Samson",
-    "country": "Czechia",
-    "elo": 1625,
-    "selo": 1570,
-    "matches": 58,
-    "form": "WLWWL",
-    "hist": [
-     [
-      "2026-07-16",
-      1571
-     ],
-     [
-      "2026-07-21",
-      1556
-     ],
-     [
-      "2026-07-28",
-      1579
-     ],
-     [
-      "2026-07-31",
-      1600
-     ],
-     [
-      "2026-08-01",
-      1626
-     ],
-     [
-      "2026-08-02",
-      1651
-     ],
-     [
-      "2026-08-04",
-      1619
-     ],
-     [
-      "2026-08-25",
-      1603
-     ],
-     [
-      "2026-09-15",
-      1626
-     ],
-     [
-      "2026-09-16",
-      1641
-     ],
-     [
-      "2026-09-18",
-      1665
-     ],
-     [
-      "2026-09-19",
-      1647
-     ],
-     [
-      "2026-09-21",
-      1620
-     ],
-     [
-      "2026-10-12",
-      1628
-     ],
-     [
-      "2026-10-15",
-      1656
-     ],
-     [
-      "2026-10-17",
-      1674
-     ],
-     [
-      "2026-10-18",
-      1644
-     ],
-     [
-      "2026-10-26",
-      1604
-     ],
-     [
-      "2026-11-02",
-      1609
-     ],
-     [
-      "2026-11-04",
-      1594
-     ],
-     [
-      "2026-11-10",
-      1601
-     ],
-     [
-      "2026-11-11",
-      1622
-     ],
-     [
-      "2026-11-12",
-      1636
-     ],
-     [
-      "2026-11-13",
-      1606
-     ],
-     [
-      "2026-11-17",
-      1615
-     ],
-     [
-      "2026-11-18",
-      1641
-     ],
-     [
-      "2026-11-20",
-      1618
-     ],
-     [
-      "2026-11-24",
-      1628
-     ],
-     [
-      "2026-11-26",
-      1645
-     ],
-     [
-      "2026-11-27",
-      1625
-     ]
-    ]
-   },
-   "b": {
-    "name": "Anastasia Zolotareva",
-    "country": "Russia",
-    "elo": 1449,
-    "selo": 1446,
-    "matches": 28,
-    "form": "LLWLL",
-    "hist": [
-     [
-      "2025-10-13",
-      1552
-     ],
-     [
-      "2025-10-15",
-      1451
-     ],
-     [
-      "2025-10-19",
-      1511
-     ],
-     [
-      "2025-10-21",
-      1555
-     ],
-     [
-      "2025-10-22",
-      1483
-     ],
-     [
-      "2025-10-27",
-      1513
-     ],
-     [
-      "2025-10-28",
-      1552
-     ],
-     [
-      "2025-10-29",
+      "2025-01-07",
       1506
      ],
      [
-      "2025-11-03",
-      1531
+      "2025-05-20",
+      1477
      ],
      [
-      "2025-11-04",
-      1575
-     ],
-     [
-      "2025-11-06",
-      1529
-     ],
-     [
-      "2025-12-01",
-      1575
-     ],
-     [
-      "2025-12-02",
-      1598
-     ],
-     [
-      "2025-12-04",
-      1561
-     ],
-     [
-      "2026-02-22",
-      1594
-     ],
-     [
-      "2026-02-23",
-      1621
-     ],
-     [
-      "2026-02-24",
-      1640
-     ],
-     [
-      "2026-02-26",
-      1603
-     ],
-     [
-      "2026-03-01",
-      1627
-     ],
-     [
-      "2026-03-02",
-      1565
-     ],
-     [
-      "2026-04-28",
-      1539
-     ],
-     [
-      "2026-05-05",
-      1501
-     ],
-     [
-      "2026-05-16",
-      1530
-     ],
-     [
-      "2026-05-17",
-      1510
-     ],
-     [
-      "2026-09-07",
-      1484
-     ],
-     [
-      "2026-11-16",
-      1507
-     ],
-     [
-      "2026-11-19",
-      1483
-     ],
-     [
-      "2026-11-23",
-      1449
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 71.1,
-   "confidence": "Lean",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.58
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "a",
-     "weight": 0.21
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "b",
-     "weight": 0.21
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.14
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "b",
-     "weight": 0.14
-    },
-    {
-     "factor": "Games played, last 14 days",
-     "favours": "a",
-     "weight": 0.13
-    }
-   ]
-  },
-  {
-   "id": "186892",
-   "date": "2026-12-01T15:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 3",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Lourdes Ayala",
-    "country": "Argentina",
-    "elo": 1465,
-    "selo": 1484,
-    "matches": 5,
-    "form": "WWLWL",
-    "hist": [
-     [
-      "2026-10-25",
-      1561
-     ],
-     [
-      "2026-10-26",
-      1574
-     ],
-     [
-      "2026-10-28",
-      1489
-     ],
-     [
-      "2026-11-22",
-      1532
-     ],
-     [
-      "2026-11-24",
-      1465
-     ]
-    ]
-   },
-   "b": {
-    "name": "Fernanda Labrana",
-    "country": "Chile",
-    "elo": 1406,
-    "selo": 1422,
-    "matches": 13,
-    "form": "WLWLW",
-    "hist": [
-     [
-      "2023-11-13",
-      1413
-     ],
-     [
-      "2024-10-29",
-      1363
-     ],
-     [
-      "2024-11-19",
-      1327
-     ],
-     [
-      "2025-10-19",
-      1310
-     ],
-     [
-      "2025-10-21",
-      1267
-     ],
-     [
-      "2025-11-17",
-      1328
-     ],
-     [
-      "2025-11-20",
-      1301
-     ],
-     [
-      "2026-09-12",
-      1274
-     ],
-     [
-      "2026-10-25",
-      1361
-     ],
-     [
-      "2026-10-26",
-      1293
-     ],
-     [
-      "2026-11-18",
-      1348
-     ],
-     [
-      "2026-11-19",
-      1336
-     ],
-     [
-      "2026-11-30",
-      1406
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 53.6,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Rest since last match",
-     "favours": "b",
-     "weight": 0.31
-    },
-    {
-     "factor": "Came through qualifying",
-     "favours": "a",
-     "weight": 0.24
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.2
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.19
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.17
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.17
-    }
-   ]
-  },
-  {
-   "id": "186889",
-   "date": "2026-12-01T15:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 1",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Justina Gonzalez Daniele",
-    "country": "Argentina",
-    "elo": 1450,
-    "selo": 1400,
-    "matches": 1,
-    "form": "L",
-    "hist": [
-     [
-      "2026-10-27",
-      1450
-     ]
-    ]
-   },
-   "b": {
-    "name": "Julia Riera",
-    "country": "Argentina",
-    "elo": 1616,
-    "selo": 1557,
-    "matches": 134,
-    "form": "LWWWL",
-    "hist": [
-     [
-      "2026-04-03",
-      1564
-     ],
-     [
-      "2026-05-19",
-      1580
-     ],
-     [
-      "2026-05-20",
-      1597
-     ],
-     [
-      "2026-05-21",
-      1583
-     ],
-     [
-      "2026-06-23",
-      1590
-     ],
-     [
-      "2026-06-24",
-      1579
-     ],
-     [
-      "2026-07-14",
-      1596
-     ],
-     [
-      "2026-07-16",
-      1600
-     ],
-     [
-      "2026-07-17",
-      1591
-     ],
-     [
-      "2026-08-25",
-      1571
-     ],
-     [
-      "2026-09-09",
-      1591
-     ],
-     [
-      "2026-09-10",
-      1603
-     ],
-     [
-      "2026-09-11",
-      1589
-     ],
-     [
-      "2026-09-15",
-      1575
-     ],
-     [
-      "2026-09-22",
-      1551
-     ],
-     [
-      "2026-09-28",
-      1564
-     ],
-     [
-      "2026-09-30",
-      1555
-     ],
-     [
-      "2026-10-27",
-      1568
-     ],
-     [
-      "2026-10-29",
-      1583
-     ],
-     [
-      "2026-10-30",
-      1592
-     ],
-     [
-      "2026-10-31",
-      1581
-     ],
-     [
-      "2026-11-03",
-      1586
-     ],
-     [
-      "2026-11-04",
-      1605
-     ],
-     [
-      "2026-11-05",
-      1615
-     ],
-     [
-      "2026-11-06",
-      1608
-     ],
-     [
-      "2026-11-10",
-      1599
-     ],
-     [
-      "2026-11-23",
-      1607
-     ],
-     [
-      "2026-11-25",
-      1614
-     ],
-     [
-      "2026-11-27",
-      1632
-     ],
-     [
-      "2026-11-28",
-      1616
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 12.6,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.85
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.54
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "b",
-     "weight": 0.23
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.19
-    },
-    {
-     "factor": "Sets played last 7 days (tiredness)",
-     "favours": "b",
-     "weight": 0.15
-    }
-   ]
-  },
-  {
-   "id": "186895",
-   "date": "2026-12-01T16:30Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 2",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Abigail Rencheli",
-    "country": "USA",
-    "elo": 1526,
-    "selo": 1589,
-    "matches": 3,
-    "form": "WLW",
-    "hist": [
-     [
-      "2026-11-22",
-      1521
-     ],
-     [
-      "2026-11-23",
-      1436
-     ],
-     [
-      "2026-11-30",
-      1526
-     ]
-    ]
-   },
-   "b": {
-    "name": "Varvara Lepchenko",
-    "country": "USA",
-    "elo": 1523,
-    "selo": 1463,
-    "matches": 185,
-    "form": "LWWWL",
-    "hist": [
-     [
-      "2026-05-19",
-      1516
-     ],
-     [
-      "2026-06-01",
-      1527
-     ],
-     [
-      "2026-06-03",
-      1521
-     ],
-     [
-      "2026-06-09",
-      1539
-     ],
-     [
-      "2026-06-11",
-      1525
-     ],
-     [
-      "2026-06-23",
-      1517
-     ],
-     [
-      "2026-07-07",
-      1524
-     ],
-     [
-      "2026-07-08",
-      1544
-     ],
-     [
-      "2026-07-09",
-      1542
-     ],
-     [
-      "2026-07-12",
-      1550
-     ],
-     [
-      "2026-07-13",
-      1536
-     ],
-     [
-      "2026-07-13",
-      1530
-     ],
-     [
-      "2026-07-19",
-      1541
-     ],
-     [
-      "2026-07-20",
-      1535
-     ],
-     [
-      "2026-07-25",
-      1544
-     ],
-     [
-      "2026-07-26",
-      1540
-     ],
-     [
-      "2026-08-01",
-      1531
-     ],
-     [
-      "2026-08-11",
-      1526
-     ],
-     [
-      "2026-08-24",
-      1515
-     ],
-     [
-      "2026-09-07",
-      1524
-     ],
-     [
-      "2026-09-09",
-      1517
-     ],
-     [
-      "2026-09-13",
-      1512
-     ],
-     [
-      "2026-09-28",
-      1517
-     ],
-     [
-      "2026-09-29",
+      "2025-05-31",
       1511
      ],
      [
-      "2026-11-09",
-      1501
-     ],
-     [
-      "2026-11-17",
-      1495
-     ],
-     [
-      "2026-11-23",
-      1510
-     ],
-     [
-      "2026-11-26",
-      1519
-     ],
-     [
-      "2026-11-27",
-      1531
-     ],
-     [
-      "2026-11-28",
-      1523
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    1
-   ],
-   "prob_a": 29.6,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.78
-    },
-    {
-     "factor": "Rest since last match",
-     "favours": "a",
-     "weight": 0.31
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "a",
-     "weight": 0.28
-    },
-    {
-     "factor": "Came through qualifying",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Played the day before",
-     "favours": "b",
-     "weight": 0.16
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "b",
-     "weight": 0.15
-    }
-   ]
-  },
-  {
-   "id": "186894",
-   "date": "2026-12-01T16:30Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Diletta Cherubini",
-    "country": "Italy",
-    "elo": 1411,
-    "selo": 1519,
-    "matches": 30,
-    "form": "LWLWL",
-    "hist": [
-     [
-      "2023-05-09",
-      1456
-     ],
-     [
-      "2023-05-16",
-      1406
+      "2025-06-01",
+      1459
      ],
      [
       "2025-06-08",
-      1448
-     ],
-     [
-      "2025-06-09",
-      1375
-     ],
-     [
-      "2025-07-06",
-      1331
-     ],
-     [
-      "2025-07-13",
-      1305
-     ],
-     [
-      "2025-08-31",
-      1384
-     ],
-     [
-      "2025-09-07",
-      1432
-     ],
-     [
-      "2025-09-08",
-      1502
-     ],
-     [
-      "2025-09-09",
-      1545
-     ],
-     [
-      "2025-09-11",
-      1522
-     ],
-     [
-      "2025-09-20",
-      1465
-     ],
-     [
-      "2025-10-22",
-      1498
-     ],
-     [
-      "2025-10-24",
-      1476
-     ],
-     [
-      "2025-11-16",
-      1506
-     ],
-     [
-      "2025-11-18",
-      1476
-     ],
-     [
-      "2025-12-01",
-      1523
-     ],
-     [
-      "2025-12-02",
       1504
      ],
      [
-      "2026-02-03",
-      1475
+      "2025-06-09",
+      1559
      ],
      [
-      "2026-04-28",
-      1513
+      "2025-06-10",
+      1553
      ],
      [
-      "2026-04-30",
-      1486
+      "2025-06-24",
+      1581
      ],
      [
-      "2026-05-16",
-      1458
-     ],
-     [
-      "2026-06-14",
-      1427
-     ],
-     [
-      "2026-07-12",
-      1391
-     ],
-     [
-      "2026-09-13",
-      1416
-     ],
-     [
-      "2026-09-14",
-      1379
-     ],
-     [
-      "2026-10-27",
-      1409
-     ],
-     [
-      "2026-10-30",
-      1400
-     ],
-     [
-      "2026-11-15",
-      1422
-     ],
-     [
-      "2026-11-16",
-      1411
-     ]
-    ]
-   },
-   "b": {
-    "name": "Ayana Akli",
-    "country": "USA",
-    "elo": 1422,
-    "selo": 1483,
-    "matches": 22,
-    "form": "LLWLL",
-    "hist": [
-     [
-      "2024-11-18",
-      1457
+      "2025-06-25",
+      1539
      ],
      [
       "2025-07-08",
-      1408
+      1562
      ],
      [
-      "2025-08-19",
-      1488
+      "2025-07-11",
+      1531
      ],
      [
-      "2025-08-21",
-      1554
-     ],
-     [
-      "2025-08-22",
-      1534
-     ],
-     [
-      "2025-11-17",
-      1464
-     ],
-     [
-      "2025-11-23",
-      1505
-     ],
-     [
-      "2025-11-24",
-      1458
-     ],
-     [
-      "2025-12-02",
-      1431
-     ],
-     [
-      "2026-02-18",
-      1405
-     ],
-     [
-      "2026-03-28",
-      1465
-     ],
-     [
-      "2026-03-29",
-      1438
-     ],
-     [
-      "2026-04-19",
-      1483
-     ],
-     [
-      "2026-04-20",
-      1444
-     ],
-     [
-      "2026-04-21",
-      1498
-     ],
-     [
-      "2026-04-23",
-      1460
-     ],
-     [
-      "2026-05-19",
-      1444
-     ],
-     [
-      "2026-08-24",
-      1433
-     ],
-     [
-      "2026-09-15",
-      1405
-     ],
-     [
-      "2026-09-21",
-      1460
-     ],
-     [
-      "2026-09-23",
-      1451
-     ],
-     [
-      "2026-11-23",
-      1422
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 49.5,
-   "confidence": "Toss-up",
-   "why": [
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.12
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "a",
-     "weight": 0.1
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.06
-    },
-    {
-     "factor": "Past results at this tournament",
-     "favours": "a",
-     "weight": 0.05
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "b",
-     "weight": 0.04
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.04
-    }
-   ]
-  },
-  {
-   "id": "186893",
-   "date": "2026-12-01T16:30Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 1",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Darja Semenistaja",
-    "country": "Latvia",
-    "elo": 1520,
-    "selo": 1492,
-    "matches": 175,
-    "form": "LWLLL",
-    "hist": [
-     [
-      "2026-04-17",
-      1599
-     ],
-     [
-      "2026-04-21",
-      1612
-     ],
-     [
-      "2026-04-24",
-      1600
-     ],
-     [
-      "2026-05-04",
-      1589
-     ],
-     [
-      "2026-05-19",
-      1602
-     ],
-     [
-      "2026-05-20",
-      1589
-     ],
-     [
-      "2026-06-04",
-      1593
-     ],
-     [
-      "2026-06-04",
-      1602
-     ],
-     [
-      "2026-06-05",
-      1610
-     ],
-     [
-      "2026-06-06",
-      1627
-     ],
-     [
-      "2026-06-07",
-      1614
-     ],
-     [
-      "2026-06-09",
-      1623
-     ],
-     [
-      "2026-06-10",
-      1609
+      "2026-05-30",
+      1499
      ],
      [
       "2026-06-23",
-      1614
+      1528
      ],
      [
       "2026-06-24",
-      1620
+      1563
      ],
      [
       "2026-06-25",
-      1606
+      1587
      ],
      [
-      "2026-06-29",
-      1599
+      "2026-06-30",
+      1615
      ],
      [
-      "2026-07-06",
-      1590
+      "2026-07-02",
+      1597
      ],
      [
-      "2026-07-14",
-      1576
+      "2026-07-25",
+      1584
      ],
      [
-      "2026-07-21",
-      1571
-     ],
-     [
-      "2026-07-28",
-      1557
-     ],
-     [
-      "2026-08-25",
-      1567
+      "2026-08-24",
+      1601
      ],
      [
       "2026-08-26",
-      1576
+      1627
      ],
      [
       "2026-08-28",
-      1565
+      1599
      ],
      [
-      "2026-09-01",
-      1560
+      "2026-10-04",
+      1613
      ],
      [
-      "2026-09-07",
-      1549
+      "2026-10-05",
+      1624
      ],
      [
-      "2026-09-15",
-      1556
+      "2026-10-07",
+      1662
      ],
      [
-      "2026-09-16",
-      1544
-     ],
-     [
-      "2026-10-13",
-      1536
-     ],
-     [
-      "2026-11-17",
-      1520
+      "2026-10-08",
+      1640
      ]
     ]
    },
    "b": {
-    "name": "Daria Egorova",
-    "country": "Russia",
-    "elo": 1506,
-    "selo": 1499,
-    "matches": 3,
-    "form": "WLL",
+    "name": "Veronika Podrez",
+    "country": "Ukraine",
+    "elo": 1587,
+    "selo": 1485,
+    "matches": 28,
+    "form": "LWLWL",
     "hist": [
      [
-      "2026-09-21",
-      1573
+      "2023-12-10",
+      1540
      ],
      [
-      "2026-09-22",
-      1550
+      "2023-12-12",
+      1470
      ],
      [
-      "2026-09-29",
-      1506
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 65.4,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.76
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.49
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "a",
-     "weight": 0.22
-    },
-    {
-     "factor": "Days since last match (rust)",
-     "favours": "a",
-     "weight": 0.22
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "b",
-     "weight": 0.1
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.08
-    }
-   ]
-  },
-  {
-   "id": "186906",
-   "date": "2026-12-01T16:30Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Center Court",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Sol Ailin Larraya Guidi",
-    "country": "Argentina",
-    "elo": 1389,
-    "selo": 1500,
-    "matches": 2,
-    "form": "LL",
-    "hist": [
-     [
-      "2024-10-28",
-      1455
+      "2025-11-30",
+      1543
      ],
      [
-      "2026-11-25",
-      1389
-     ]
-    ]
-   },
-   "b": {
-    "name": "Tatjana Maria",
-    "country": "Germany",
-    "elo": 1756,
-    "selo": 1597,
-    "matches": 232,
-    "form": "WWLWL",
-    "hist": [
-     [
-      "2026-06-15",
-      1637
+      "2025-12-01",
+      1627
      ],
      [
-      "2026-06-17",
-      1658
+      "2025-12-03",
+      1582
      ],
      [
-      "2026-06-19",
-      1650
+      "2025-12-07",
+      1505
+     ],
+     [
+      "2026-04-11",
+      1553
+     ],
+     [
+      "2026-04-12",
+      1622
+     ],
+     [
+      "2026-04-13",
+      1669
+     ],
+     [
+      "2026-04-16",
+      1705
+     ],
+     [
+      "2026-04-17",
+      1769
+     ],
+     [
+      "2026-04-19",
+      1749
+     ],
+     [
+      "2026-05-11",
+      1775
+     ],
+     [
+      "2026-05-12",
+      1790
+     ],
+     [
+      "2026-05-13",
+      1745
+     ],
+     [
+      "2026-05-18",
+      1692
+     ],
+     [
+      "2026-06-08",
+      1648
      ],
      [
       "2026-06-23",
@@ -4204,1366 +1763,43 @@
      ],
      [
       "2026-06-24",
-      1683
+      1635
      ],
      [
-      "2026-06-25",
-      1698
-     ],
-     [
-      "2026-06-27",
-      1695
-     ],
-     [
-      "2026-06-29",
-      1707
-     ],
-     [
-      "2026-07-01",
-      1702
-     ],
-     [
-      "2026-07-08",
-      1706
-     ],
-     [
-      "2026-07-09",
-      1711
-     ],
-     [
-      "2026-07-10",
-      1719
-     ],
-     [
-      "2026-07-11",
-      1734
-     ],
-     [
-      "2026-07-12",
-      1748
-     ],
-     [
-      "2026-07-27",
-      1760
-     ],
-     [
-      "2026-07-29",
-      1748
-     ],
-     [
-      "2026-08-01",
-      1753
-     ],
-     [
-      "2026-08-04",
-      1746
-     ],
-     [
-      "2026-08-13",
-      1761
-     ],
-     [
-      "2026-08-15",
-      1755
-     ],
-     [
-      "2026-09-02",
-      1769
-     ],
-     [
-      "2026-09-03",
-      1762
-     ],
-     [
-      "2026-09-14",
-      1756
-     ],
-     [
-      "2026-10-27",
-      1758
-     ],
-     [
-      "2026-10-29",
-      1763
-     ],
-     [
-      "2026-10-30",
-      1764
-     ],
-     [
-      "2026-11-01",
-      1771
-     ],
-     [
-      "2026-11-01",
-      1763
-     ],
-     [
-      "2026-11-09",
-      1766
-     ],
-     [
-      "2026-11-11",
-      1756
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 9.5,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 1.2
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.88
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.62
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "b",
-     "weight": 0.39
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "a",
-     "weight": 0.37
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "a",
-     "weight": 0.37
-    }
-   ]
-  },
-  {
-   "id": "186868",
-   "date": "2026-12-01T17:30Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "Central",
-   "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
-    "rain": 0
-   },
-   "a": {
-    "name": "Clara Burel",
-    "country": "France",
-    "elo": 1764,
-    "selo": 1725,
-    "matches": 122,
-    "form": "WWWWW",
-    "hist": [
-     [
-      "2024-10-07",
-      1632
-     ],
-     [
-      "2024-12-03",
-      1641
-     ],
-     [
-      "2024-12-05",
-      1621
-     ],
-     [
-      "2025-03-19",
-      1634
-     ],
-     [
-      "2025-03-20",
-      1645
-     ],
-     [
-      "2025-03-21",
-      1656
-     ],
-     [
-      "2026-04-27",
-      1640
-     ],
-     [
-      "2026-05-12",
-      1631
-     ],
-     [
-      "2026-05-24",
-      1617
-     ],
-     [
-      "2026-07-07",
-      1639
-     ],
-     [
-      "2026-07-09",
-      1625
-     ],
-     [
-      "2026-07-13",
-      1632
-     ],
-     [
-      "2026-07-15",
-      1648
-     ],
-     [
-      "2026-07-17",
-      1639
-     ],
-     [
-      "2026-07-21",
-      1646
-     ],
-     [
-      "2026-07-24",
-      1636
-     ],
-     [
-      "2026-08-24",
-      1647
-     ],
-     [
-      "2026-08-26",
-      1640
-     ],
-     [
-      "2026-09-08",
-      1656
-     ],
-     [
-      "2026-09-09",
-      1664
-     ],
-     [
-      "2026-09-11",
-      1652
-     ],
-     [
-      "2026-09-15",
-      1661
-     ],
-     [
-      "2026-09-18",
-      1675
-     ],
-     [
-      "2026-09-19",
-      1694
-     ],
-     [
-      "2026-09-20",
-      1712
-     ],
-     [
-      "2026-10-12",
-      1718
-     ],
-     [
-      "2026-10-15",
-      1731
-     ],
-     [
-      "2026-10-16",
-      1742
-     ],
-     [
-      "2026-10-17",
-      1754
-     ],
-     [
-      "2026-10-18",
-      1764
-     ]
-    ]
-   },
-   "b": {
-    "name": "Clervie Ngounoue",
-    "country": "USA",
-    "elo": 1464,
-    "selo": 1456,
-    "matches": 32,
-    "form": "LWLLL",
-    "hist": [
-     [
-      "2023-08-22",
-      1609
-     ],
-     [
-      "2023-08-23",
-      1542
-     ],
-     [
-      "2023-08-28",
-      1478
-     ],
-     [
-      "2023-09-10",
-      1528
-     ],
-     [
-      "2023-09-10",
-      1593
-     ],
-     [
-      "2023-09-11",
-      1554
-     ],
-     [
-      "2024-03-04",
-      1612
-     ],
-     [
-      "2024-03-05",
-      1576
-     ],
-     [
-      "2024-04-01",
-      1519
-     ],
-     [
-      "2024-06-25",
-      1499
-     ],
-     [
-      "2024-07-30",
-      1483
-     ],
-     [
-      "2024-08-19",
-      1434
-     ],
-     [
-      "2024-12-03",
-      1483
-     ],
-     [
-      "2024-12-05",
-      1437
-     ],
-     [
-      "2025-03-06",
-      1433
-     ],
-     [
-      "2025-07-19",
-      1461
-     ],
-     [
-      "2025-07-20",
-      1447
-     ],
-     [
-      "2025-08-06",
-      1481
-     ],
-     [
-      "2025-08-06",
-      1511
-     ],
-     [
-      "2025-08-08",
-      1567
-     ],
-     [
-      "2025-08-09",
-      1564
-     ],
-     [
-      "2025-08-25",
-      1556
-     ],
-     [
-      "2025-09-22",
-      1531
-     ],
-     [
-      "2025-09-27",
-      1502
-     ],
-     [
-      "2026-06-07",
-      1519
-     ],
-     [
-      "2026-06-08",
-      1488
-     ],
-     [
-      "2026-06-23",
-      1519
-     ],
-     [
-      "2026-06-24",
-      1501
-     ],
-     [
-      "2026-07-25",
-      1480
-     ],
-     [
-      "2026-08-24",
-      1464
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 75.7,
-   "confidence": "Strong",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.98
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "a",
-     "weight": 0.53
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "a",
-     "weight": 0.46
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "b",
-     "weight": 0.43
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "b",
-     "weight": 0.37
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "b",
-     "weight": 0.36
-    }
-   ]
-  },
-  {
-   "id": "186897",
-   "date": "2026-12-01T18:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 1",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Despina Papamichail",
-    "country": "Greece",
-    "elo": 1453,
-    "selo": 1459,
-    "matches": 105,
-    "form": "LWLLL",
-    "hist": [
-     [
-      "2026-01-13",
-      1514
-     ],
-     [
-      "2026-02-25",
-      1537
-     ],
-     [
-      "2026-02-26",
-      1552
-     ],
-     [
-      "2026-02-27",
-      1536
-     ],
-     [
-      "2026-03-03",
-      1557
-     ],
-     [
-      "2026-03-05",
-      1545
-     ],
-     [
-      "2026-03-10",
-      1524
-     ],
-     [
-      "2026-03-30",
-      1542
-     ],
-     [
-      "2026-04-01",
-      1531
-     ],
-     [
-      "2026-04-20",
-      1520
-     ],
-     [
-      "2026-04-28",
-      1508
-     ],
-     [
-      "2026-05-18",
-      1525
-     ],
-     [
-      "2026-05-20",
-      1513
-     ],
-     [
-      "2026-06-02",
-      1497
-     ],
-     [
-      "2026-06-23",
-      1485
-     ],
-     [
-      "2026-07-13",
-      1466
-     ],
-     [
-      "2026-08-24",
-      1480
-     ],
-     [
-      "2026-08-26",
-      1470
-     ],
-     [
-      "2026-09-07",
-      1484
-     ],
-     [
-      "2026-09-10",
-      1477
-     ],
-     [
-      "2026-09-14",
-      1494
-     ],
-     [
-      "2026-09-16",
-      1507
-     ],
-     [
-      "2026-09-18",
-      1492
-     ],
-     [
-      "2026-09-21",
-      1480
-     ],
-     [
-      "2026-10-13",
-      1470
-     ],
-     [
-      "2026-10-26",
-      1461
-     ],
-     [
-      "2026-11-03",
-      1476
-     ],
-     [
-      "2026-11-04",
-      1469
-     ],
-     [
-      "2026-11-17",
-      1462
-     ],
-     [
-      "2026-11-23",
-      1453
-     ]
-    ]
-   },
-   "b": {
-    "name": "Miriana Tona",
-    "country": "Italy",
-    "elo": 1412,
-    "selo": 1498,
-    "matches": 26,
-    "form": "WWLWL",
-    "hist": [
-     [
-      "2024-06-03",
-      1452
-     ],
-     [
-      "2024-07-07",
-      1391
-     ],
-     [
-      "2025-03-29",
-      1338
-     ],
-     [
-      "2025-09-06",
-      1388
-     ],
-     [
-      "2025-09-07",
-      1429
-     ],
-     [
-      "2025-09-09",
-      1414
-     ],
-     [
-      "2025-10-13",
-      1454
-     ],
-     [
-      "2025-10-16",
-      1427
-     ],
-     [
-      "2025-10-21",
-      1394
-     ],
-     [
-      "2026-02-21",
-      1426
-     ],
-     [
-      "2026-02-22",
-      1404
-     ],
-     [
-      "2026-03-29",
-      1424
-     ],
-     [
-      "2026-03-29",
-      1369
-     ],
-     [
-      "2026-04-05",
-      1433
-     ],
-     [
-      "2026-04-06",
-      1394
-     ],
-     [
-      "2026-06-02",
-      1362
-     ],
-     [
-      "2026-07-11",
-      1422
-     ],
-     [
-      "2026-07-12",
-      1393
-     ],
-     [
-      "2026-07-14",
-      1406
-     ],
-     [
-      "2026-07-16",
-      1400
+      "2026-07-18",
+      1654
      ],
      [
       "2026-07-19",
-      1346
-     ],
-     [
-      "2026-07-26",
-      1402
-     ],
-     [
-      "2026-07-27",
-      1414
-     ],
-     [
-      "2026-07-28",
-      1396
-     ],
-     [
-      "2026-09-06",
-      1435
-     ],
-     [
-      "2026-09-07",
-      1412
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 71.9,
-   "confidence": "Lean",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.28
-    },
-    {
-     "factor": "Days since last match (rust)",
-     "favours": "a",
-     "weight": 0.25
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.13
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.13
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "a",
-     "weight": 0.11
-    },
-    {
-     "factor": "Past results at this tournament",
-     "favours": "a",
-     "weight": 0.08
-    }
-   ]
-  },
-  {
-   "id": "186903",
-   "date": "2026-12-01T18:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Center Court",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Camila Romero",
-    "country": "Ecuador",
-    "elo": 1459,
-    "selo": 1456,
-    "matches": 1,
-    "form": "L",
-    "hist": [
-     [
-      "2025-12-02",
-      1459
-     ]
-    ]
-   },
-   "b": {
-    "name": "Marie Vogt",
-    "country": "Germany",
-    "elo": 1512,
-    "selo": 1594,
-    "matches": 5,
-    "form": "WWLLW",
-    "hist": [
-     [
-      "2026-09-20",
-      1589
-     ],
-     [
-      "2026-09-21",
-      1613
-     ],
-     [
-      "2026-09-22",
-      1550
-     ],
-     [
-      "2026-10-11",
-      1469
-     ],
-     [
-      "2026-11-30",
-      1512
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 28.7,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Rest since last match",
-     "favours": "b",
-     "weight": 0.29
-    },
-    {
-     "factor": "Days since last match (rust)",
-     "favours": "b",
-     "weight": 0.28
-    },
-    {
-     "factor": "Came through qualifying",
-     "favours": "a",
-     "weight": 0.24
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.22
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "b",
-     "weight": 0.19
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.18
-    }
-   ]
-  },
-  {
-   "id": "186891",
-   "date": "2026-12-01T18:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Court 2",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Valeriya Strakhova",
-    "country": "Ukraine",
-    "elo": 1441,
-    "selo": 1461,
-    "matches": 52,
-    "form": "LWWWL",
-    "hist": [
-     [
-      "2024-11-26",
-      1385
-     ],
-     [
-      "2024-12-03",
-      1417
-     ],
-     [
-      "2024-12-04",
-      1440
-     ],
-     [
-      "2024-12-06",
-      1421
-     ],
-     [
-      "2025-02-22",
-      1405
-     ],
-     [
-      "2025-03-29",
-      1434
-     ],
-     [
-      "2025-03-30",
-      1399
-     ],
-     [
-      "2025-05-17",
-      1387
-     ],
-     [
-      "2025-09-09",
-      1365
-     ],
-     [
-      "2025-10-14",
-      1345
-     ],
-     [
-      "2025-10-21",
-      1335
-     ],
-     [
-      "2025-10-28",
-      1312
-     ],
-     [
-      "2025-11-03",
-      1301
-     ],
-     [
-      "2025-11-16",
-      1276
-     ],
-     [
-      "2025-11-17",
-      1261
-     ],
-     [
-      "2025-12-01",
-      1310
-     ],
-     [
-      "2025-12-02",
-      1302
-     ],
-     [
-      "2026-02-15",
-      1285
-     ],
-     [
-      "2026-02-21",
-      1267
-     ],
-     [
-      "2026-07-06",
-      1250
-     ],
-     [
-      "2026-07-19",
-      1243
-     ],
-     [
-      "2026-10-26",
-      1290
-     ],
-     [
-      "2026-10-26",
-      1322
-     ],
-     [
-      "2026-10-27",
-      1357
-     ],
-     [
-      "2026-10-29",
-      1386
-     ],
-     [
-      "2026-10-30",
-      1382
-     ],
-     [
-      "2026-11-15",
-      1411
-     ],
-     [
-      "2026-11-16",
-      1429
-     ],
-     [
-      "2026-11-19",
-      1455
-     ],
-     [
-      "2026-11-20",
-      1441
-     ]
-    ]
-   },
-   "b": {
-    "name": "Vivian Wolff",
-    "country": "USA",
-    "elo": 1372,
-    "selo": 1361,
-    "matches": 9,
-    "form": "LLLWL",
-    "hist": [
-     [
-      "2025-08-16",
-      1432
-     ],
-     [
-      "2025-09-06",
-      1385
-     ],
-     [
-      "2025-11-03",
-      1495
-     ],
-     [
-      "2025-11-04",
-      1425
-     ],
-     [
-      "2026-07-14",
-      1407
-     ],
-     [
-      "2026-09-15",
-      1355
-     ],
-     [
-      "2026-09-22",
-      1345
-     ],
-     [
-      "2026-09-28",
-      1396
-     ],
-     [
-      "2026-09-29",
-      1372
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 66.3,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.34
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Days since last match (rust)",
-     "favours": "a",
-     "weight": 0.23
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.23
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "a",
-     "weight": 0.18
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "a",
-     "weight": 0.16
-    }
-   ]
-  },
-  {
-   "id": "186872",
-   "date": "2026-12-01T19:00Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "Central",
-   "weather": {
-    "temp": 21.8,
-    "wind": 22.7,
-    "rain": 0
-   },
-   "a": {
-    "name": "Oceane Dodin",
-    "country": "France",
-    "elo": 1484,
-    "selo": 1492,
-    "matches": 69,
-    "form": "WLLWL",
-    "hist": [
-     [
-      "2024-05-06",
-      1556
-     ],
-     [
-      "2024-05-07",
-      1543
-     ],
-     [
-      "2024-07-02",
-      1522
-     ],
-     [
-      "2024-08-26",
-      1508
-     ],
-     [
-      "2024-12-02",
-      1548
-     ],
-     [
-      "2024-12-04",
-      1569
-     ],
-     [
-      "2024-12-06",
-      1557
-     ],
-     [
-      "2024-12-10",
-      1523
-     ],
-     [
-      "2025-12-02",
-      1550
-     ],
-     [
-      "2025-12-04",
-      1537
-     ],
-     [
-      "2025-12-09",
-      1512
-     ],
-     [
-      "2026-02-02",
-      1493
-     ],
-     [
-      "2026-02-17",
-      1530
-     ],
-     [
-      "2026-02-18",
-      1502
-     ],
-     [
-      "2026-04-05",
-      1491
-     ],
-     [
-      "2026-04-11",
-      1504
-     ],
-     [
-      "2026-04-12",
-      1494
-     ],
-     [
-      "2026-04-20",
-      1484
-     ],
-     [
-      "2026-05-04",
-      1477
-     ],
-     [
-      "2026-05-18",
-      1490
-     ],
-     [
-      "2026-05-20",
-      1481
-     ],
-     [
-      "2026-06-23",
-      1496
-     ],
-     [
-      "2026-06-24",
-      1515
-     ],
-     [
-      "2026-06-25",
-      1506
-     ],
-     [
-      "2026-07-06",
-      1489
+      1677
      ],
      [
       "2026-07-20",
-      1515
+      1636
      ],
      [
-      "2026-07-22",
-      1497
+      "2026-08-03",
+      1652
      ],
      [
-      "2026-09-13",
-      1482
+      "2026-08-05",
+      1606
      ],
      [
-      "2026-09-21",
-      1497
+      "2026-08-24",
+      1624
      ],
      [
-      "2026-09-23",
-      1484
-     ]
-    ]
-   },
-   "b": {
-    "name": "Alice Tubello",
-    "country": "France",
-    "elo": 1701,
-    "selo": 1711,
-    "matches": 38,
-    "form": "WLWWL",
-    "hist": [
-     [
-      "2026-05-06",
-      1464
-     ],
-     [
-      "2026-05-08",
-      1518
-     ],
-     [
-      "2026-05-09",
-      1491
-     ],
-     [
-      "2026-05-11",
-      1471
-     ],
-     [
-      "2026-05-26",
-      1455
-     ],
-     [
-      "2026-06-02",
-      1416
-     ],
-     [
-      "2026-06-09",
-      1402
-     ],
-     [
-      "2026-06-23",
-      1383
-     ],
-     [
-      "2026-07-07",
-      1396
-     ],
-     [
-      "2026-07-08",
-      1448
-     ],
-     [
-      "2026-07-10",
-      1438
-     ],
-     [
-      "2026-08-25",
-      1418
-     ],
-     [
-      "2026-09-08",
-      1387
-     ],
-     [
-      "2026-09-15",
-      1419
-     ],
-     [
-      "2026-09-16",
-      1467
-     ],
-     [
-      "2026-09-18",
-      1451
+      "2026-08-26",
+      1594
      ],
      [
       "2026-09-22",
-      1490
+      1609
      ],
      [
       "2026-09-24",
-      1479
-     ],
-     [
-      "2026-10-26",
-      1531
-     ],
-     [
-      "2026-10-28",
-      1560
-     ],
-     [
-      "2026-10-30",
-      1581
-     ],
-     [
-      "2026-10-31",
-      1610
-     ],
-     [
-      "2026-11-01",
-      1627
-     ],
-     [
-      "2026-11-03",
-      1665
-     ],
-     [
-      "2026-11-04",
-      1695
-     ],
-     [
-      "2026-11-05",
-      1725
-     ],
-     [
-      "2026-11-07",
-      1701
-     ],
-     [
-      "2026-11-10",
-      1718
-     ],
-     [
-      "2026-11-11",
-      1742
-     ],
-     [
-      "2026-11-12",
-      1701
+      1587
      ]
     ]
    },
@@ -5571,414 +1807,44 @@
     0,
     0
    ],
-   "prob_a": 23.4,
-   "confidence": "Strong",
+   "prob_a": 53.4,
+   "confidence": "Toss-up",
    "why": [
     {
      "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.79
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.71
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "a",
-     "weight": 0.4
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.38
-    },
-    {
-     "factor": "Rating gap after a layoff",
      "favours": "a",
      "weight": 0.26
     },
     {
-     "factor": "Form, last 10 matches",
+     "factor": "Overall strength (Elo)",
      "favours": "a",
-     "weight": 0.21
-    }
-   ]
-  },
-  {
-   "id": "186890",
-   "date": "2026-12-01T19:30Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Round 1",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "Center Court",
-   "weather": {
-    "temp": 19.0,
-    "wind": 10.5,
-    "rain": 27.9
-   },
-   "a": {
-    "name": "Alexandra Osborne",
-    "country": "Australia",
-    "elo": 1282,
-    "selo": 1353,
-    "matches": 10,
-    "form": "LLLLW",
-    "hist": [
-     [
-      "2023-01-07",
-      1412
-     ],
-     [
-      "2024-01-06",
-      1388
-     ],
-     [
-      "2025-10-19",
-      1449
-     ],
-     [
-      "2025-10-20",
-      1366
-     ],
-     [
-      "2026-08-23",
-      1334
-     ],
-     [
-      "2026-10-26",
-      1259
-     ],
-     [
-      "2026-11-15",
-      1222
-     ],
-     [
-      "2026-11-22",
-      1208
-     ],
-     [
-      "2026-11-23",
-      1190
-     ],
-     [
-      "2026-11-30",
-      1282
-     ]
-    ]
-   },
-   "b": {
-    "name": "Mell Reasco Gonzalez",
-    "country": "Ecuador",
-    "elo": 1310,
-    "selo": 1372,
-    "matches": 5,
-    "form": "WLLLL",
-    "hist": [
-     [
-      "2025-12-02",
-      1522
-     ],
-     [
-      "2025-12-05",
-      1455
-     ],
-     [
-      "2026-08-23",
-      1401
-     ],
-     [
-      "2026-09-13",
-      1366
-     ],
-     [
-      "2026-10-27",
-      1310
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 53.2,
-   "confidence": "Low data",
-   "why": [
-    {
-     "factor": "Rest since last match",
-     "favours": "a",
-     "weight": 0.28
+     "weight": 0.18
     },
     {
-     "factor": "Came through qualifying",
-     "favours": "b",
-     "weight": 0.24
-    },
-    {
-     "factor": "Played the day before",
+     "factor": "Age (younger = still improving)",
      "favours": "b",
      "weight": 0.16
     },
     {
-     "factor": "Days since last match (rust)",
-     "favours": "a",
-     "weight": 0.15
-    },
-    {
-     "factor": "Age (younger = still improving)",
+     "factor": "Peak rating, recent",
      "favours": "b",
-     "weight": 0.13
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.12
-    }
-   ]
-  },
-  {
-   "id": "186873",
-   "date": "2026-12-02T05:00Z",
-   "tour": "WTA",
-   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 2",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Central",
-   "court": "",
-   "weather": {
-    "temp": 28.6,
-    "wind": 21.0,
-    "rain": 0
-   },
-   "a": {
-    "name": "Zhang Shuai",
-    "country": "China",
-    "elo": 1665,
-    "selo": 1629,
-    "matches": 127,
-    "form": "LLWLW",
-    "hist": [
-     [
-      "2026-05-05",
-      1664
-     ],
-     [
-      "2026-05-12",
-      1680
-     ],
-     [
-      "2026-05-13",
-      1664
-     ],
-     [
-      "2026-05-16",
-      1679
-     ],
-     [
-      "2026-05-17",
-      1664
-     ],
-     [
-      "2026-05-19",
-      1675
-     ],
-     [
-      "2026-05-20",
-      1689
-     ],
-     [
-      "2026-05-21",
-      1683
-     ],
-     [
-      "2026-05-26",
-      1671
-     ],
-     [
-      "2026-06-07",
-      1675
-     ],
-     [
-      "2026-06-07",
-      1685
-     ],
-     [
-      "2026-06-09",
-      1674
-     ],
-     [
-      "2026-06-13",
-      1684
-     ],
-     [
-      "2026-06-15",
-      1701
-     ],
-     [
-      "2026-06-16",
-      1695
-     ],
-     [
-      "2026-06-20",
-      1686
-     ],
-     [
-      "2026-06-29",
-      1697
-     ],
-     [
-      "2026-07-01",
-      1693
-     ],
-     [
-      "2026-07-25",
-      1679
-     ],
-     [
-      "2026-08-03",
-      1701
-     ],
-     [
-      "2026-08-06",
-      1700
-     ],
-     [
-      "2026-08-15",
-      1710
-     ],
-     [
-      "2026-08-16",
-      1698
-     ],
-     [
-      "2026-08-25",
-      1681
-     ],
-     [
-      "2026-08-30",
-      1670
-     ],
-     [
-      "2026-10-13",
-      1657
-     ],
-     [
-      "2026-10-20",
-      1653
-     ],
-     [
-      "2026-10-24",
-      1662
-     ],
-     [
-      "2026-10-25",
-      1654
-     ],
-     [
-      "2026-11-30",
-      1665
-     ]
-    ]
-   },
-   "b": {
-    "name": "Sarah Iliev",
-    "country": "France",
-    "elo": 1380,
-    "selo": 1512,
-    "matches": 10,
-    "form": "LLLLW",
-    "hist": [
-     [
-      "2023-05-20",
-      1530
-     ],
-     [
-      "2023-05-21",
-      1576
-     ],
-     [
-      "2023-05-22",
-      1522
-     ],
-     [
-      "2023-07-09",
-      1467
-     ],
-     [
-      "2023-11-29",
-      1427
-     ],
-     [
-      "2024-05-20",
-      1404
-     ],
-     [
-      "2025-04-27",
-      1386
-     ],
-     [
-      "2025-05-17",
-      1372
-     ],
-     [
-      "2025-07-06",
-      1318
-     ],
-     [
-      "2026-11-30",
-      1380
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 83.3,
-   "confidence": "Strong",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.93
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.5
+     "weight": 0.15
     },
     {
      "factor": "Strength on this surface",
      "favours": "a",
-     "weight": 0.4
+     "weight": 0.15
     },
     {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.31
-    },
-    {
-     "factor": "Peak rating, recent",
+     "factor": "Tour experience",
      "favours": "a",
-     "weight": 0.2
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "b",
-     "weight": 0.14
+     "weight": 0.07
     }
    ]
   },
   {
    "id": "186870",
-   "date": "2026-12-02T05:00Z",
+   "date": "2026-12-02T11:00Z",
    "tour": "WTA",
    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
    "round": "Round 1",
@@ -5986,10 +1852,10 @@
    "surface": "hard",
    "best_of": 3,
    "city": "Central",
-   "court": "",
+   "court": "Central",
    "weather": {
-    "temp": 28.6,
-    "wind": 21.0,
+    "temp": 28.8,
+    "wind": 21.7,
     "rain": 0
    },
    "a": {
@@ -6238,7 +2104,7 @@
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.4
+     "weight": 0.41
     },
     {
      "factor": "Tour experience",
@@ -6269,7 +2135,7 @@
   },
   {
    "id": "186859",
-   "date": "2026-12-02T05:00Z",
+   "date": "2026-12-02T13:00Z",
    "tour": "WTA",
    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
    "round": "Round 2",
@@ -6277,10 +2143,10 @@
    "surface": "hard",
    "best_of": 3,
    "city": "Central",
-   "court": "",
+   "court": "Central",
    "weather": {
-    "temp": 28.6,
-    "wind": 21.0,
+    "temp": 28.8,
+    "wind": 21.7,
     "rain": 0
    },
    "a": {
@@ -6547,7 +2413,7 @@
     0,
     0
    ],
-   "prob_a": 66.9,
+   "prob_a": 67.0,
    "confidence": "Lean",
    "why": [
     {
@@ -6558,7 +2424,7 @@
     {
      "factor": "Strength on this surface",
      "favours": "a",
-     "weight": 0.31
+     "weight": 0.32
     },
     {
      "factor": "Age (younger = still improving)",
@@ -6568,7 +2434,7 @@
     {
      "factor": "Share of games won, last 20",
      "favours": "b",
-     "weight": 0.19
+     "weight": 0.18
     },
     {
      "factor": "Peak rating, recent",
@@ -6583,8 +2449,8 @@
    ]
   },
   {
-   "id": "186855",
-   "date": "2026-12-02T05:00Z",
+   "id": "186865",
+   "date": "2026-12-02T14:30Z",
    "tour": "WTA",
    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
    "round": "Round 2",
@@ -6592,10 +2458,1812 @@
    "surface": "hard",
    "best_of": 3,
    "city": "Central",
-   "court": "",
+   "court": "Central",
    "weather": {
-    "temp": 28.6,
-    "wind": 21.0,
+    "temp": 28.8,
+    "wind": 21.7,
+    "rain": 0
+   },
+   "a": {
+    "name": "Greet Minnen",
+    "country": "Belgium",
+    "elo": 1660,
+    "selo": 1561,
+    "matches": 159,
+    "form": "WLLLW",
+    "hist": [
+     [
+      "2025-10-12",
+      1695
+     ],
+     [
+      "2025-10-13",
+      1689
+     ],
+     [
+      "2026-01-12",
+      1694
+     ],
+     [
+      "2026-01-14",
+      1698
+     ],
+     [
+      "2026-01-15",
+      1684
+     ],
+     [
+      "2026-02-02",
+      1675
+     ],
+     [
+      "2026-02-10",
+      1679
+     ],
+     [
+      "2026-02-12",
+      1666
+     ],
+     [
+      "2026-02-17",
+      1652
+     ],
+     [
+      "2026-04-14",
+      1662
+     ],
+     [
+      "2026-04-15",
+      1645
+     ],
+     [
+      "2026-05-18",
+      1655
+     ],
+     [
+      "2026-05-20",
+      1667
+     ],
+     [
+      "2026-05-21",
+      1649
+     ],
+     [
+      "2026-05-30",
+      1655
+     ],
+     [
+      "2026-05-31",
+      1662
+     ],
+     [
+      "2026-06-02",
+      1648
+     ],
+     [
+      "2026-06-06",
+      1662
+     ],
+     [
+      "2026-06-07",
+      1674
+     ],
+     [
+      "2026-06-09",
+      1689
+     ],
+     [
+      "2026-06-11",
+      1678
+     ],
+     [
+      "2026-06-23",
+      1694
+     ],
+     [
+      "2026-06-24",
+      1675
+     ],
+     [
+      "2026-07-09",
+      1681
+     ],
+     [
+      "2026-07-09",
+      1691
+     ],
+     [
+      "2026-07-10",
+      1697
+     ],
+     [
+      "2026-07-11",
+      1686
+     ],
+     [
+      "2026-07-29",
+      1664
+     ],
+     [
+      "2026-08-24",
+      1649
+     ],
+     [
+      "2026-12-01",
+      1660
+     ]
+    ]
+   },
+   "b": {
+    "name": "Sonay Kartal",
+    "country": "Great Britain",
+    "elo": 1948,
+    "selo": 1929,
+    "matches": 85,
+    "form": "WWWLW",
+    "hist": [
+     [
+      "2025-10-03",
+      1816
+     ],
+     [
+      "2025-12-08",
+      1824
+     ],
+     [
+      "2025-12-10",
+      1806
+     ],
+     [
+      "2026-01-06",
+      1830
+     ],
+     [
+      "2026-01-08",
+      1847
+     ],
+     [
+      "2026-01-09",
+      1840
+     ],
+     [
+      "2026-01-20",
+      1823
+     ],
+     [
+      "2026-01-31",
+      1837
+     ],
+     [
+      "2026-02-01",
+      1853
+     ],
+     [
+      "2026-02-02",
+      1865
+     ],
+     [
+      "2026-02-04",
+      1879
+     ],
+     [
+      "2026-02-05",
+      1851
+     ],
+     [
+      "2026-02-06",
+      1857
+     ],
+     [
+      "2026-02-07",
+      1868
+     ],
+     [
+      "2026-02-08",
+      1853
+     ],
+     [
+      "2026-02-13",
+      1862
+     ],
+     [
+      "2026-02-14",
+      1839
+     ],
+     [
+      "2026-03-05",
+      1851
+     ],
+     [
+      "2026-03-07",
+      1863
+     ],
+     [
+      "2026-03-10",
+      1881
+     ],
+     [
+      "2026-10-01",
+      1890
+     ],
+     [
+      "2026-10-03",
+      1904
+     ],
+     [
+      "2026-10-05",
+      1873
+     ],
+     [
+      "2026-10-12",
+      1885
+     ],
+     [
+      "2026-10-14",
+      1913
+     ],
+     [
+      "2026-10-15",
+      1934
+     ],
+     [
+      "2026-10-16",
+      1950
+     ],
+     [
+      "2026-10-17",
+      1959
+     ],
+     [
+      "2026-10-18",
+      1946
+     ],
+     [
+      "2026-11-30",
+      1948
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 16.8,
+   "confidence": "Strong",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.95
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "b",
+     "weight": 0.64
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "b",
+     "weight": 0.25
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.19
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "a",
+     "weight": 0.16
+    },
+    {
+     "factor": "Played the day before",
+     "favours": "b",
+     "weight": 0.16
+    }
+   ]
+  },
+  {
+   "id": "186911",
+   "date": "2026-12-02T15:30Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "Center Court",
+   "weather": {
+    "temp": 19.1,
+    "wind": 8.2,
+    "rain": 38.3
+   },
+   "a": {
+    "name": "Polona Hercog",
+    "country": "Slovenia",
+    "elo": 1632,
+    "selo": 1650,
+    "matches": 70,
+    "form": "WLWLW",
+    "hist": [
+     [
+      "2026-02-22",
+      1588
+     ],
+     [
+      "2026-03-22",
+      1596
+     ],
+     [
+      "2026-03-23",
+      1623
+     ],
+     [
+      "2026-03-24",
+      1648
+     ],
+     [
+      "2026-03-27",
+      1664
+     ],
+     [
+      "2026-03-27",
+      1651
+     ],
+     [
+      "2026-04-05",
+      1655
+     ],
+     [
+      "2026-04-06",
+      1665
+     ],
+     [
+      "2026-04-28",
+      1676
+     ],
+     [
+      "2026-04-30",
+      1679
+     ],
+     [
+      "2026-05-01",
+      1662
+     ],
+     [
+      "2026-06-23",
+      1639
+     ],
+     [
+      "2026-07-13",
+      1643
+     ],
+     [
+      "2026-08-25",
+      1621
+     ],
+     [
+      "2026-09-14",
+      1586
+     ],
+     [
+      "2026-09-21",
+      1570
+     ],
+     [
+      "2026-10-13",
+      1583
+     ],
+     [
+      "2026-10-14",
+      1596
+     ],
+     [
+      "2026-10-16",
+      1584
+     ],
+     [
+      "2026-10-27",
+      1590
+     ],
+     [
+      "2026-10-29",
+      1564
+     ],
+     [
+      "2026-11-01",
+      1584
+     ],
+     [
+      "2026-11-02",
+      1564
+     ],
+     [
+      "2026-11-09",
+      1579
+     ],
+     [
+      "2026-11-11",
+      1604
+     ],
+     [
+      "2026-11-12",
+      1636
+     ],
+     [
+      "2026-11-13",
+      1624
+     ],
+     [
+      "2026-11-17",
+      1632
+     ],
+     [
+      "2026-11-18",
+      1616
+     ],
+     [
+      "2026-11-30",
+      1632
+     ]
+    ]
+   },
+   "b": {
+    "name": "Ipek Oz",
+    "country": "T\u00fcrkiye",
+    "elo": 1464,
+    "selo": 1539,
+    "matches": 63,
+    "form": "LLWLW",
+    "hist": [
+     [
+      "2024-09-11",
+      1388
+     ],
+     [
+      "2024-12-01",
+      1425
+     ],
+     [
+      "2024-12-02",
+      1417
+     ],
+     [
+      "2024-12-08",
+      1441
+     ],
+     [
+      "2024-12-10",
+      1433
+     ],
+     [
+      "2024-12-28",
+      1468
+     ],
+     [
+      "2024-12-29",
+      1507
+     ],
+     [
+      "2024-12-31",
+      1484
+     ],
+     [
+      "2025-02-07",
+      1471
+     ],
+     [
+      "2025-03-16",
+      1429
+     ],
+     [
+      "2025-03-26",
+      1423
+     ],
+     [
+      "2025-04-02",
+      1405
+     ],
+     [
+      "2025-09-08",
+      1441
+     ],
+     [
+      "2025-09-09",
+      1430
+     ],
+     [
+      "2025-09-14",
+      1412
+     ],
+     [
+      "2025-10-01",
+      1405
+     ],
+     [
+      "2026-02-25",
+      1395
+     ],
+     [
+      "2026-03-04",
+      1428
+     ],
+     [
+      "2026-03-05",
+      1408
+     ],
+     [
+      "2026-03-11",
+      1396
+     ],
+     [
+      "2026-07-12",
+      1430
+     ],
+     [
+      "2026-07-13",
+      1422
+     ],
+     [
+      "2026-07-14",
+      1417
+     ],
+     [
+      "2026-09-06",
+      1436
+     ],
+     [
+      "2026-09-07",
+      1457
+     ],
+     [
+      "2026-09-08",
+      1447
+     ],
+     [
+      "2026-11-16",
+      1441
+     ],
+     [
+      "2026-11-23",
+      1449
+     ],
+     [
+      "2026-11-25",
+      1440
+     ],
+     [
+      "2026-12-01",
+      1464
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 57.4,
+   "confidence": "Toss-up",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.56
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.3
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "a",
+     "weight": 0.21
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "a",
+     "weight": 0.19
+    },
+    {
+     "factor": "Played the day before",
+     "favours": "a",
+     "weight": 0.16
+    },
+    {
+     "factor": "Rest since last match",
+     "favours": "b",
+     "weight": 0.15
+    }
+   ]
+  },
+  {
+   "id": "186905",
+   "date": "2026-12-02T15:30Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "Court 1",
+   "weather": {
+    "temp": 19.1,
+    "wind": 8.2,
+    "rain": 38.3
+   },
+   "a": {
+    "name": "Anastasia Zolotareva",
+    "country": "Russia",
+    "elo": 1449,
+    "selo": 1446,
+    "matches": 28,
+    "form": "LLWLL",
+    "hist": [
+     [
+      "2025-10-13",
+      1552
+     ],
+     [
+      "2025-10-15",
+      1451
+     ],
+     [
+      "2025-10-19",
+      1511
+     ],
+     [
+      "2025-10-21",
+      1555
+     ],
+     [
+      "2025-10-22",
+      1483
+     ],
+     [
+      "2025-10-27",
+      1513
+     ],
+     [
+      "2025-10-28",
+      1552
+     ],
+     [
+      "2025-10-29",
+      1506
+     ],
+     [
+      "2025-11-03",
+      1531
+     ],
+     [
+      "2025-11-04",
+      1575
+     ],
+     [
+      "2025-11-06",
+      1529
+     ],
+     [
+      "2025-12-01",
+      1575
+     ],
+     [
+      "2025-12-02",
+      1598
+     ],
+     [
+      "2025-12-04",
+      1561
+     ],
+     [
+      "2026-02-22",
+      1594
+     ],
+     [
+      "2026-02-23",
+      1621
+     ],
+     [
+      "2026-02-24",
+      1640
+     ],
+     [
+      "2026-02-26",
+      1603
+     ],
+     [
+      "2026-03-01",
+      1627
+     ],
+     [
+      "2026-03-02",
+      1565
+     ],
+     [
+      "2026-04-28",
+      1539
+     ],
+     [
+      "2026-05-05",
+      1501
+     ],
+     [
+      "2026-05-16",
+      1530
+     ],
+     [
+      "2026-05-17",
+      1510
+     ],
+     [
+      "2026-09-07",
+      1484
+     ],
+     [
+      "2026-11-16",
+      1507
+     ],
+     [
+      "2026-11-19",
+      1483
+     ],
+     [
+      "2026-11-23",
+      1449
+     ]
+    ]
+   },
+   "b": {
+    "name": "Zhibek Kulambayeva",
+    "country": "Kazakhstan",
+    "elo": 1491,
+    "selo": 1565,
+    "matches": 37,
+    "form": "LLWLW",
+    "hist": [
+     [
+      "2024-10-26",
+      1410
+     ],
+     [
+      "2025-03-30",
+      1468
+     ],
+     [
+      "2025-04-02",
+      1419
+     ],
+     [
+      "2025-07-13",
+      1447
+     ],
+     [
+      "2025-07-14",
+      1411
+     ],
+     [
+      "2025-09-02",
+      1447
+     ],
+     [
+      "2025-09-03",
+      1419
+     ],
+     [
+      "2025-09-07",
+      1475
+     ],
+     [
+      "2025-09-08",
+      1507
+     ],
+     [
+      "2025-09-09",
+      1479
+     ],
+     [
+      "2026-04-26",
+      1524
+     ],
+     [
+      "2026-04-27",
+      1552
+     ],
+     [
+      "2026-04-28",
+      1527
+     ],
+     [
+      "2026-05-11",
+      1546
+     ],
+     [
+      "2026-05-12",
+      1504
+     ],
+     [
+      "2026-05-16",
+      1475
+     ],
+     [
+      "2026-07-12",
+      1497
+     ],
+     [
+      "2026-07-13",
+      1475
+     ],
+     [
+      "2026-09-07",
+      1498
+     ],
+     [
+      "2026-09-09",
+      1482
+     ],
+     [
+      "2026-09-13",
+      1450
+     ],
+     [
+      "2026-10-13",
+      1429
+     ],
+     [
+      "2026-10-31",
+      1468
+     ],
+     [
+      "2026-11-01",
+      1484
+     ],
+     [
+      "2026-11-03",
+      1503
+     ],
+     [
+      "2026-11-05",
+      1489
+     ],
+     [
+      "2026-11-15",
+      1454
+     ],
+     [
+      "2026-11-22",
+      1490
+     ],
+     [
+      "2026-11-24",
+      1468
+     ],
+     [
+      "2026-11-30",
+      1491
+     ]
+    ]
+   },
+   "h2h": [
+    1,
+    0
+   ],
+   "prob_a": 39.2,
+   "confidence": "Lean",
+   "why": [
+    {
+     "factor": "Strength on this surface",
+     "favours": "b",
+     "weight": 0.21
+    },
+    {
+     "factor": "Rest since last match",
+     "favours": "b",
+     "weight": 0.16
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.16
+    },
+    {
+     "factor": "Games played, last 3 days",
+     "favours": "a",
+     "weight": 0.14
+    },
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.14
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "a",
+     "weight": 0.11
+    }
+   ]
+  },
+  {
+   "id": "186912",
+   "date": "2026-12-02T17:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "Court 1",
+   "weather": {
+    "temp": 19.1,
+    "wind": 8.2,
+    "rain": 38.3
+   },
+   "a": {
+    "name": "Carolina Alves",
+    "country": "Brazil",
+    "elo": 1366,
+    "selo": 1445,
+    "matches": 53,
+    "form": "WLWLW",
+    "hist": [
+     [
+      "2024-12-04",
+      1319
+     ],
+     [
+      "2025-03-29",
+      1352
+     ],
+     [
+      "2025-03-30",
+      1338
+     ],
+     [
+      "2025-05-17",
+      1358
+     ],
+     [
+      "2025-05-18",
+      1337
+     ],
+     [
+      "2025-05-19",
+      1331
+     ],
+     [
+      "2025-07-06",
+      1320
+     ],
+     [
+      "2025-07-13",
+      1284
+     ],
+     [
+      "2025-07-19",
+      1336
+     ],
+     [
+      "2025-07-20",
+      1316
+     ],
+     [
+      "2025-09-08",
+      1302
+     ],
+     [
+      "2025-10-14",
+      1332
+     ],
+     [
+      "2025-10-16",
+      1320
+     ],
+     [
+      "2025-10-21",
+      1315
+     ],
+     [
+      "2025-11-17",
+      1355
+     ],
+     [
+      "2025-11-19",
+      1345
+     ],
+     [
+      "2025-11-24",
+      1334
+     ],
+     [
+      "2025-12-02",
+      1327
+     ],
+     [
+      "2026-02-22",
+      1318
+     ],
+     [
+      "2026-04-26",
+      1292
+     ],
+     [
+      "2026-05-16",
+      1273
+     ],
+     [
+      "2026-09-07",
+      1307
+     ],
+     [
+      "2026-09-08",
+      1302
+     ],
+     [
+      "2026-09-16",
+      1298
+     ],
+     [
+      "2026-10-27",
+      1294
+     ],
+     [
+      "2026-11-02",
+      1311
+     ],
+     [
+      "2026-11-04",
+      1305
+     ],
+     [
+      "2026-11-08",
+      1340
+     ],
+     [
+      "2026-11-10",
+      1333
+     ],
+     [
+      "2026-11-30",
+      1366
+     ]
+    ]
+   },
+   "b": {
+    "name": "Julia Riera",
+    "country": "Argentina",
+    "elo": 1625,
+    "selo": 1572,
+    "matches": 135,
+    "form": "WWWLW",
+    "hist": [
+     [
+      "2026-05-19",
+      1580
+     ],
+     [
+      "2026-05-20",
+      1597
+     ],
+     [
+      "2026-05-21",
+      1583
+     ],
+     [
+      "2026-06-23",
+      1590
+     ],
+     [
+      "2026-06-24",
+      1579
+     ],
+     [
+      "2026-07-14",
+      1596
+     ],
+     [
+      "2026-07-16",
+      1600
+     ],
+     [
+      "2026-07-17",
+      1591
+     ],
+     [
+      "2026-08-25",
+      1571
+     ],
+     [
+      "2026-09-09",
+      1591
+     ],
+     [
+      "2026-09-10",
+      1603
+     ],
+     [
+      "2026-09-11",
+      1589
+     ],
+     [
+      "2026-09-15",
+      1575
+     ],
+     [
+      "2026-09-22",
+      1551
+     ],
+     [
+      "2026-09-28",
+      1564
+     ],
+     [
+      "2026-09-30",
+      1555
+     ],
+     [
+      "2026-10-27",
+      1568
+     ],
+     [
+      "2026-10-29",
+      1583
+     ],
+     [
+      "2026-10-30",
+      1592
+     ],
+     [
+      "2026-10-31",
+      1581
+     ],
+     [
+      "2026-11-03",
+      1586
+     ],
+     [
+      "2026-11-04",
+      1605
+     ],
+     [
+      "2026-11-05",
+      1615
+     ],
+     [
+      "2026-11-06",
+      1608
+     ],
+     [
+      "2026-11-10",
+      1599
+     ],
+     [
+      "2026-11-23",
+      1607
+     ],
+     [
+      "2026-11-25",
+      1614
+     ],
+     [
+      "2026-11-27",
+      1632
+     ],
+     [
+      "2026-11-28",
+      1616
+     ],
+     [
+      "2026-12-01",
+      1625
+     ]
+    ]
+   },
+   "h2h": [
+    1,
+    1
+   ],
+   "prob_a": 20.9,
+   "confidence": "Strong",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.86
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "b",
+     "weight": 0.3
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "b",
+     "weight": 0.22
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "a",
+     "weight": 0.21
+    },
+    {
+     "factor": "Tour experience",
+     "favours": "b",
+     "weight": 0.19
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "a",
+     "weight": 0.16
+    }
+   ]
+  },
+  {
+   "id": "186914",
+   "date": "2026-12-02T17:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "Center Court",
+   "weather": {
+    "temp": 19.1,
+    "wind": 8.2,
+    "rain": 38.3
+   },
+   "a": {
+    "name": "Laura Pigossi",
+    "country": "Brazil",
+    "elo": 1396,
+    "selo": 1380,
+    "matches": 146,
+    "form": "LLWLW",
+    "hist": [
+     [
+      "2025-11-25",
+      1441
+     ],
+     [
+      "2025-12-02",
+      1450
+     ],
+     [
+      "2025-12-04",
+      1444
+     ],
+     [
+      "2026-01-03",
+      1437
+     ],
+     [
+      "2026-01-12",
+      1432
+     ],
+     [
+      "2026-01-31",
+      1443
+     ],
+     [
+      "2026-02-01",
+      1431
+     ],
+     [
+      "2026-02-24",
+      1422
+     ],
+     [
+      "2026-03-01",
+      1434
+     ],
+     [
+      "2026-03-02",
+      1427
+     ],
+     [
+      "2026-03-28",
+      1416
+     ],
+     [
+      "2026-04-27",
+      1431
+     ],
+     [
+      "2026-04-28",
+      1443
+     ],
+     [
+      "2026-04-30",
+      1438
+     ],
+     [
+      "2026-05-05",
+      1450
+     ],
+     [
+      "2026-05-07",
+      1464
+     ],
+     [
+      "2026-05-08",
+      1451
+     ],
+     [
+      "2026-05-19",
+      1443
+     ],
+     [
+      "2026-06-23",
+      1432
+     ],
+     [
+      "2026-07-07",
+      1420
+     ],
+     [
+      "2026-07-14",
+      1416
+     ],
+     [
+      "2026-08-24",
+      1404
+     ],
+     [
+      "2026-09-16",
+      1399
+     ],
+     [
+      "2026-09-22",
+      1390
+     ],
+     [
+      "2026-10-13",
+      1379
+     ],
+     [
+      "2026-10-27",
+      1370
+     ],
+     [
+      "2026-11-03",
+      1367
+     ],
+     [
+      "2026-11-09",
+      1381
+     ],
+     [
+      "2026-11-11",
+      1379
+     ],
+     [
+      "2026-11-30",
+      1396
+     ]
+    ]
+   },
+   "b": {
+    "name": "Tatjana Maria",
+    "country": "Germany",
+    "elo": 1759,
+    "selo": 1609,
+    "matches": 233,
+    "form": "WLWLW",
+    "hist": [
+     [
+      "2026-06-17",
+      1658
+     ],
+     [
+      "2026-06-19",
+      1650
+     ],
+     [
+      "2026-06-23",
+      1667
+     ],
+     [
+      "2026-06-24",
+      1683
+     ],
+     [
+      "2026-06-25",
+      1698
+     ],
+     [
+      "2026-06-27",
+      1695
+     ],
+     [
+      "2026-06-29",
+      1707
+     ],
+     [
+      "2026-07-01",
+      1702
+     ],
+     [
+      "2026-07-08",
+      1706
+     ],
+     [
+      "2026-07-09",
+      1711
+     ],
+     [
+      "2026-07-10",
+      1719
+     ],
+     [
+      "2026-07-11",
+      1734
+     ],
+     [
+      "2026-07-12",
+      1748
+     ],
+     [
+      "2026-07-27",
+      1760
+     ],
+     [
+      "2026-07-29",
+      1748
+     ],
+     [
+      "2026-08-01",
+      1753
+     ],
+     [
+      "2026-08-04",
+      1746
+     ],
+     [
+      "2026-08-13",
+      1761
+     ],
+     [
+      "2026-08-15",
+      1755
+     ],
+     [
+      "2026-09-02",
+      1769
+     ],
+     [
+      "2026-09-03",
+      1762
+     ],
+     [
+      "2026-09-14",
+      1756
+     ],
+     [
+      "2026-10-27",
+      1758
+     ],
+     [
+      "2026-10-29",
+      1763
+     ],
+     [
+      "2026-10-30",
+      1764
+     ],
+     [
+      "2026-11-01",
+      1771
+     ],
+     [
+      "2026-11-01",
+      1763
+     ],
+     [
+      "2026-11-09",
+      1766
+     ],
+     [
+      "2026-11-11",
+      1756
+     ],
+     [
+      "2026-12-01",
+      1759
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 15.4,
+   "confidence": "Strong",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 1.19
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.55
+    },
+    {
+     "factor": "Share of games won, last 20",
+     "favours": "a",
+     "weight": 0.44
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "b",
+     "weight": 0.4
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "b",
+     "weight": 0.37
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "a",
+     "weight": 0.22
+    }
+   ]
+  },
+  {
+   "id": "186873",
+   "date": "2026-12-02T18:00Z",
+   "tour": "WTA",
+   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Central",
+   "court": "Central",
+   "weather": {
+    "temp": 28.8,
+    "wind": 21.7,
+    "rain": 0
+   },
+   "a": {
+    "name": "Zhang Shuai",
+    "country": "China",
+    "elo": 1665,
+    "selo": 1629,
+    "matches": 127,
+    "form": "LLWLW",
+    "hist": [
+     [
+      "2026-05-05",
+      1664
+     ],
+     [
+      "2026-05-12",
+      1680
+     ],
+     [
+      "2026-05-13",
+      1664
+     ],
+     [
+      "2026-05-16",
+      1679
+     ],
+     [
+      "2026-05-17",
+      1664
+     ],
+     [
+      "2026-05-19",
+      1675
+     ],
+     [
+      "2026-05-20",
+      1689
+     ],
+     [
+      "2026-05-21",
+      1683
+     ],
+     [
+      "2026-05-26",
+      1671
+     ],
+     [
+      "2026-06-07",
+      1675
+     ],
+     [
+      "2026-06-07",
+      1685
+     ],
+     [
+      "2026-06-09",
+      1674
+     ],
+     [
+      "2026-06-13",
+      1684
+     ],
+     [
+      "2026-06-15",
+      1701
+     ],
+     [
+      "2026-06-16",
+      1695
+     ],
+     [
+      "2026-06-20",
+      1686
+     ],
+     [
+      "2026-06-29",
+      1697
+     ],
+     [
+      "2026-07-01",
+      1693
+     ],
+     [
+      "2026-07-25",
+      1679
+     ],
+     [
+      "2026-08-03",
+      1701
+     ],
+     [
+      "2026-08-06",
+      1700
+     ],
+     [
+      "2026-08-15",
+      1710
+     ],
+     [
+      "2026-08-16",
+      1698
+     ],
+     [
+      "2026-08-25",
+      1681
+     ],
+     [
+      "2026-08-30",
+      1670
+     ],
+     [
+      "2026-10-13",
+      1657
+     ],
+     [
+      "2026-10-20",
+      1653
+     ],
+     [
+      "2026-10-24",
+      1662
+     ],
+     [
+      "2026-10-25",
+      1654
+     ],
+     [
+      "2026-11-30",
+      1665
+     ]
+    ]
+   },
+   "b": {
+    "name": "Sarah Iliev",
+    "country": "France",
+    "elo": 1380,
+    "selo": 1512,
+    "matches": 10,
+    "form": "LLLLW",
+    "hist": [
+     [
+      "2023-05-20",
+      1530
+     ],
+     [
+      "2023-05-21",
+      1576
+     ],
+     [
+      "2023-05-22",
+      1522
+     ],
+     [
+      "2023-07-09",
+      1467
+     ],
+     [
+      "2023-11-29",
+      1427
+     ],
+     [
+      "2024-05-20",
+      1404
+     ],
+     [
+      "2025-04-27",
+      1386
+     ],
+     [
+      "2025-05-17",
+      1372
+     ],
+     [
+      "2025-07-06",
+      1318
+     ],
+     [
+      "2026-11-30",
+      1380
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 83.5,
+   "confidence": "Strong",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.94
+    },
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.5
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "a",
+     "weight": 0.4
+    },
+    {
+     "factor": "Age (younger = still improving)",
+     "favours": "b",
+     "weight": 0.32
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "a",
+     "weight": 0.2
+    },
+    {
+     "factor": "Record in best-of-3",
+     "favours": "b",
+     "weight": 0.14
+    }
+   ]
+  },
+  {
+   "id": "186855",
+   "date": "2026-12-02T19:30Z",
+   "tour": "WTA",
+   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Central",
+   "court": "Central",
+   "weather": {
+    "temp": 28.8,
+    "wind": 21.7,
     "rain": 0
    },
    "a": {
@@ -6862,7 +4530,7 @@
     0,
     0
    ],
-   "prob_a": 36.4,
+   "prob_a": 36.1,
    "confidence": "Lean",
    "why": [
     {
@@ -6898,270 +4566,278 @@
    ]
   },
   {
-   "id": "186866",
-   "date": "2026-12-02T05:00Z",
+   "id": "186857",
+   "date": "2026-12-03T05:00Z",
    "tour": "WTA",
    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-   "round": "Round 1",
+   "round": "Round 2",
    "slam": false,
    "surface": "hard",
    "best_of": 3,
    "city": "Central",
    "court": "",
    "weather": {
-    "temp": 28.6,
-    "wind": 21.0,
-    "rain": 0
+    "temp": 34.9,
+    "wind": 23.4,
+    "rain": 0.7
    },
    "a": {
-    "name": "Mariam Bolkvadze",
-    "country": "Georgia",
-    "elo": 1640,
-    "selo": 1589,
-    "matches": 39,
-    "form": "LWWWL",
+    "name": "Aliona Falei",
+    "country": "Belarus",
+    "elo": 1589,
+    "selo": 1585,
+    "matches": 46,
+    "form": "LWWLW",
     "hist": [
      [
-      "2024-12-04",
-      1542
-     ],
-     [
-      "2024-12-09",
-      1577
-     ],
-     [
-      "2024-12-11",
-      1553
-     ],
-     [
-      "2024-12-28",
-      1533
-     ],
-     [
-      "2025-01-06",
-      1564
+      "2024-12-29",
+      1489
      ],
      [
       "2025-01-07",
-      1506
+      1456
      ],
      [
-      "2025-05-20",
-      1477
+      "2025-07-13",
+      1485
      ],
      [
-      "2025-05-31",
+      "2025-07-14",
       1511
      ],
      [
-      "2025-06-01",
-      1459
+      "2025-07-15",
+      1489
      ],
      [
-      "2025-06-08",
-      1504
+      "2025-09-23",
+      1480
      ],
      [
-      "2025-06-09",
-      1559
+      "2025-10-13",
+      1510
      ],
      [
-      "2025-06-10",
-      1553
+      "2025-10-13",
+      1491
      ],
      [
-      "2025-06-24",
-      1581
+      "2025-10-25",
+      1509
      ],
      [
-      "2025-06-25",
-      1539
+      "2025-10-26",
+      1548
      ],
      [
-      "2025-07-08",
-      1562
+      "2025-10-27",
+      1529
      ],
      [
-      "2025-07-11",
-      1531
+      "2026-05-04",
+      1519
      ],
      [
-      "2026-05-30",
-      1499
+      "2026-05-18",
+      1487
      ],
      [
-      "2026-06-23",
-      1528
+      "2026-07-14",
+      1521
      ],
      [
-      "2026-06-24",
-      1563
+      "2026-07-15",
+      1534
      ],
      [
-      "2026-06-25",
-      1587
+      "2026-07-17",
+      1508
      ],
      [
-      "2026-06-30",
-      1615
+      "2026-08-03",
+      1535
      ],
      [
-      "2026-07-02",
-      1597
-     ],
-     [
-      "2026-07-25",
-      1584
+      "2026-08-05",
+      1518
      ],
      [
       "2026-08-24",
-      1601
+      1498
      ],
      [
-      "2026-08-26",
-      1627
+      "2026-09-21",
+      1478
      ],
      [
-      "2026-08-28",
-      1599
+      "2026-09-29",
+      1522
      ],
      [
-      "2026-10-04",
-      1613
+      "2026-10-01",
+      1543
      ],
      [
-      "2026-10-05",
-      1624
+      "2026-10-02",
+      1578
      ],
      [
-      "2026-10-07",
-      1662
+      "2026-10-03",
+      1562
      ],
      [
-      "2026-10-08",
-      1640
+      "2026-10-06",
+      1577
+     ],
+     [
+      "2026-10-09",
+      1561
+     ],
+     [
+      "2026-10-31",
+      1569
+     ],
+     [
+      "2026-11-01",
+      1585
+     ],
+     [
+      "2026-11-03",
+      1574
+     ],
+     [
+      "2026-12-01",
+      1589
      ]
     ]
    },
    "b": {
-    "name": "Veronika Podrez",
-    "country": "Ukraine",
-    "elo": 1587,
-    "selo": 1485,
-    "matches": 28,
-    "form": "LWLWL",
+    "name": "Elsa Jacquemot",
+    "country": "France",
+    "elo": 1580,
+    "selo": 1579,
+    "matches": 194,
+    "form": "WWWLW",
     "hist": [
      [
-      "2023-12-10",
+      "2026-06-20",
+      1599
+     ],
+     [
+      "2026-06-21",
+      1593
+     ],
+     [
+      "2026-06-29",
+      1592
+     ],
+     [
+      "2026-07-07",
+      1567
+     ],
+     [
+      "2026-07-15",
+      1573
+     ],
+     [
+      "2026-07-15",
+      1560
+     ],
+     [
+      "2026-07-22",
+      1570
+     ],
+     [
+      "2026-07-23",
+      1562
+     ],
+     [
+      "2026-08-04",
+      1552
+     ],
+     [
+      "2026-08-12",
+      1545
+     ],
+     [
+      "2026-08-23",
+      1538
+     ],
+     [
+      "2026-08-31",
+      1535
+     ],
+     [
+      "2026-09-07",
       1540
      ],
      [
-      "2023-12-12",
-      1470
+      "2026-09-08",
+      1546
      ],
      [
-      "2025-11-30",
-      1543
+      "2026-09-09",
+      1560
      ],
      [
-      "2025-12-01",
-      1627
+      "2026-09-10",
+      1569
      ],
      [
-      "2025-12-03",
-      1582
+      "2026-09-11",
+      1560
      ],
      [
-      "2025-12-07",
-      1505
+      "2026-09-15",
+      1557
      ],
      [
-      "2026-04-11",
+      "2026-09-28",
+      1566
+     ],
+     [
+      "2026-09-29",
+      1573
+     ],
+     [
+      "2026-09-30",
+      1568
+     ],
+     [
+      "2026-10-05",
+      1560
+     ],
+     [
+      "2026-10-11",
+      1572
+     ],
+     [
+      "2026-10-12",
+      1554
+     ],
+     [
+      "2026-10-13",
+      1548
+     ],
+     [
+      "2026-10-28",
       1553
      ],
      [
-      "2026-04-12",
-      1622
+      "2026-10-29",
+      1565
      ],
      [
-      "2026-04-13",
-      1669
+      "2026-10-30",
+      1575
      ],
      [
-      "2026-04-16",
-      1705
+      "2026-10-31",
+      1569
      ],
      [
-      "2026-04-17",
-      1769
-     ],
-     [
-      "2026-04-19",
-      1749
-     ],
-     [
-      "2026-05-11",
-      1775
-     ],
-     [
-      "2026-05-12",
-      1790
-     ],
-     [
-      "2026-05-13",
-      1745
-     ],
-     [
-      "2026-05-18",
-      1692
-     ],
-     [
-      "2026-06-08",
-      1648
-     ],
-     [
-      "2026-06-23",
-      1667
-     ],
-     [
-      "2026-06-24",
-      1635
-     ],
-     [
-      "2026-07-18",
-      1654
-     ],
-     [
-      "2026-07-19",
-      1677
-     ],
-     [
-      "2026-07-20",
-      1636
-     ],
-     [
-      "2026-08-03",
-      1652
-     ],
-     [
-      "2026-08-05",
-      1606
-     ],
-     [
-      "2026-08-24",
-      1624
-     ],
-     [
-      "2026-08-26",
-      1594
-     ],
-     [
-      "2026-09-22",
-      1609
-     ],
-     [
-      "2026-09-24",
-      1587
+      "2026-12-01",
+      1580
      ]
     ]
    },
@@ -7169,38 +4845,1221 @@
     0,
     0
    ],
-   "prob_a": 53.3,
+   "prob_a": 38.2,
+   "confidence": "Lean",
+   "why": [
+    {
+     "factor": "Tour experience",
+     "favours": "b",
+     "weight": 0.29
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.13
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "b",
+     "weight": 0.11
+    },
+    {
+     "factor": "Share of games won, last 20",
+     "favours": "a",
+     "weight": 0.08
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "b",
+     "weight": 0.08
+    },
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.03
+    }
+   ]
+  },
+  {
+   "id": "186874",
+   "date": "2026-12-03T05:00Z",
+   "tour": "WTA",
+   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Central",
+   "court": "",
+   "weather": {
+    "temp": 34.9,
+    "wind": 23.4,
+    "rain": 0.7
+   },
+   "a": {
+    "name": "Mina Hodzic",
+    "country": "Germany",
+    "elo": 1494,
+    "selo": 1534,
+    "matches": 25,
+    "form": "LLLLW",
+    "hist": [
+     [
+      "2025-06-08",
+      1449
+     ],
+     [
+      "2025-07-06",
+      1356
+     ],
+     [
+      "2025-07-13",
+      1314
+     ],
+     [
+      "2025-07-19",
+      1288
+     ],
+     [
+      "2025-10-04",
+      1364
+     ],
+     [
+      "2025-10-05",
+      1426
+     ],
+     [
+      "2025-10-07",
+      1419
+     ],
+     [
+      "2026-01-10",
+      1498
+     ],
+     [
+      "2026-01-10",
+      1480
+     ],
+     [
+      "2026-04-05",
+      1448
+     ],
+     [
+      "2026-04-11",
+      1427
+     ],
+     [
+      "2026-07-11",
+      1450
+     ],
+     [
+      "2026-07-12",
+      1484
+     ],
+     [
+      "2026-07-13",
+      1462
+     ],
+     [
+      "2026-07-18",
+      1492
+     ],
+     [
+      "2026-07-19",
+      1513
+     ],
+     [
+      "2026-07-21",
+      1539
+     ],
+     [
+      "2026-07-23",
+      1569
+     ],
+     [
+      "2026-07-24",
+      1538
+     ],
+     [
+      "2026-09-07",
+      1512
+     ],
+     [
+      "2026-09-15",
+      1499
+     ],
+     [
+      "2026-09-22",
+      1477
+     ],
+     [
+      "2026-09-28",
+      1458
+     ],
+     [
+      "2026-10-13",
+      1443
+     ],
+     [
+      "2026-12-01",
+      1494
+     ]
+    ]
+   },
+   "b": {
+    "name": "Oceane Dodin",
+    "country": "France",
+    "elo": 1520,
+    "selo": 1541,
+    "matches": 70,
+    "form": "LLWLW",
+    "hist": [
+     [
+      "2024-05-07",
+      1543
+     ],
+     [
+      "2024-07-02",
+      1522
+     ],
+     [
+      "2024-08-26",
+      1508
+     ],
+     [
+      "2024-12-02",
+      1548
+     ],
+     [
+      "2024-12-04",
+      1569
+     ],
+     [
+      "2024-12-06",
+      1557
+     ],
+     [
+      "2024-12-10",
+      1523
+     ],
+     [
+      "2025-12-02",
+      1550
+     ],
+     [
+      "2025-12-04",
+      1537
+     ],
+     [
+      "2025-12-09",
+      1512
+     ],
+     [
+      "2026-02-02",
+      1493
+     ],
+     [
+      "2026-02-17",
+      1530
+     ],
+     [
+      "2026-02-18",
+      1502
+     ],
+     [
+      "2026-04-05",
+      1491
+     ],
+     [
+      "2026-04-11",
+      1504
+     ],
+     [
+      "2026-04-12",
+      1494
+     ],
+     [
+      "2026-04-20",
+      1484
+     ],
+     [
+      "2026-05-04",
+      1477
+     ],
+     [
+      "2026-05-18",
+      1490
+     ],
+     [
+      "2026-05-20",
+      1481
+     ],
+     [
+      "2026-06-23",
+      1496
+     ],
+     [
+      "2026-06-24",
+      1515
+     ],
+     [
+      "2026-06-25",
+      1506
+     ],
+     [
+      "2026-07-06",
+      1489
+     ],
+     [
+      "2026-07-20",
+      1515
+     ],
+     [
+      "2026-07-22",
+      1497
+     ],
+     [
+      "2026-09-13",
+      1482
+     ],
+     [
+      "2026-09-21",
+      1497
+     ],
+     [
+      "2026-09-23",
+      1484
+     ],
+     [
+      "2026-12-01",
+      1520
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 47.3,
    "confidence": "Toss-up",
    "why": [
     {
      "factor": "Games won vs expected, last 20",
      "favours": "a",
-     "weight": 0.26
+     "weight": 0.35
     },
     {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.17
+     "factor": "Tour experience",
+     "favours": "b",
+     "weight": 0.2
+    },
+    {
+     "factor": "Share of games won, last 20",
+     "favours": "b",
+     "weight": 0.19
     },
     {
      "factor": "Age (younger = still improving)",
+     "favours": "a",
+     "weight": 0.1
+    },
+    {
+     "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.16
+     "weight": 0.09
     },
     {
      "factor": "Peak rating, recent",
      "favours": "b",
-     "weight": 0.16
+     "weight": 0.08
+    }
+   ]
+  },
+  {
+   "id": "186913",
+   "date": "2026-12-03T05:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "",
+   "weather": {
+    "temp": 19.4,
+    "wind": 9.7,
+    "rain": 49.3
+   },
+   "a": {
+    "name": "Miriana Tona",
+    "country": "Italy",
+    "elo": 1446,
+    "selo": 1531,
+    "matches": 27,
+    "form": "WLWLW",
+    "hist": [
+     [
+      "2024-06-03",
+      1452
+     ],
+     [
+      "2024-07-07",
+      1391
+     ],
+     [
+      "2025-03-29",
+      1338
+     ],
+     [
+      "2025-09-06",
+      1388
+     ],
+     [
+      "2025-09-07",
+      1429
+     ],
+     [
+      "2025-09-09",
+      1414
+     ],
+     [
+      "2025-10-13",
+      1454
+     ],
+     [
+      "2025-10-16",
+      1427
+     ],
+     [
+      "2025-10-21",
+      1394
+     ],
+     [
+      "2026-02-21",
+      1426
+     ],
+     [
+      "2026-02-22",
+      1404
+     ],
+     [
+      "2026-03-29",
+      1424
+     ],
+     [
+      "2026-03-29",
+      1369
+     ],
+     [
+      "2026-04-05",
+      1433
+     ],
+     [
+      "2026-04-06",
+      1394
+     ],
+     [
+      "2026-06-02",
+      1362
+     ],
+     [
+      "2026-07-11",
+      1422
+     ],
+     [
+      "2026-07-12",
+      1393
+     ],
+     [
+      "2026-07-14",
+      1406
+     ],
+     [
+      "2026-07-16",
+      1400
+     ],
+     [
+      "2026-07-19",
+      1346
+     ],
+     [
+      "2026-07-26",
+      1402
+     ],
+     [
+      "2026-07-27",
+      1414
+     ],
+     [
+      "2026-07-28",
+      1396
+     ],
+     [
+      "2026-09-06",
+      1435
+     ],
+     [
+      "2026-09-07",
+      1412
+     ],
+     [
+      "2026-12-01",
+      1446
+     ]
+    ]
+   },
+   "b": {
+    "name": "Marie Vogt",
+    "country": "Germany",
+    "elo": 1563,
+    "selo": 1634,
+    "matches": 6,
+    "form": "WLLWW",
+    "hist": [
+     [
+      "2026-09-20",
+      1589
+     ],
+     [
+      "2026-09-21",
+      1613
+     ],
+     [
+      "2026-09-22",
+      1550
+     ],
+     [
+      "2026-10-11",
+      1469
+     ],
+     [
+      "2026-11-30",
+      1512
+     ],
+     [
+      "2026-12-01",
+      1563
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 40.8,
+   "confidence": "Low data",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.39
     },
     {
-     "factor": "Strength on this surface",
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.36
+    },
+    {
+     "factor": "Share of games won, last 20",
      "favours": "a",
-     "weight": 0.14
+     "weight": 0.29
     },
     {
      "factor": "Tour experience",
      "favours": "a",
-     "weight": 0.06
+     "weight": 0.28
+    },
+    {
+     "factor": "Came through qualifying",
+     "favours": "a",
+     "weight": 0.23
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "b",
+     "weight": 0.19
+    }
+   ]
+  },
+  {
+   "id": "186910",
+   "date": "2026-12-03T05:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "",
+   "weather": {
+    "temp": 19.4,
+    "wind": 9.7,
+    "rain": 49.3
+   },
+   "a": {
+    "name": "Diletta Cherubini",
+    "country": "Italy",
+    "elo": 1437,
+    "selo": 1549,
+    "matches": 31,
+    "form": "WLWLW",
+    "hist": [
+     [
+      "2023-05-16",
+      1406
+     ],
+     [
+      "2025-06-08",
+      1448
+     ],
+     [
+      "2025-06-09",
+      1375
+     ],
+     [
+      "2025-07-06",
+      1331
+     ],
+     [
+      "2025-07-13",
+      1305
+     ],
+     [
+      "2025-08-31",
+      1384
+     ],
+     [
+      "2025-09-07",
+      1432
+     ],
+     [
+      "2025-09-08",
+      1502
+     ],
+     [
+      "2025-09-09",
+      1545
+     ],
+     [
+      "2025-09-11",
+      1522
+     ],
+     [
+      "2025-09-20",
+      1465
+     ],
+     [
+      "2025-10-22",
+      1498
+     ],
+     [
+      "2025-10-24",
+      1476
+     ],
+     [
+      "2025-11-16",
+      1506
+     ],
+     [
+      "2025-11-18",
+      1476
+     ],
+     [
+      "2025-12-01",
+      1523
+     ],
+     [
+      "2025-12-02",
+      1504
+     ],
+     [
+      "2026-02-03",
+      1475
+     ],
+     [
+      "2026-04-28",
+      1513
+     ],
+     [
+      "2026-04-30",
+      1486
+     ],
+     [
+      "2026-05-16",
+      1458
+     ],
+     [
+      "2026-06-14",
+      1427
+     ],
+     [
+      "2026-07-12",
+      1391
+     ],
+     [
+      "2026-09-13",
+      1416
+     ],
+     [
+      "2026-09-14",
+      1379
+     ],
+     [
+      "2026-10-27",
+      1409
+     ],
+     [
+      "2026-10-30",
+      1400
+     ],
+     [
+      "2026-11-15",
+      1422
+     ],
+     [
+      "2026-11-16",
+      1411
+     ],
+     [
+      "2026-12-01",
+      1437
+     ]
+    ]
+   },
+   "b": {
+    "name": "Abigail Rencheli",
+    "country": "USA",
+    "elo": 1596,
+    "selo": 1643,
+    "matches": 4,
+    "form": "WLWW",
+    "hist": [
+     [
+      "2026-11-22",
+      1521
+     ],
+     [
+      "2026-11-23",
+      1436
+     ],
+     [
+      "2026-11-30",
+      1526
+     ],
+     [
+      "2026-12-01",
+      1596
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 49.9,
+   "confidence": "Low data",
+   "why": [
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.52
+    },
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.38
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.33
+    },
+    {
+     "factor": "Came through qualifying",
+     "favours": "a",
+     "weight": 0.23
+    },
+    {
+     "factor": "Share of games won, last 20",
+     "favours": "a",
+     "weight": 0.22
+    },
+    {
+     "factor": "Record in best-of-3",
+     "favours": "a",
+     "weight": 0.14
+    }
+   ]
+  },
+  {
+   "id": "186908",
+   "date": "2026-12-03T05:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "",
+   "weather": {
+    "temp": 19.4,
+    "wind": 9.7,
+    "rain": 49.3
+   },
+   "a": {
+    "name": "Mell Reasco Gonzalez",
+    "country": "Ecuador",
+    "elo": 1347,
+    "selo": 1412,
+    "matches": 6,
+    "form": "LLLLW",
+    "hist": [
+     [
+      "2025-12-02",
+      1522
+     ],
+     [
+      "2025-12-05",
+      1455
+     ],
+     [
+      "2026-08-23",
+      1401
+     ],
+     [
+      "2026-09-13",
+      1366
+     ],
+     [
+      "2026-10-27",
+      1310
+     ],
+     [
+      "2026-12-01",
+      1347
+     ]
+    ]
+   },
+   "b": {
+    "name": "Valeriya Strakhova",
+    "country": "Ukraine",
+    "elo": 1451,
+    "selo": 1474,
+    "matches": 53,
+    "form": "WWWLW",
+    "hist": [
+     [
+      "2024-12-03",
+      1417
+     ],
+     [
+      "2024-12-04",
+      1440
+     ],
+     [
+      "2024-12-06",
+      1421
+     ],
+     [
+      "2025-02-22",
+      1405
+     ],
+     [
+      "2025-03-29",
+      1434
+     ],
+     [
+      "2025-03-30",
+      1399
+     ],
+     [
+      "2025-05-17",
+      1387
+     ],
+     [
+      "2025-09-09",
+      1365
+     ],
+     [
+      "2025-10-14",
+      1345
+     ],
+     [
+      "2025-10-21",
+      1335
+     ],
+     [
+      "2025-10-28",
+      1312
+     ],
+     [
+      "2025-11-03",
+      1301
+     ],
+     [
+      "2025-11-16",
+      1276
+     ],
+     [
+      "2025-11-17",
+      1261
+     ],
+     [
+      "2025-12-01",
+      1310
+     ],
+     [
+      "2025-12-02",
+      1302
+     ],
+     [
+      "2026-02-15",
+      1285
+     ],
+     [
+      "2026-02-21",
+      1267
+     ],
+     [
+      "2026-07-06",
+      1250
+     ],
+     [
+      "2026-07-19",
+      1243
+     ],
+     [
+      "2026-10-26",
+      1290
+     ],
+     [
+      "2026-10-26",
+      1322
+     ],
+     [
+      "2026-10-27",
+      1357
+     ],
+     [
+      "2026-10-29",
+      1386
+     ],
+     [
+      "2026-10-30",
+      1382
+     ],
+     [
+      "2026-11-15",
+      1411
+     ],
+     [
+      "2026-11-16",
+      1429
+     ],
+     [
+      "2026-11-19",
+      1455
+     ],
+     [
+      "2026-11-20",
+      1441
+     ],
+     [
+      "2026-12-01",
+      1451
+     ]
+    ]
+   },
+   "h2h": [
+    1,
+    0
+   ],
+   "prob_a": 29.9,
+   "confidence": "Low data",
+   "why": [
+    {
+     "factor": "Tour experience",
+     "favours": "b",
+     "weight": 0.42
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.38
+    },
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "b",
+     "weight": 0.34
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "a",
+     "weight": 0.22
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "b",
+     "weight": 0.18
+    },
+    {
+     "factor": "Age (younger = still improving)",
+     "favours": "a",
+     "weight": 0.13
+    }
+   ]
+  },
+  {
+   "id": "186909",
+   "date": "2026-12-03T05:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Round 2",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "",
+   "weather": {
+    "temp": 19.4,
+    "wind": 9.7,
+    "rain": 49.3
+   },
+   "a": {
+    "name": "Darja Semenistaja",
+    "country": "Latvia",
+    "elo": 1529,
+    "selo": 1507,
+    "matches": 176,
+    "form": "WLLLW",
+    "hist": [
+     [
+      "2026-04-21",
+      1612
+     ],
+     [
+      "2026-04-24",
+      1600
+     ],
+     [
+      "2026-05-04",
+      1589
+     ],
+     [
+      "2026-05-19",
+      1602
+     ],
+     [
+      "2026-05-20",
+      1589
+     ],
+     [
+      "2026-06-04",
+      1593
+     ],
+     [
+      "2026-06-04",
+      1602
+     ],
+     [
+      "2026-06-05",
+      1610
+     ],
+     [
+      "2026-06-06",
+      1627
+     ],
+     [
+      "2026-06-07",
+      1614
+     ],
+     [
+      "2026-06-09",
+      1623
+     ],
+     [
+      "2026-06-10",
+      1609
+     ],
+     [
+      "2026-06-23",
+      1614
+     ],
+     [
+      "2026-06-24",
+      1620
+     ],
+     [
+      "2026-06-25",
+      1606
+     ],
+     [
+      "2026-06-29",
+      1599
+     ],
+     [
+      "2026-07-06",
+      1590
+     ],
+     [
+      "2026-07-14",
+      1576
+     ],
+     [
+      "2026-07-21",
+      1571
+     ],
+     [
+      "2026-07-28",
+      1557
+     ],
+     [
+      "2026-08-25",
+      1567
+     ],
+     [
+      "2026-08-26",
+      1576
+     ],
+     [
+      "2026-08-28",
+      1565
+     ],
+     [
+      "2026-09-01",
+      1560
+     ],
+     [
+      "2026-09-07",
+      1549
+     ],
+     [
+      "2026-09-15",
+      1556
+     ],
+     [
+      "2026-09-16",
+      1544
+     ],
+     [
+      "2026-10-13",
+      1536
+     ],
+     [
+      "2026-11-17",
+      1520
+     ],
+     [
+      "2026-12-01",
+      1529
+     ]
+    ]
+   },
+   "b": {
+    "name": "Fernanda Labrana",
+    "country": "Chile",
+    "elo": 1446,
+    "selo": 1474,
+    "matches": 14,
+    "form": "LWLWW",
+    "hist": [
+     [
+      "2023-11-13",
+      1413
+     ],
+     [
+      "2024-10-29",
+      1363
+     ],
+     [
+      "2024-11-19",
+      1327
+     ],
+     [
+      "2025-10-19",
+      1310
+     ],
+     [
+      "2025-10-21",
+      1267
+     ],
+     [
+      "2025-11-17",
+      1328
+     ],
+     [
+      "2025-11-20",
+      1301
+     ],
+     [
+      "2026-09-12",
+      1274
+     ],
+     [
+      "2026-10-25",
+      1361
+     ],
+     [
+      "2026-10-26",
+      1293
+     ],
+     [
+      "2026-11-18",
+      1348
+     ],
+     [
+      "2026-11-19",
+      1336
+     ],
+     [
+      "2026-11-30",
+      1406
+     ],
+     [
+      "2026-12-01",
+      1446
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 72.9,
+   "confidence": "Lean",
+   "why": [
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.5
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.31
+    },
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.27
+    },
+    {
+     "factor": "Came through qualifying",
+     "favours": "a",
+     "weight": 0.23
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "a",
+     "weight": 0.22
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "a",
+     "weight": 0.08
     }
    ]
   }
@@ -7214,7 +6073,7 @@
    "slam": false,
    "surface": "hard",
    "venue": "Central, Angers, France",
-   "predicted": 12,
+   "predicted": 8,
    "favourites": [
     {
      "name": "Elena Rybakina",
@@ -7256,7 +6115,7 @@
    "slam": false,
    "surface": "hard",
    "venue": "Quito, Ecuador",
-   "predicted": 12,
+   "predicted": 8,
    "favourites": [
     {
      "name": "Elena Rybakina",
@@ -8276,7 +7135,7 @@
     "hard": 2197,
     "clay": 2172,
     "grass": 2054,
-    "trend": 24,
+    "trend": 23,
     "age": 23.6,
     "form": "WWWWWWWWWW",
     "last": "2026-11-22",
@@ -8546,7 +7405,7 @@
     "hard": 2043,
     "clay": 2029,
     "grass": 1839,
-    "trend": 4,
+    "trend": 2,
     "age": 29.6,
     "form": "WWWLLWWWWL",
     "last": "2026-11-22",
@@ -8816,7 +7675,7 @@
     "hard": 1988,
     "clay": 1840,
     "grass": 1789,
-    "trend": 13,
+    "trend": 11,
     "age": 30.8,
     "form": "WWWWLLWLWL",
     "last": "2026-11-21",
@@ -9491,7 +8350,7 @@
     "hard": 1934,
     "clay": 1842,
     "grass": 1850,
-    "trend": 14,
+    "trend": 12,
     "age": 27.8,
     "form": "WWWLWWWWLL",
     "last": "2026-11-04",
@@ -9627,7 +8486,7 @@
     "clay": 1937,
     "grass": 1729,
     "trend": 19,
-    "age": 24.7,
+    "age": 24.8,
     "form": "WWWLWWLWWL",
     "last": "2026-11-13",
     "hist": [
@@ -10166,7 +9025,7 @@
     "hard": 1861,
     "clay": 1776,
     "grass": 1779,
-    "trend": 9,
+    "trend": 4,
     "age": 25.1,
     "form": "WLWLWWWWLL",
     "last": "2026-11-03",
@@ -10976,8 +9835,8 @@
     "hard": 1861,
     "clay": 1860,
     "grass": 1529,
-    "trend": -24,
-    "age": 21.2,
+    "trend": -9,
+    "age": 21.3,
     "form": "WWLWLWWLWL",
     "last": "2026-10-28",
     "hist": [
@@ -11921,7 +10780,7 @@
     "hard": 1794,
     "clay": 1867,
     "grass": 1622,
-    "trend": -8,
+    "trend": -19,
     "age": 28.3,
     "form": "LWWLWLWWLL",
     "last": "2026-10-27",
@@ -12326,7 +11185,7 @@
     "hard": 1808,
     "clay": 1878,
     "grass": 1686,
-    "trend": -27,
+    "trend": -30,
     "age": 29.1,
     "form": "WWLWWLLLLL",
     "last": "2026-11-03",
@@ -12731,7 +11590,7 @@
     "hard": 1776,
     "clay": 1835,
     "grass": 1859,
-    "trend": -10,
+    "trend": 2,
     "age": 30.6,
     "form": "LWLWLLWLWW",
     "last": "2026-11-04",
@@ -13001,7 +11860,7 @@
     "hard": 1810,
     "clay": 1577,
     "grass": 1722,
-    "trend": -15,
+    "trend": -10,
     "age": 28.4,
     "form": "WLLLLWLWWL",
     "last": "2026-11-12",
@@ -13137,7 +11996,7 @@
     "clay": 1809,
     "grass": 1599,
     "trend": -14,
-    "age": 21.6,
+    "age": 21.7,
     "form": "LLWLWWWWLL",
     "last": "2026-10-09",
     "hist": [
@@ -13271,7 +12130,7 @@
     "hard": 1833,
     "clay": 1634,
     "grass": 1605,
-    "trend": 4,
+    "trend": -1,
     "age": 27.6,
     "form": "WLWWWLWWWL",
     "last": "2026-10-29",
@@ -14217,7 +13076,7 @@
     "clay": 1598,
     "grass": 1609,
     "trend": 0,
-    "age": 40.2,
+    "age": 40.3,
     "form": "LWLLLWLLWL",
     "last": "2026-09-03",
     "hist": [
@@ -14486,7 +13345,7 @@
     "hard": 1717,
     "clay": 1703,
     "grass": 1665,
-    "trend": 44,
+    "trend": 47,
     "age": 36.6,
     "form": "WWLWWWLWWL",
     "last": "2026-11-05",
@@ -14891,7 +13750,7 @@
     "hard": 1735,
     "clay": 1577,
     "grass": 1670,
-    "trend": 8,
+    "trend": 14,
     "age": 29.3,
     "form": "LWLWWWLWWL",
     "last": "2026-10-20",
@@ -15296,7 +14155,7 @@
     "hard": 1722,
     "clay": 1753,
     "grass": 1560,
-    "trend": 6,
+    "trend": 9,
     "age": 30.1,
     "form": "WLWWLLWWLL",
     "last": "2026-11-10",
@@ -15431,7 +14290,7 @@
     "hard": 1740,
     "clay": 1709,
     "grass": 1531,
-    "trend": -17,
+    "trend": -11,
     "age": 29.5,
     "form": "LLWLLLLWWL",
     "last": "2026-11-13",
@@ -16243,7 +15102,7 @@
     "hard": 2214,
     "clay": 2021,
     "grass": 1814,
-    "trend": -2,
+    "trend": 11,
     "age": 27.5,
     "form": "WWWWWLWWWW",
     "last": "2026-10-29",
@@ -16513,7 +15372,7 @@
     "hard": 2079,
     "clay": 2090,
     "grass": 1756,
-    "trend": -17,
+    "trend": -18,
     "age": 22.7,
     "form": "WWWLWWLWLW",
     "last": "2026-11-12",
@@ -16648,7 +15507,7 @@
     "hard": 2079,
     "clay": 2094,
     "grass": 1940,
-    "trend": -14,
+    "trend": -15,
     "age": 25.5,
     "form": "WLWWWLWWWL",
     "last": "2026-10-17",
@@ -17053,7 +15912,7 @@
     "hard": 2022,
     "clay": 2052,
     "grass": 1744,
-    "trend": 7,
+    "trend": 3,
     "age": 32.2,
     "form": "WLWWLLWWWL",
     "last": "2026-11-15",
@@ -17999,7 +16858,7 @@
     "clay": 1918,
     "grass": 1487,
     "trend": 47,
-    "age": 24.1,
+    "age": 24.2,
     "form": "WWWLWWWWWW",
     "last": "2026-10-11",
     "hist": [
@@ -18268,7 +17127,7 @@
     "hard": 1894,
     "clay": 1789,
     "grass": 1837,
-    "trend": -22,
+    "trend": -24,
     "age": 19.0,
     "form": "WWWWWLWLWL",
     "last": "2026-10-23",
@@ -18403,7 +17262,7 @@
     "hard": 1929,
     "clay": 1576,
     "grass": 1694,
-    "trend": 58,
+    "trend": 44,
     "age": 25.1,
     "form": "WWLWWWWWLW",
     "last": "2026-11-30",
@@ -18538,7 +17397,7 @@
     "hard": 1904,
     "clay": 1878,
     "grass": 1817,
-    "trend": -65,
+    "trend": -69,
     "age": 29.7,
     "form": "WLWWWLWLLL",
     "last": "2026-10-22",
@@ -19348,7 +18207,7 @@
     "hard": 1902,
     "clay": 1683,
     "grass": 1601,
-    "trend": 35,
+    "trend": 49,
     "age": 24.2,
     "form": "LWWWWLWWWL",
     "last": "2026-11-01",
@@ -19483,7 +18342,7 @@
     "hard": 1837,
     "clay": 1790,
     "grass": 1830,
-    "trend": 13,
+    "trend": 5,
     "age": 31.0,
     "form": "LWWWWLLLWL",
     "last": "2026-10-29",
@@ -19618,7 +18477,7 @@
     "hard": 1866,
     "clay": 1710,
     "grass": 1708,
-    "trend": 30,
+    "trend": 34,
     "age": 30.6,
     "form": "WLWLLWWWWW",
     "last": "2026-10-28",
@@ -20158,7 +19017,7 @@
     "hard": 1820,
     "clay": 1898,
     "grass": 1694,
-    "trend": -25,
+    "trend": -13,
     "age": 29.0,
     "form": "WWWLWLLWWL",
     "last": "2026-10-30",
@@ -20428,7 +19287,7 @@
     "hard": 1777,
     "clay": 1851,
     "grass": 1796,
-    "trend": 0,
+    "trend": -7,
     "age": 28.4,
     "form": "WWLWLLWWWL",
     "last": "2026-10-24",
@@ -20698,7 +19557,7 @@
     "hard": 1779,
     "clay": 1839,
     "grass": 1858,
-    "trend": 44,
+    "trend": 33,
     "age": 29.5,
     "form": "LWLWLWWWWL",
     "last": "2026-10-17",
@@ -20969,7 +19828,7 @@
     "clay": 1678,
     "grass": 1798,
     "trend": 0,
-    "age": 24.0,
+    "age": 24.1,
     "form": "LWLLLWWWWL",
     "last": "2026-06-14",
     "hist": [
@@ -21103,7 +19962,7 @@
     "hard": 1844,
     "clay": 1708,
     "grass": 1573,
-    "trend": 45,
+    "trend": 35,
     "age": 31.4,
     "form": "LWWWLLWWWL",
     "last": "2026-11-07",
@@ -21905,7 +20764,7 @@
     "hard": 1792,
     "clay": 1732,
     "grass": 1522,
-    "trend": 50,
+    "trend": 36,
     "age": 26.4,
     "form": "WLWWLWWWLL",
     "last": "2026-10-27",
@@ -22175,7 +21034,7 @@
     "hard": 1757,
     "clay": 1611,
     "grass": 1776,
-    "trend": 26,
+    "trend": 39,
     "age": 22.6,
     "form": "WLWWLWWWWL",
     "last": "2026-10-25",
@@ -22310,7 +21169,7 @@
     "hard": 1795,
     "clay": 1500,
     "grass": 1451,
-    "trend": 190,
+    "trend": 158,
     "age": 21.2,
     "form": "WWWLWWWWWL",
     "last": "2026-11-07",
@@ -22806,7 +21665,7 @@
     "hard": 1757,
     "clay": 1736,
     "grass": 1720,
-    "trend": -17,
+    "trend": -9,
     "age": 24.9,
     "form": "WLWLWWWLLL",
     "last": "2026-11-02",
@@ -24021,7 +22880,7 @@
     "hard": 1741,
     "clay": 1734,
     "grass": 1550,
-    "trend": -4,
+    "trend": -2,
     "age": 24.9,
     "form": "LWLLLLWLWL",
     "last": "2026-10-11",
@@ -24157,7 +23016,7 @@
     "clay": 1701,
     "grass": 1689,
     "trend": 0,
-    "age": 25.8,
+    "age": 25.9,
     "form": "WWLLLLWWLL",
     "last": "2026-08-31",
     "hist": [
@@ -24294,149 +23153,160 @@
   "matched": 0
  },
  "learning": {
-  "graded": 18,
-  "waiting": 24,
-  "correct": 11,
-  "expected": 11.6,
-  "accuracy": 61.1,
+  "graded": 36,
+  "waiting": 17,
+  "correct": 21,
+  "expected": 24.1,
+  "accuracy": 58.3,
   "bands": [
    {
     "range": "50-60%",
-    "n": 9,
-    "right": 22.2,
-    "said": 54.9
+    "n": 14,
+    "right": 14.3,
+    "said": 54.5
    },
    {
     "range": "60-70%",
-    "n": 3,
+    "n": 6,
     "right": 100.0,
-    "said": 65.1
+    "said": 65.3
    },
    {
     "range": "70-80%",
-    "n": 3,
-    "right": 100.0,
-    "said": 72.2
+    "n": 9,
+    "right": 66.7,
+    "said": 73.6
    },
    {
     "range": "80-90%",
-    "n": 3,
+    "n": 6,
     "right": 100.0,
-    "said": 83.8
+    "said": 83.9
+   },
+   {
+    "range": "90-100%",
+    "n": 1,
+    "right": 100.0,
+    "said": 90.5
    }
   ],
   "reasons": [
    {
-    "factor": "Overall strength (Elo)",
-    "n": 17,
-    "held": 47.1
+    "factor": "Tour experience",
+    "n": 34,
+    "held": 85.3
    },
    {
     "factor": "Strength on this surface",
-    "n": 17,
-    "held": 47.1
+    "n": 32,
+    "held": 59.4
    },
    {
-    "factor": "Tour experience",
-    "n": 16,
-    "held": 87.5
+    "factor": "Overall strength (Elo)",
+    "n": 31,
+    "held": 54.8
    },
    {
     "factor": "Games won vs expected, last 20",
-    "n": 15,
-    "held": 26.7
+    "n": 31,
+    "held": 48.4
    },
    {
     "factor": "Form, last 10 matches",
-    "n": 14,
-    "held": 50.0
+    "n": 28,
+    "held": 42.9
    },
    {
     "factor": "Peak rating, recent",
-    "n": 14,
+    "n": 28,
     "held": 64.3
    },
    {
-    "factor": "Record in best-of-3",
-    "n": 13,
-    "held": 38.5
-   },
-   {
-    "factor": "Share of games won, last 20",
-    "n": 13,
-    "held": 53.8
-   },
-   {
     "factor": "Age (younger = still improving)",
-    "n": 13,
-    "held": 46.2
-   },
-   {
-    "factor": "Rating gap after a layoff",
-    "n": 12,
-    "held": 50.0
+    "n": 27,
+    "held": 33.3
    },
    {
     "factor": "Days since last match (rust)",
+    "n": 25,
+    "held": 80.0
+   },
+   {
+    "factor": "Share of games won, last 20",
+    "n": 24,
+    "held": 45.8
+   },
+   {
+    "factor": "Record in best-of-3",
+    "n": 23,
+    "held": 34.8
+   },
+   {
+    "factor": "Rating gap after a layoff",
+    "n": 23,
+    "held": 39.1
+   },
+   {
+    "factor": "Games played, last 14 days",
     "n": 11,
-    "held": 100.0
+    "held": 63.6
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
+    "n": 8,
+    "held": 62.5
+   },
+   {
+    "factor": "Games played, last 3 days",
+    "n": 8,
+    "held": 50.0
+   },
+   {
+    "factor": "Played the day before",
+    "n": 5,
+    "held": 40.0
+   },
+   {
+    "factor": "Rest since last match",
     "n": 5,
     "held": 60.0
    },
    {
-    "factor": "Games played, last 14 days",
+    "factor": "Past results at this tournament",
     "n": 5,
-    "held": 80.0
-   },
-   {
-    "factor": "Games played, last 3 days",
-    "n": 3,
-    "held": 100.0
+    "held": 60.0
    },
    {
     "factor": "Games played yesterday",
-    "n": 2,
-    "held": 50.0
+    "n": 4,
+    "held": 25.0
    },
    {
-    "factor": "Past results at this tournament",
-    "n": 2,
-    "held": 100.0
-   },
-   {
-    "factor": "Played the day before",
-    "n": 1,
-    "held": 100.0
-   },
-   {
-    "factor": "Rest since last match",
-    "n": 1,
-    "held": 0.0
+    "factor": "Came through qualifying",
+    "n": 4,
+    "held": 25.0
    }
   ],
   "main": [
    {
     "factor": "Overall strength (Elo)",
-    "n": 10,
-    "right": 70.0
+    "n": 14,
+    "right": 64.3
    },
    {
     "factor": "Tour experience",
-    "n": 4,
-    "right": 50.0
-   },
-   {
-    "factor": "Games won vs expected, last 20",
-    "n": 2,
-    "right": 50.0
+    "n": 13,
+    "right": 69.2
    },
    {
     "factor": "Rest since last match",
-    "n": 1,
-    "right": 0.0
+    "n": 4,
+    "right": 25.0
+   },
+   {
+    "factor": "Games won vs expected, last 20",
+    "n": 4,
+    "right": 25.0
    },
    {
     "factor": "Days since last match (rust)",
@@ -24445,6 +23315,190 @@
    }
   ],
   "misses": [
+   {
+    "date": "2026-12-01",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Alexandra Osborne",
+    "prob": 53.2,
+    "winner": "Mell Reasco Gonzalez",
+    "score": "4.0-6.0 6.0-3.0 6.0-3.0",
+    "reasons": [
+     {
+      "factor": "Rest since last match",
+      "for_pick": true
+     },
+     {
+      "factor": "Came through qualifying",
+      "for_pick": false
+     },
+     {
+      "factor": "Played the day before",
+      "for_pick": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Alice Tubello",
+    "prob": 76.6,
+    "winner": "Oceane Dodin",
+    "score": "6.0-1.0 6.0-3.0",
+    "reasons": [
+     {
+      "factor": "Games won vs expected, last 20",
+      "for_pick": true
+     },
+     {
+      "factor": "Overall strength (Elo)",
+      "for_pick": true
+     },
+     {
+      "factor": "Share of games won, last 20",
+      "for_pick": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Despina Papamichail",
+    "prob": 71.9,
+    "winner": "Miriana Tona",
+    "score": "6.0-2.0 6.0-4.0",
+    "reasons": [
+     {
+      "factor": "Tour experience",
+      "for_pick": true
+     },
+     {
+      "factor": "Days since last match (rust)",
+      "for_pick": true
+     },
+     {
+      "factor": "Overall strength (Elo)",
+      "for_pick": true
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Varvara Lepchenko",
+    "prob": 70.4,
+    "winner": "Abigail Rencheli",
+    "score": "6.0-2.0 6.0-2.0",
+    "reasons": [
+     {
+      "factor": "Tour experience",
+      "for_pick": true
+     },
+     {
+      "factor": "Rest since last match",
+      "for_pick": false
+     },
+     {
+      "factor": "Age (younger = still improving)",
+      "for_pick": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Ayana Akli",
+    "prob": 50.5,
+    "winner": "Diletta Cherubini",
+    "score": "6.0-2.0 6.0-7.0 6.0-2.0",
+    "reasons": [
+     {
+      "factor": "Games won vs expected, last 20",
+      "for_pick": true
+     },
+     {
+      "factor": "Strength on this surface",
+      "for_pick": false
+     },
+     {
+      "factor": "Tour experience",
+      "for_pick": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Quito Open",
+    "round": "Round 1",
+    "pick": "Lourdes Ayala",
+    "prob": 53.6,
+    "winner": "Fernanda Labrana",
+    "score": "4.0-6.0 6.0-2.0 6.0-2.0",
+    "reasons": [
+     {
+      "factor": "Rest since last match",
+      "for_pick": false
+     },
+     {
+      "factor": "Came through qualifying",
+      "for_pick": true
+     },
+     {
+      "factor": "Peak rating, recent",
+      "for_pick": true
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Rositsa Dencheva",
+    "prob": 58.9,
+    "winner": "Weronika Falkowska",
+    "score": "6.0-4.0 6.0-2.0",
+    "reasons": [
+     {
+      "factor": "Overall strength (Elo)",
+      "for_pick": true
+     },
+     {
+      "factor": "Strength on this surface",
+      "for_pick": true
+     },
+     {
+      "factor": "Tour experience",
+      "for_pick": false
+     }
+    ]
+   },
+   {
+    "date": "2026-12-01",
+    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+    "round": "Round 1",
+    "pick": "Samira De Stefano",
+    "prob": 53.5,
+    "winner": "Mina Hodzic",
+    "score": "6.0-3.0 6.0-2.0",
+    "reasons": [
+     {
+      "factor": "Overall strength (Elo)",
+      "for_pick": true
+     },
+     {
+      "factor": "Strength on this surface",
+      "for_pick": true
+     },
+     {
+      "factor": "Form, last 10 matches",
+      "for_pick": false
+     }
+    ]
+   },
    {
     "date": "2026-11-30",
     "event": "Quito Open",
@@ -24610,11 +23664,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-01T02:14+00:00",
-   "accuracy": 66.3,
-   "brier": 0.2099
+   "trained_at": "2026-12-02T02:37+00:00",
+   "accuracy": 66.2,
+   "brier": 0.21
   },
-  "graded_now": 15
+  "graded_now": 18
  },
- "history_matches": 60293
+ "history_matches": 60311
 }
