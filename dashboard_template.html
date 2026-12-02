@@ -61,7 +61,7 @@
     85% { transform:translateY(-4px); animation-timing-function:cubic-bezier(.5,0,1,1); }
     94%, 100% { transform:translateY(0); opacity:1; }
   }
-  .icon-btn { border:1px solid var(--line2); background:none; color:var(--ink2); border-radius:99px; width:38px; height:38px; cursor:pointer; flex:none; display:grid; place-items:center; transition:border-color .25s, color .25s, transform .4s var(--ease); }
+  .icon-btn { border:1px solid var(--line2); background:none; color:var(--ink2); border-radius:99px; width:38px; height:38px; cursor:pointer; flex:none; display:grid; place-items:center; transition:border-color .25s, color .25s, transform .4s var(--ease), translate .5s cubic-bezier(.34,1.56,.64,1); }
   .icon-btn:hover { border-color:var(--accent); color:var(--accent); transform:rotate(180deg); box-shadow:0 0 18px color-mix(in srgb, var(--accent) 30%, transparent); }
   .icon-btn svg { width:16px; height:16px; }
 
@@ -147,7 +147,7 @@
   .mkt .mbar { flex:1; min-width:60px; display:flex; gap:2px; height:2px; opacity:.7; }
   .mkt .mbar span:first-child { background:var(--a); } .mkt .mbar span:last-child { background:var(--b); }
   .mkt b { color:var(--ink2); font-variant-numeric:tabular-nums; font-weight:500; }
-  .chip { display:inline-flex; align-items:center; gap:4px; padding:4px 10px; border-radius:99px; font:500 10px/1.2 var(--mono); letter-spacing:.12em; text-transform:uppercase; border:1px solid var(--line2); color:var(--ink2); white-space:nowrap; text-decoration:none; transition:background-color .25s, color .25s, border-color .25s; }
+  .chip { display:inline-flex; align-items:center; gap:4px; padding:4px 10px; border-radius:99px; font:500 10px/1.2 var(--mono); letter-spacing:.12em; text-transform:uppercase; border:1px solid var(--line2); color:var(--ink2); white-space:nowrap; text-decoration:none; transition:background-color .25s, color .25s, border-color .25s, translate .5s cubic-bezier(.34,1.56,.64,1); }
   .chip.Strong { color:var(--accent); border-color:color-mix(in srgb, var(--accent) 60%, transparent); }
   .chip.Lowdata { color:var(--bad); border-color:color-mix(in srgb, var(--bad) 50%, transparent); }
   .chip.slam { color:var(--slam); border-color:var(--slam); }
@@ -206,7 +206,7 @@
   /* motion */
   @keyframes spin { to { transform:rotate(360deg); } }
   @keyframes ping { 0% { transform:scale(1); opacity:.7; } 80%, 100% { transform:scale(3.2); opacity:0; } }
-  @keyframes rise { from { opacity:0; transform:translateY(14px); } to { opacity:1; transform:none; } }
+  @keyframes rise { from { opacity:0; translate:0 14px; } to { opacity:1; translate:none; } }
   @keyframes fade { from { opacity:0; } to { opacity:1; } }
   @keyframes growx { from { transform:scaleX(0); } }
   @keyframes growy { from { transform:scaleY(0); } }
@@ -214,7 +214,7 @@
   @keyframes draw { to { stroke-dashoffset:0; } }
   .rv { animation:rise .7s var(--ease) both; animation-delay:calc(var(--d, 0) * 90ms); }
   [data-panel]:not([hidden]) { animation:rise .5s var(--ease) both; }
-  .anim > .match, .anim > .evs > .ev, .anim > .day { animation:rise .55s var(--ease) both; animation-delay:calc(var(--i, 0) * 45ms); }
+  .anim > .match, .anim > .day { animation:rise .55s var(--ease) both; animation-delay:calc(var(--i, 0) * 45ms); }
   .anim .pbar span, .anim .mbar span { animation:growx 1s var(--ease) both; animation-delay:calc(var(--i, 0) * 45ms + 180ms); }
   .court .dr { stroke-dasharray:1; stroke-dashoffset:1; animation:draw 2.2s var(--ease) .2s forwards; }
   svg.a .draw { stroke-dasharray:1; stroke-dashoffset:1; animation:draw 1.3s var(--ease) forwards; }
@@ -255,6 +255,19 @@
   /* shimmer sweeping across the live label */
   .shimmer { background:linear-gradient(100deg, var(--accent) 40%, var(--ink) 50%, var(--accent) 60%); background-size:300% 100%; -webkit-background-clip:text; background-clip:text; color:transparent; animation:shim 3.2s linear infinite; }
   @keyframes shim { from { background-position:100% 0; } to { background-position:0 0; } }
+
+  /* physical: springs, tilt, ripple */
+  .rip { animation:ripple .75s cubic-bezier(.34,1.56,.64,1) both; animation-delay:var(--rd, 0ms); }
+  @keyframes ripple { from { opacity:0; scale:.86; } }
+  .detail.unfold { transform-origin:top; animation:unfold .6s cubic-bezier(.34,1.56,.64,1) both; }
+  .detail.unfold > div { animation:rise .55s var(--ease) both; }
+  .detail.unfold > div:nth-child(2) { animation-delay:80ms; } .detail.unfold > div:nth-child(3) { animation-delay:160ms; }
+  @keyframes unfold { from { opacity:0; scale:1 .92; } }
+  .match:has(.unfold) .more i { animation:pop .5s cubic-bezier(.34,1.56,.64,1); }
+  @media (hover:hover) {
+    .match, .ev { transition:border-color .3s, background-color .3s, transform .7s cubic-bezier(.34,1.56,.64,1); }
+    .match.lit:not(.open), .ev.lit { transform:perspective(1100px) rotateX(var(--rx, 0deg)) rotateY(var(--ry, 0deg)) translateY(-2px); transition:border-color .3s, background-color .3s, transform .15s ease-out; }
+  }
 
   /* big screens */
   @media (min-width:1800px) { .wrap { max-width:1400px; } body { font-size:15.5px; } }
@@ -537,15 +550,32 @@ $("tiles").innerHTML = [
 $("updated").textContent = `Updated ${fmtTime(DATA.updated)} · refreshes every 6 hours · built from ${DATA.history_matches.toLocaleString()} matches (men since 2014, women since 2023)`;
 /* floodlights: spotlight follows the cursor on cards; on the stat strip it spans every tile */
 if (matchMedia("(hover:hover)").matches) {
-  let lit = [], raf = 0, pe;
+  let lit = [], raf = 0, pe, mag = null;
   const update = () => { raf = 0;
     const el = pe && pe.target.closest ? pe.target.closest(".match,.ev,.panel,.tile") : null;
     const set = !el ? [] : el.classList.contains("tile") ? [...el.parentNode.children] : [el];
     lit.forEach(x => set.includes(x) || x.classList.remove("lit"));
     set.forEach(x => { const r = x.getBoundingClientRect(); x.style.setProperty("--x", pe.clientX - r.left + "px"); x.style.setProperty("--y", pe.clientY - r.top + "px"); x.classList.add("lit"); });
-    lit = set; };
+    lit = set;
+    /* physical: cards tilt toward the cursor and spring back flat when it leaves */
+    if (!RM && el && !el.classList.contains("tile") && !el.classList.contains("panel")) { const r = el.getBoundingClientRect();
+      el.style.setProperty("--rx", ((.5 - (pe.clientY - r.top) / r.height) * 4).toFixed(2) + "deg");
+      el.style.setProperty("--ry", (((pe.clientX - r.left) / r.width - .5) * 3).toFixed(2) + "deg"); }
+    /* physical: buttons lean toward the cursor like a magnet */
+    const m = !RM && pe && pe.target.closest ? pe.target.closest(".icon-btn, a.chip") : null;
+    if (mag && mag !== m) mag.style.translate = "";
+    if (m) { const r = m.getBoundingClientRect(); m.style.translate = `${((pe.clientX - r.left - r.width / 2) * .3).toFixed(1)}px ${((pe.clientY - r.top - r.height / 2) * .4).toFixed(1)}px`; }
+    mag = m; };
   addEventListener("pointermove", e => { pe = e; raf ||= requestAnimationFrame(update); }, {passive: true});
   document.addEventListener("pointerleave", () => { pe = null; raf ||= requestAnimationFrame(update); });
+}
+/* physical: items pop in as a ripple spreading out from the centre of their box */
+function ripple(box, sel) {
+  if (RM || !box) return;
+  const b = box.getBoundingClientRect(), cx = b.left + b.width / 2, cy = b.top + Math.max(0, Math.min(b.height, innerHeight - b.top)) / 2;
+  box.querySelectorAll(sel).forEach(el => { const r = el.getBoundingClientRect();
+    el.style.setProperty("--rd", Math.min(900, Math.hypot(r.left + r.width / 2 - cx, r.top + r.height / 2 - cy) * .6).toFixed(0) + "ms");
+    el.classList.remove("rip"); void el.offsetWidth; el.classList.add("rip"); });
 }
 /* live-feeling header line: how long ago, and when the next refresh lands */
 function tickAgo() {
@@ -598,7 +628,7 @@ function matchCard(m, idx, pos = 0) {
         ${Math.abs(m.market_a - pa) >= 10 ? `<span class="chip" title="Model and bookmakers disagree by 10+ points">Big gap</span>` : ""}</div>` : ""}
       <div class="more"><i aria-hidden="true">→</i>${open ? "Hide details" : "Why, rating history and head to head"}</div>
     </div>
-    ${open ? `<div class="detail">
+    ${open ? `<div class="detail${state.justOpened === idx && !RM ? " unfold" : ""}">
       <div><h3>Biggest reasons</h3>${whyBars(m)}</div>
       <div><h3>Rating over their recent matches</h3>
         <div class="legend"><span><i style="background:var(--a)"></i>${esc(m.a.name)}</span><span><i style="background:var(--b)"></i>${esc(m.b.name)}</span></div>
@@ -655,6 +685,7 @@ function renderEvents() {
       <ol>${e.favourites.map(f => `<li><div><span>${esc(f.name)} <span class="sub">${esc(f.country)}</span></span><span>${form(f.form)} <b style="font-variant-numeric:tabular-nums">${f.rating}</b></span></div></li>`).join("")}</ol>
     </div>`).join("") + `</div>`).join("") || `<div class="empty" style="margin-top:12px">No tournaments for this filter.</div>`;
   $("evlist").querySelectorAll("[data-ev]").forEach(a => a.onclick = () => { $("q").value = a.dataset.ev; });
+  ripple($("evlist"), ".ev");
 }
 seg($("tourSeg2"), TOUR_OPTS, "", v => { state.tour2 = v; renderEvents(); });
 $("q2").addEventListener("input", renderEvents);
@@ -771,7 +802,7 @@ function show(tab) {
   if (tab === "events") renderEvents();
   if (tab === "accuracy") renderLast100();
   drawAll();
-  if (!$("tiles").hidden) countUp($("tiles"));
+  if (!$("tiles").hidden) { countUp($("tiles")); ripple($("tiles"), ".tile"); }
   if (tab === "accuracy") countUp($("liveBody"));
   ANIM = false; shown = true;
 }
