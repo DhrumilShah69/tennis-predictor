@@ -239,7 +239,8 @@
     nav button[aria-selected="true"] { color:var(--accent); }
     nav button[aria-selected="true"]::before { content:""; position:absolute; top:-5px; left:30%; right:30%; height:2px; background:var(--accent); }
     nav .inkbar, nav .hopball { display:none; }
-    .court { display:none; }
+    /* phones: court sits faintly behind the heading, rally keeps playing */
+    .court { right:-24px; top:10px; width:min(400px, 92%); opacity:.4; }
     .hero { padding:26px 0 4px; } .hero h1 { margin-top:10px; }
     .tiles { margin:20px 0 4px; }
     .tile { flex-basis:40%; padding:14px; } .tile .v { font-size:28px; margin:8px 0 4px; } .tile .s { font-size:11.5px; }
@@ -371,11 +372,12 @@ const form = f => `<span class="form" aria-label="form ${esc(f)}">${[...(f||"")]
 const css = v => getComputedStyle(document.documentElement).getPropertyValue(v).trim();
 const bt = DATA.backtest;
 
-/* theme: OS default, toggle remembered */
+/* theme: always opens in night mode; the toggle only lasts for this tab (survives the 30-min auto refresh) */
 const setTheme = t => { document.documentElement.dataset.theme = t; document.querySelector('meta[name="theme-color"]').content = t === "dark" ? "#0b1310" : "#f3f1ea"; };
-setTheme(localStorage.getItem("theme") || "dark");
+localStorage.removeItem("theme"); // old builds saved the choice forever
+setTheme(sessionStorage.getItem("theme") || "dark");
 $("theme").onclick = () => { const t = document.documentElement.dataset.theme === "dark" ? "light" : "dark";
-  setTheme(t); localStorage.setItem("theme", t); drawAll(); };
+  setTheme(t); sessionStorage.setItem("theme", t); drawAll(); };
 
 /* motion helpers: ANIM is true only while a tab is being shown, so resizes and theme flips redraw without replaying */
 const RM = matchMedia("(prefers-reduced-motion: reduce)").matches;
