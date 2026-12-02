@@ -45,6 +45,22 @@
   nav button:hover { color:var(--ink); }
   nav button[aria-selected="true"] { color:var(--ink); }
   nav .inkbar { position:absolute; bottom:0; left:0; height:2px; width:0; background:var(--accent); transition:transform .45s var(--ease), width .45s var(--ease); pointer-events:none; }
+  nav .hopball { position:absolute; bottom:2px; left:0; width:7px; height:7px; border-radius:50%; background:var(--accent); pointer-events:none; opacity:0; }
+  .court .rb { fill:var(--accent); stroke:none; }
+  .court .rs { fill:var(--ink); opacity:.22; stroke:none; }
+  .court .rr { fill:none; stroke:var(--accent); stroke-width:1; }
+  .pbar { position:relative; }
+  .pball { position:absolute; top:50%; width:12px; height:12px; margin:-6px 0 0 -6px; border-radius:50%; background:var(--accent); border:2px solid var(--card); pointer-events:none; }
+  .anim .pball { animation:drop 1.1s linear both; animation-delay:calc(var(--i, 0) * 45ms + 850ms); }
+  @keyframes drop {
+    0% { transform:translateY(-34px); opacity:0; animation-timing-function:cubic-bezier(.5,0,1,1); }
+    8% { opacity:1; }
+    38% { transform:translateY(0); animation-timing-function:cubic-bezier(0,0,.5,1); }
+    56% { transform:translateY(-12px); animation-timing-function:cubic-bezier(.5,0,1,1); }
+    74% { transform:translateY(0); animation-timing-function:cubic-bezier(0,0,.5,1); }
+    85% { transform:translateY(-4px); animation-timing-function:cubic-bezier(.5,0,1,1); }
+    94%, 100% { transform:translateY(0); opacity:1; }
+  }
   .icon-btn { border:1px solid var(--line2); background:none; color:var(--ink2); border-radius:99px; width:38px; height:38px; cursor:pointer; flex:none; display:grid; place-items:center; transition:border-color .25s, color .25s, transform .4s var(--ease); }
   .icon-btn:hover { border-color:var(--accent); color:var(--accent); transform:rotate(180deg); }
   .icon-btn svg { width:16px; height:16px; }
@@ -222,7 +238,7 @@
     nav button .ic { display:block; width:20px; height:20px; }
     nav button[aria-selected="true"] { color:var(--accent); }
     nav button[aria-selected="true"]::before { content:""; position:absolute; top:-5px; left:30%; right:30%; height:2px; background:var(--accent); }
-    nav .inkbar { display:none; }
+    nav .inkbar, nav .hopball { display:none; }
     .court { display:none; }
     .hero { padding:26px 0 4px; } .hero h1 { margin-top:10px; }
     .tiles { margin:20px 0 4px; }
@@ -255,7 +271,7 @@
     <button role="tab" data-tab="rankings"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 20V11M12 20V4M19 20v-6"/></svg>Rankings</button>
     <button role="tab" data-tab="accuracy"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.5 17l5-5 4 3 7.5-8"/><path d="M15 7h5v5"/></svg>Accuracy</button>
     <button role="tab" data-tab="model"><svg class="ic" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg>How it works</button>
-    <span class="inkbar" id="inkbar" aria-hidden="true"></span>
+    <span class="inkbar" id="inkbar" aria-hidden="true"></span><span class="hopball" id="hopball" aria-hidden="true"></span>
   </nav>
   <button class="icon-btn" id="theme" title="Light / dark" aria-label="Switch light or dark"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M12 3.5a8.5 8.5 0 0 1 0 17z" fill="currentColor"/></svg></button>
 </div></div>
@@ -268,6 +284,7 @@
       <line class="dr" pathLength="1" x1="125" y1="37" x2="125" y2="203"/><line class="dr" pathLength="1" x1="395" y1="37" x2="395" y2="203"/>
       <line class="dr" pathLength="1" x1="125" y1="120" x2="395" y2="120"/>
       <line class="dr net" pathLength="1" x1="260" y1="2" x2="260" y2="238"/>
+      <g id="rally"></g>
     </svg>
     <div class="kicker lab rv" style="--d:0"><span class="live"><span class="pulse" aria-hidden="true"></span>Live model</span><span id="ago"></span></div>
     <h1 id="title" class="rv" style="--d:1">Upcoming matches</h1>
@@ -506,7 +523,7 @@ function matchCard(m, idx, pos = 0) {
         <div class="pn r">${esc(m.b.name)}<span class="dot" style="background:var(--b);margin:0 0 0 6px"></span><small>${form(m.b.form)} · Elo ${m.b.elo} · ${esc(m.b.country)}</small></div>
       </div>
       <div class="vs" style="margin-top:10px"><span class="pct${favA ? " fav" : ""}" data-count>${pa}<sup>%</sup></span><span></span><span class="pct r${favA ? "" : " fav"}" data-count>${pb}<sup>%</sup></span></div>
-      <div class="pbar" aria-label="${esc(m.a.name)} ${pa}%, ${esc(m.b.name)} ${pb}%"><span style="width:${pa}%"></span><span style="width:${pb}%"></span></div>
+      <div class="pbar" aria-label="${esc(m.a.name)} ${pa}%, ${esc(m.b.name)} ${pb}%"><span style="width:${pa}%"></span><span style="width:${pb}%"></span><i class="pball" style="left:${pa}%" aria-hidden="true"></i></div>
       ${m.market_a != null ? `<div class="mkt" title="Bookmakers' average chance, margin removed"><span>Bookmakers (${m.books})</span><b>${m.market_a}%</b>
         <span class="mbar"><span style="width:${m.market_a}%"></span><span style="width:${100 - m.market_a}%"></span></span><b>${(100 - m.market_a).toFixed(1)}%</b>
         ${Math.abs(m.market_a - pa) >= 10 ? `<span class="chip" title="Model and bookmakers disagree by 10+ points">Big gap</span>` : ""}</div>` : ""}
@@ -679,7 +696,7 @@ function show(tab) {
   document.querySelectorAll("#tabs button").forEach(b => b.setAttribute("aria-selected", b.dataset.tab === tab));
   $("title").textContent = TITLES[tab];
   $("tiles").hidden = !["matches", "accuracy"].includes(tab);
-  moveInk();
+  moveInk(true);
   ANIM = !RM;
   if (!RM && shown) $("title").animate([{opacity: 0, transform: "translateY(10px)"}, {opacity: 1, transform: "none"}], {duration: 550, easing: "cubic-bezier(.2,.7,.2,1)"});
   if (tab === "events") renderEvents();
@@ -690,14 +707,73 @@ function show(tab) {
   ANIM = false; shown = true;
 }
 let shown = false;
-function moveInk() {
-  const b = document.querySelector('#tabs button[aria-selected="true"]'), ink = $("inkbar"); if (!b) return;
+let hopX = null;
+function moveInk(hop) {
+  const b = document.querySelector('#tabs button[aria-selected="true"]'), ink = $("inkbar"), ball = $("hopball"); if (!b) return;
   ink.style.width = b.offsetWidth - 24 + "px"; ink.style.transform = `translateX(${b.offsetLeft + 12}px)`;
+  /* a small ball hops from the old tab to the new one and settles on the line */
+  const x = b.offsetLeft + b.offsetWidth / 2 - 3.5;
+  if (hop && hopX != null && Math.abs(x - hopX) > 2 && !RM) {
+    const mid = (x + hopX) / 2, up = Math.min(22, 8 + Math.abs(x - hopX) / 20);
+    ball.animate([{transform: `translate(${hopX}px,0)`}, {transform: `translate(${mid}px,-${up}px)`, easing: "cubic-bezier(.5,0,1,1)"},
+      {transform: `translate(${x}px,0)`, offset: .78, easing: "cubic-bezier(0,0,.5,1)"}, {transform: `translate(${x}px,-5px)`, offset: .9, easing: "cubic-bezier(.5,0,1,1)"},
+      {transform: `translate(${x}px,0)`}], {duration: 650, easing: "cubic-bezier(0,0,.5,1)"});
+  }
+  ball.style.transform = `translate(${x}px,0)`; ball.style.opacity = 1; hopX = x;
 }
+
+/* logo ball bounces when clicked */
+document.querySelector(".brand").addEventListener("click", () => { if (!RM) document.querySelector(".brand .ball").animate(
+  [{transform: "translateY(0) rotate(0)"}, {transform: "translateY(-12px) rotate(160deg)", offset: .3}, {transform: "translateY(0) rotate(260deg)", offset: .55},
+   {transform: "translateY(-5px) rotate(320deg)", offset: .75}, {transform: "translateY(0) rotate(360deg)"}], {duration: 800, easing: "ease-out"}); });
+
+/* hero rally: a ball trades shots across the court drawing, seen from above.
+   Ground spot moves in a straight line, height is a parabola shown by lifting the ball off its shadow. */
+(() => {
+  const svg = document.querySelector(".court"), g = $("rally");
+  if (RM || !svg || !g) return;
+  const NS = "http://www.w3.org/2000/svg", mk = (tag, a) => { const e = document.createElementNS(NS, tag); for (const k in a) e.setAttribute(k, a[k]); return e; };
+  const shadow = mk("ellipse", {class: "rs", rx: 5, ry: 2.4, cx: -50, cy: -50}), ball = mk("circle", {class: "rb", r: 5, cx: -50, cy: -50});
+  g.append(shadow, ball);
+  const rnd = (a, b) => a + Math.random() * (b - a), lerp = (a, b, k) => ({x: a.x + (b.x - a.x) * k, y: a.y + (b.y - a.y) * k});
+  let visible = true, pos, goingRight, shotsLeft, shot = null, restAt = performance.now() + 2600;
+  new IntersectionObserver(es => visible = es[0].isIntersecting).observe(svg);
+  const ring = p => { const c = mk("circle", {class: "rr", cx: p.x, cy: p.y, r: 3}); g.prepend(c);
+    c.animate([{r: 3, opacity: .9}, {r: 16, opacity: 0}], {duration: 900, easing: "ease-out"}).onfinish = () => c.remove(); };
+  const serve = () => { goingRight = Math.random() < .5; pos = {x: goingRight ? 18 : 502, y: rnd(60, 130)}; shotsLeft = 3 + Math.floor(Math.random() * 5); };
+  const next = now => {
+    const last = --shotsLeft <= 0, dir = goingRight ? 1 : -1;
+    const bounce = {x: 260 + dir * rnd(60, 125), y: rnd(42, 150)};
+    const to = last ? {x: 260 + dir * 330, y: bounce.y + rnd(-20, 20)} : {x: 260 + dir * rnd(185, 245), y: bounce.y + rnd(-15, 15)};
+    shot = {from: pos, bounce, to, last, t0: now, d1: rnd(650, 900), d2: last ? 900 : 360, h: rnd(24, 38), rung: false};
+  };
+  const draw = (p, h) => { const r = 4.6 + h * .045;
+    ball.setAttribute("cx", p.x); ball.setAttribute("cy", p.y - h); ball.setAttribute("r", r);
+    shadow.setAttribute("cx", p.x); shadow.setAttribute("cy", p.y + 2); shadow.setAttribute("rx", 5 - h * .05); };
+  const frame = now => {
+    requestAnimationFrame(frame);
+    if (!visible || document.hidden) { if (shot) shot.t0 += 16; return; }
+    if (!shot) {
+      if (now < restAt) return;
+      if (pos == null || shotsLeft <= 0) serve();
+      ball.style.opacity = shadow.style.opacity = ""; next(now);
+    }
+    const s = shot, e = now - s.t0;
+    const HIT = 10; /* racket contact height */
+    if (e < s.d1) { const k = e / s.d1; draw(lerp(s.from, s.bounce, k), HIT * (1 - k) + s.h * 4 * k * (1 - k)); return; }
+    if (!s.rung) { s.rung = true; ring(s.bounce); }
+    const k = Math.min(1, (e - s.d1) / s.d2), h2 = s.h * .45;
+    draw(lerp(s.bounce, s.to, k), (s.last ? 0 : HIT * k) + h2 * 4 * k * (1 - k));
+    if (s.last) ball.style.opacity = shadow.style.opacity = String(1 - k);
+    if (k >= 1) { pos = s.to; goingRight = !goingRight; shot = null;
+      if (s.last) { pos = null; restAt = now + rnd(1800, 3200); } }
+  };
+  requestAnimationFrame(frame);
+})();
 document.querySelectorAll("#tabs button").forEach(b => b.onclick = () => { location.hash = b.dataset.tab; });
 addEventListener("hashchange", () => show(location.hash.slice(1)));
-let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { drawAll(); moveInk(); }, 150); });
-document.fonts?.ready.then(moveInk);
+let rz; addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => { drawAll(); moveInk(false); }, 150); });
+document.fonts?.ready.then(() => moveInk(false));
 show(location.hash.slice(1));
 </script>
 </body>
