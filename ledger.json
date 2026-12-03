@@ -204,7 +204,10 @@
    "age": 0.022
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Katarina Zavatska",
+  "correct": true,
+  "score": "6.0-4.0 6.0-1.0"
  },
  "186869": {
   "date": "2026-11-30T10:30Z",
@@ -319,7 +322,10 @@
    "age": -0.161
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Veronika Podrez",
+  "correct": false,
+  "score": "7.0-5.0 6.0-2.0"
  },
  "186864": {
   "date": "2026-12-01T10:30Z",
@@ -1183,7 +1189,10 @@
    "age": -0.315
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Zhang Shuai",
+  "correct": true,
+  "score": "6.0-2.0 6.0-1.0"
  },
  "186859": {
   "date": "2026-12-02T13:00Z",
@@ -1207,7 +1216,10 @@
    "games_3d": -0.04
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Teodora Kostovic",
+  "correct": true,
+  "score": "7.0-6.0 3.0-6.0 6.0-2.0"
  },
  "186855": {
   "date": "2026-12-02T19:30Z",
@@ -1234,7 +1246,10 @@
    "rest_days": 0.028
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Elena Pridankina",
+  "correct": true,
+  "score": "6.0-2.0 3.0-6.0 6.0-4.0"
  },
  "186865": {
   "date": "2026-12-02T14:30Z",
@@ -1261,7 +1276,10 @@
    "rest_days": 0.121
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Sonay Kartal",
+  "correct": true,
+  "score": "4.0-6.0 7.0-5.0 6.0-1.0"
  },
  "186911": {
   "date": "2026-12-02T15:30Z",
@@ -1292,7 +1310,10 @@
    "rest_days": -0.153
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Ipek Oz",
+  "correct": false,
+  "score": "4.0-6.0 6.0-3.0 7.0-6.0"
  },
  "186905": {
   "date": "2026-12-02T15:30Z",
@@ -1321,7 +1342,10 @@
    "rest_days": -0.164
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Anastasia Zolotareva",
+  "correct": false,
+  "score": "6.0-2.0 7.0-5.0"
  },
  "186912": {
   "date": "2026-12-02T17:00Z",
@@ -1349,37 +1373,39 @@
    "rest_days": -0.115
   },
   "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "model": "2026-12-02T08:53+00:00",
+  "winner": "Julia Riera",
+  "correct": true,
+  "score": "6.0-4.0 6.0-1.0"
  },
  "186914": {
-  "date": "2026-12-02T17:00Z",
+  "date": "2026-12-03T16:30Z",
   "tour": "WTA",
   "event": "Quito Open",
   "round": "Round 2",
   "surface": "hard",
   "a": "Laura Pigossi",
   "b": "Tatjana Maria",
-  "prob_a": 15.4,
+  "prob_a": 13.4,
   "market_a": null,
   "contrib": {
-   "elo": -1.194,
-   "surface_elo": -0.4,
-   "form_last10": 0.22,
-   "best_of_3_skill": 0.064,
+   "elo": -1.205,
+   "surface_elo": -0.397,
+   "form_last10": 0.221,
+   "best_of_3_skill": 0.065,
    "this_tournament": 0.023,
    "experience": -0.095,
-   "games_share": 0.441,
-   "games_share_vs_expected": -0.55,
-   "peak_elo": -0.374,
-   "age": 0.124,
-   "back_to_back": 0.164,
+   "games_share": 0.452,
+   "games_share_vs_expected": -0.556,
+   "peak_elo": -0.375,
+   "age": 0.126,
    "rest_days": -0.135
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  },
  "186857": {
-  "date": "2026-12-03T05:00Z",
+  "date": "2026-12-03T19:30Z",
   "tour": "WTA",
   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
   "round": "Round 2",
@@ -1391,18 +1417,18 @@
   "contrib": {
    "elo": 0.029,
    "form_last10": -0.11,
-   "tiebreaks": -0.023,
+   "tiebreaks": -0.024,
    "this_tournament": 0.021,
    "experience": -0.289,
-   "games_share": 0.08,
-   "games_share_vs_expected": -0.126,
+   "games_share": 0.082,
+   "games_share_vs_expected": -0.127,
    "peak_elo": -0.076
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  },
  "186874": {
-  "date": "2026-12-03T05:00Z",
+  "date": "2026-12-03T12:00Z",
   "tour": "WTA",
   "event": "Open Angers Loire Tr\u00e9laz\u00e9",
   "round": "Round 2",
@@ -1412,48 +1438,48 @@
   "prob_a": 47.3,
   "market_a": null,
   "contrib": {
-   "elo": -0.088,
+   "elo": -0.089,
    "surface_elo": -0.041,
    "form_last10": 0.055,
-   "best_of_3_skill": 0.049,
+   "best_of_3_skill": 0.05,
    "experience": -0.204,
-   "games_share": -0.188,
-   "games_share_vs_expected": 0.346,
+   "games_share": -0.193,
+   "games_share_vs_expected": 0.35,
    "peak_elo": -0.076,
-   "age": 0.1,
+   "age": 0.101,
    "rest_days": -0.072
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  },
  "186913": {
-  "date": "2026-12-03T05:00Z",
+  "date": "2026-12-03T15:00Z",
   "tour": "WTA",
   "event": "Quito Open",
   "round": "Round 2",
   "surface": "hard",
   "a": "Miriana Tona",
   "b": "Marie Vogt",
-  "prob_a": 40.8,
+  "prob_a": 40.7,
   "market_a": null,
   "contrib": {
-   "elo": -0.386,
-   "surface_elo": -0.099,
+   "elo": -0.389,
+   "surface_elo": -0.098,
    "form_last10": 0.055,
    "fatigue_7d": -0.034,
    "experience": 0.282,
-   "games_share": 0.294,
-   "games_share_vs_expected": -0.357,
-   "peak_elo": -0.193,
-   "age": -0.179,
-   "games_3d": 0.054,
-   "qualifier": 0.23
+   "games_share": 0.302,
+   "games_share_vs_expected": -0.361,
+   "peak_elo": -0.194,
+   "age": -0.182,
+   "games_3d": 0.053,
+   "qualifier": 0.232
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  },
  "186910": {
-  "date": "2026-12-03T05:00Z",
+  "date": "2026-12-03T15:00Z",
   "tour": "WTA",
   "event": "Quito Open",
   "round": "Round 2",
@@ -1463,23 +1489,23 @@
   "prob_a": 49.9,
   "market_a": null,
   "contrib": {
-   "elo": -0.523,
-   "surface_elo": -0.092,
+   "elo": -0.528,
+   "surface_elo": -0.091,
    "form_last10": 0.11,
-   "best_of_3_skill": 0.14,
+   "best_of_3_skill": 0.142,
    "this_tournament": -0.022,
-   "experience": 0.378,
-   "games_share": 0.216,
-   "games_share_vs_expected": -0.329,
-   "peak_elo": -0.062,
+   "experience": 0.377,
+   "games_share": 0.222,
+   "games_share_vs_expected": -0.333,
+   "peak_elo": -0.063,
    "games_14d": -0.048,
-   "qualifier": 0.23
+   "qualifier": 0.232
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  },
  "186908": {
-  "date": "2026-12-03T05:00Z",
+  "date": "2026-12-03T15:00Z",
   "tour": "WTA",
   "event": "Quito Open",
   "round": "Round 2",
@@ -1489,48 +1515,129 @@
   "prob_a": 29.9,
   "market_a": null,
   "contrib": {
-   "elo": -0.345,
-   "surface_elo": -0.184,
-   "form_last10": 0.22,
-   "best_of_3_skill": 0.102,
-   "this_tournament": -0.028,
-   "experience": -0.416,
-   "games_share_vs_expected": -0.376,
+   "elo": -0.348,
+   "surface_elo": -0.182,
+   "form_last10": 0.221,
+   "best_of_3_skill": 0.103,
+   "this_tournament": -0.027,
+   "experience": -0.415,
+   "games_share_vs_expected": -0.38,
    "peak_elo": 0.082,
-   "age": 0.127,
+   "age": 0.128,
    "games_14d": -0.054
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  },
  "186909": {
-  "date": "2026-12-03T05:00Z",
+  "date": "2026-12-03T15:00Z",
   "tour": "WTA",
   "event": "Quito Open",
   "round": "Round 2",
   "surface": "hard",
   "a": "Darja Semenistaja",
   "b": "Fernanda Labrana",
-  "prob_a": 72.9,
+  "prob_a": 73.0,
   "market_a": null,
   "contrib": {
-   "elo": 0.274,
-   "surface_elo": 0.083,
+   "elo": 0.276,
+   "surface_elo": 0.082,
    "form_last10": 0.055,
-   "best_of_3_skill": -0.065,
+   "best_of_3_skill": -0.066,
    "tiebreaks": -0.033,
    "this_tournament": -0.039,
    "fatigue_7d": -0.034,
    "experience": 0.502,
-   "games_share": 0.033,
-   "games_share_vs_expected": -0.312,
+   "games_share": 0.034,
+   "games_share_vs_expected": -0.316,
    "peak_elo": 0.22,
    "age": 0.063,
    "games_3d": 0.036,
    "games_14d": -0.039,
-   "qualifier": 0.23
+   "qualifier": 0.232
   },
-  "made_at": "2026-12-02T08:53+00:00",
-  "model": "2026-12-02T08:53+00:00"
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
+ },
+ "186861": {
+  "date": "2026-12-03T10:00Z",
+  "tour": "WTA",
+  "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+  "round": "Round 2",
+  "surface": "hard",
+  "a": "Weronika Falkowska",
+  "b": "Veronika Podrez",
+  "prob_a": 49.3,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.113,
+   "surface_elo": 0.088,
+   "form_last10": -0.055,
+   "best_of_3_skill": -0.058,
+   "deciding_set": 0.022,
+   "experience": 0.025,
+   "games_share": -0.178,
+   "games_share_vs_expected": 0.605,
+   "peak_elo": -0.249,
+   "age": -0.117,
+   "back_to_back": 0.158,
+   "rest_days": -0.153
+  },
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
+ },
+ "186863": {
+  "date": "2026-12-03T18:00Z",
+  "tour": "WTA",
+  "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+  "round": "Round 2",
+  "surface": "hard",
+  "a": "Clara Burel",
+  "b": "Katarina Zavatska",
+  "prob_a": 79.7,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.906,
+   "surface_elo": 0.468,
+   "form_last10": -0.276,
+   "best_of_3_skill": -0.069,
+   "experience": 0.072,
+   "games_share": -0.361,
+   "games_share_vs_expected": 0.534,
+   "peak_elo": 0.233,
+   "age": 0.02,
+   "games_3d": -0.049,
+   "rest_days": -0.118
+  },
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
+ },
+ "186916": {
+  "date": "2026-12-04T05:00Z",
+  "tour": "WTA",
+  "event": "Quito Open",
+  "round": "Quarterfinal",
+  "surface": "hard",
+  "a": "Ipek Oz",
+  "b": "Julia Riera",
+  "prob_a": 35.0,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.496,
+   "surface_elo": -0.045,
+   "form_last10": 0.11,
+   "best_of_3_skill": 0.027,
+   "this_tournament": 0.027,
+   "fatigue_7d": -0.051,
+   "experience": -0.152,
+   "games_share": 0.039,
+   "games_share_vs_expected": 0.203,
+   "peak_elo": -0.153,
+   "age": -0.052,
+   "games_3d": -0.071,
+   "games_14d": -0.03
+  },
+  "made_at": "2026-12-03T07:26+00:00",
+  "model": "2026-12-03T07:26+00:00"
  }
 }
