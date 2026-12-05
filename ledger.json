@@ -1912,7 +1912,10 @@
    "games_14d": 0.078
   },
   "made_at": "2026-12-05T07:50+00:00",
-  "model": "2026-12-05T07:50+00:00"
+  "model": "2026-12-05T07:50+00:00",
+  "winner": "Ipek Oz",
+  "correct": true,
+  "score": "6.0-3.0 6.0-2.0"
  },
  "186918": {
   "date": "2026-12-05T17:00Z",
@@ -1935,7 +1938,10 @@
    "games_3d": 0.022
   },
   "made_at": "2026-12-05T07:50+00:00",
-  "model": "2026-12-05T07:50+00:00"
+  "model": "2026-12-05T07:50+00:00",
+  "winner": "Darja Semenistaja",
+  "correct": true,
+  "score": "6.0-2.0 7.0-5.0"
  },
  "186875": {
   "date": "2026-12-05T14:00Z",
@@ -1961,7 +1967,10 @@
    "games_3d": 0.045
   },
   "made_at": "2026-12-05T07:50+00:00",
-  "model": "2026-12-05T07:50+00:00"
+  "model": "2026-12-05T07:50+00:00",
+  "winner": "Aliona Falei",
+  "correct": false,
+  "score": "7.0-5.0 6.0-3.0"
  },
  "186876": {
   "date": "2026-12-05T15:30Z",
@@ -1988,6 +1997,64 @@
    "games_3d": 0.063
   },
   "made_at": "2026-12-05T07:50+00:00",
-  "model": "2026-12-05T07:50+00:00"
+  "model": "2026-12-05T07:50+00:00",
+  "winner": "Clara Burel",
+  "correct": true,
+  "score": "5.0-7.0 6.0-4.0 7.0-6.0"
+ },
+ "186920": {
+  "date": "2026-12-06T05:00Z",
+  "tour": "WTA",
+  "event": "Quito Open",
+  "round": "Final",
+  "surface": "hard",
+  "a": "Darja Semenistaja",
+  "b": "Ipek Oz",
+  "prob_a": 44.1,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.087,
+   "surface_elo": -0.089,
+   "form_last10": 0.11,
+   "best_of_3_skill": -0.055,
+   "deciding_set": -0.023,
+   "tiebreaks": -0.051,
+   "experience": 0.203,
+   "games_share": 0.165,
+   "games_share_vs_expected": -0.596,
+   "peak_elo": 0.112,
+   "age": 0.058,
+   "games_3d": -0.111,
+   "games_14d": -0.05
+  },
+  "made_at": "2026-12-05T20:32+00:00",
+  "model": "2026-12-05T20:32+00:00"
+ },
+ "186881": {
+  "date": "2026-12-06T14:00Z",
+  "tour": "WTA",
+  "event": "Open Angers Loire Tr\u00e9laz\u00e9",
+  "round": "Final",
+  "surface": "hard",
+  "a": "Aliona Falei",
+  "b": "Clara Burel",
+  "prob_a": 33.7,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.44,
+   "surface_elo": -0.183,
+   "form_last10": 0.165,
+   "fatigue_7d": -0.034,
+   "experience": -0.191,
+   "games_share": 0.211,
+   "games_share_vs_expected": -0.203,
+   "peak_elo": -0.159,
+   "age": 0.055,
+   "games_1d": 0.058,
+   "games_3d": 0.085,
+   "games_14d": -0.038
+  },
+  "made_at": "2026-12-05T20:32+00:00",
+  "model": "2026-12-05T20:32+00:00"
  }
 }
