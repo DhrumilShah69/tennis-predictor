@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-05T20:32+00:00",
- "today": "2026-12-05",
+ "updated": "2026-12-06T07:38+00:00",
+ "today": "2026-12-06",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1345,
+   "matches": 1341,
    "share": 13.3,
    "accuracy": 86.5
   },
@@ -27,7 +27,7 @@
     "round": "Semifinal",
     "pick": "Clara Burel",
     "other": "Teodora Kostovic",
-    "prob": 63.2,
+    "prob": 63.1,
     "winner": "Clara Burel",
     "correct": true
    },
@@ -38,7 +38,7 @@
     "round": "Semifinal",
     "pick": "Ipek Oz",
     "other": "Laura Pigossi",
-    "prob": 63.4,
+    "prob": 63.3,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -49,7 +49,7 @@
     "round": "Semifinal",
     "pick": "Zhang Shuai",
     "other": "Aliona Falei",
-    "prob": 59.9,
+    "prob": 60.0,
     "winner": "Aliona Falei",
     "correct": false
    },
@@ -60,7 +60,7 @@
     "round": "Quarterfinal",
     "pick": "Teodora Kostovic",
     "other": "Weronika Falkowska",
-    "prob": 53.7,
+    "prob": 54.0,
     "winner": "Teodora Kostovic",
     "correct": true
    },
@@ -93,7 +93,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Pigossi",
     "other": "Marie Vogt",
-    "prob": 51.1,
+    "prob": 50.9,
     "winner": "Laura Pigossi",
     "correct": true
    },
@@ -115,7 +115,7 @@
     "round": "Quarterfinal",
     "pick": "Elena Pridankina",
     "other": "Aliona Falei",
-    "prob": 58.5,
+    "prob": 58.7,
     "winner": "Aliona Falei",
     "correct": false
    },
@@ -126,7 +126,7 @@
     "round": "Quarterfinal",
     "pick": "Darja Semenistaja",
     "other": "Diletta Cherubini",
-    "prob": 54.7,
+    "prob": 54.8,
     "winner": "Darja Semenistaja",
     "correct": true
    },
@@ -170,7 +170,7 @@
     "round": "Round 2",
     "pick": "Tatjana Maria",
     "other": "Laura Pigossi",
-    "prob": 85.3,
+    "prob": 85.2,
     "winner": "Laura Pigossi",
     "correct": false
    },
@@ -181,7 +181,7 @@
     "round": "Round 2",
     "pick": "Darja Semenistaja",
     "other": "Fernanda Labrana",
-    "prob": 74.4,
+    "prob": 74.2,
     "winner": "Darja Semenistaja",
     "correct": true
    },
@@ -192,7 +192,7 @@
     "round": "Round 2",
     "pick": "Diletta Cherubini",
     "other": "Abigail Rencheli",
-    "prob": 51.2,
+    "prob": 51.1,
     "winner": "Diletta Cherubini",
     "correct": true
    },
@@ -203,7 +203,7 @@
     "round": "Round 2",
     "pick": "Marie Vogt",
     "other": "Miriana Tona",
-    "prob": 55.6,
+    "prob": 55.7,
     "winner": "Marie Vogt",
     "correct": true
    },
@@ -214,7 +214,7 @@
     "round": "Round 2",
     "pick": "Valeriya Strakhova",
     "other": "Mell Reasco Gonzalez",
-    "prob": 67.0,
+    "prob": 67.1,
     "winner": "Valeriya Strakhova",
     "correct": true
    },
@@ -225,7 +225,7 @@
     "round": "Round 2",
     "pick": "Oceane Dodin",
     "other": "Mina Hodzic",
-    "prob": 54.3,
+    "prob": 54.2,
     "winner": "Mina Hodzic",
     "correct": false
    },
@@ -236,7 +236,7 @@
     "round": "Round 2",
     "pick": "Veronika Podrez",
     "other": "Weronika Falkowska",
-    "prob": 50.5,
+    "prob": 50.4,
     "winner": "Weronika Falkowska",
     "correct": false
    },
@@ -247,7 +247,7 @@
     "round": "Round 2",
     "pick": "Elena Pridankina",
     "other": "Lisa Pigato",
-    "prob": 63.6,
+    "prob": 63.7,
     "winner": "Elena Pridankina",
     "correct": true
    },
@@ -269,7 +269,7 @@
     "round": "Round 2",
     "pick": "Julia Riera",
     "other": "Carolina Alves",
-    "prob": 76.6,
+    "prob": 76.7,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -280,7 +280,7 @@
     "round": "Round 2",
     "pick": "Sonay Kartal",
     "other": "Greet Minnen",
-    "prob": 84.2,
+    "prob": 84.1,
     "winner": "Sonay Kartal",
     "correct": true
    },
@@ -291,7 +291,7 @@
     "round": "Round 2",
     "pick": "Polona Hercog",
     "other": "Ipek Oz",
-    "prob": 62.2,
+    "prob": 62.3,
     "winner": "Ipek Oz",
     "correct": false
    },
@@ -302,7 +302,7 @@
     "round": "Round 2",
     "pick": "Zhibek Kulambayeva",
     "other": "Anastasia Zolotareva",
-    "prob": 61.8,
+    "prob": 61.6,
     "winner": "Anastasia Zolotareva",
     "correct": false
    },
@@ -324,7 +324,7 @@
     "round": "Round 1",
     "pick": "Katarina Zavatska",
     "other": "Diana Martynov",
-    "prob": 63.7,
+    "prob": 63.8,
     "winner": "Katarina Zavatska",
     "correct": true
    },
@@ -357,7 +357,7 @@
     "round": "Round 1",
     "pick": "Alice Tubello",
     "other": "Oceane Dodin",
-    "prob": 76.3,
+    "prob": 76.2,
     "winner": "Oceane Dodin",
     "correct": false
    },
@@ -379,7 +379,7 @@
     "round": "Round 1",
     "pick": "Despina Papamichail",
     "other": "Miriana Tona",
-    "prob": 74.1,
+    "prob": 74.0,
     "winner": "Miriana Tona",
     "correct": false
    },
@@ -390,7 +390,7 @@
     "round": "Round 1",
     "pick": "Marie Vogt",
     "other": "Camila Romero",
-    "prob": 69.2,
+    "prob": 69.1,
     "winner": "Marie Vogt",
     "correct": true
    },
@@ -401,7 +401,7 @@
     "round": "Round 1",
     "pick": "Varvara Lepchenko",
     "other": "Abigail Rencheli",
-    "prob": 68.7,
+    "prob": 68.8,
     "winner": "Abigail Rencheli",
     "correct": false
    },
@@ -434,7 +434,7 @@
     "round": "Round 1",
     "pick": "Tatjana Maria",
     "other": "Sol Ailin Larraya Guidi",
-    "prob": 88.1,
+    "prob": 88.2,
     "winner": "Tatjana Maria",
     "correct": true
    },
@@ -456,7 +456,7 @@
     "round": "Round 1",
     "pick": "Lourdes Ayala",
     "other": "Fernanda Labrana",
-    "prob": 54.9,
+    "prob": 54.8,
     "winner": "Fernanda Labrana",
     "correct": false
    },
@@ -478,7 +478,7 @@
     "round": "Round 1",
     "pick": "Ipek Oz",
     "other": "Bianca Jolie Fernandez",
-    "prob": 78.5,
+    "prob": 78.4,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -489,7 +489,7 @@
     "round": "Round 1",
     "pick": "Aliona Falei",
     "other": "Alice Soulie",
-    "prob": 83.6,
+    "prob": 83.5,
     "winner": "Aliona Falei",
     "correct": true
    },
@@ -511,7 +511,7 @@
     "round": "Round 1",
     "pick": "Greet Minnen",
     "other": "Lidia Encheva",
-    "prob": 63.2,
+    "prob": 63.3,
     "winner": "Greet Minnen",
     "correct": true
    },
@@ -522,7 +522,7 @@
     "round": "Round 1",
     "pick": "Rositsa Dencheva",
     "other": "Weronika Falkowska",
-    "prob": 60.7,
+    "prob": 60.6,
     "winner": "Weronika Falkowska",
     "correct": false
    },
@@ -533,7 +533,7 @@
     "round": "Round 1",
     "pick": "Samira De Stefano",
     "other": "Mina Hodzic",
-    "prob": 53.8,
+    "prob": 53.7,
     "winner": "Mina Hodzic",
     "correct": false
    },
@@ -544,7 +544,7 @@
     "round": "Round 1",
     "pick": "Carolina Alves",
     "other": "Aran Teixido Garcia",
-    "prob": 57.5,
+    "prob": 57.4,
     "winner": "Carolina Alves",
     "correct": true
    },
@@ -555,7 +555,7 @@
     "round": "Round 1",
     "pick": "Laura Pigossi",
     "other": "Valentina Vargas",
-    "prob": 75.6,
+    "prob": 75.5,
     "winner": "Laura Pigossi",
     "correct": true
    },
@@ -577,7 +577,7 @@
     "round": "Round 1",
     "pick": "Sonay Kartal",
     "other": "Barbora Palicova",
-    "prob": 90.9,
+    "prob": 90.8,
     "winner": "Sonay Kartal",
     "correct": true
    },
@@ -588,7 +588,7 @@
     "round": "Qualifying Final",
     "pick": "Abigail Rencheli",
     "other": "Dulce Maria Villarreal",
-    "prob": 54.3,
+    "prob": 54.2,
     "winner": "Abigail Rencheli",
     "correct": true
    },
@@ -599,7 +599,7 @@
     "round": "Round 1",
     "pick": "Darya Khamutsianskaya",
     "other": "Jessika Ponchet",
-    "prob": 53.6,
+    "prob": 53.5,
     "winner": "Jessika Ponchet",
     "correct": false
    },
@@ -632,7 +632,7 @@
     "round": "Qualifying Final",
     "pick": "Ana Isabel Martin Morales",
     "other": "Alexandra Osborne",
-    "prob": 56.6,
+    "prob": 56.7,
     "winner": "Alexandra Osborne",
     "correct": false
    },
@@ -643,7 +643,7 @@
     "round": "Qualifying Final",
     "pick": "Marie Vogt",
     "other": "Tania Varela",
-    "prob": 78.6,
+    "prob": 78.5,
     "winner": "Marie Vogt",
     "correct": true
    },
@@ -654,7 +654,7 @@
     "round": "Qualifying Final",
     "pick": "Fernanda Labrana",
     "other": "Rafaella Bernal",
-    "prob": 56.5,
+    "prob": 56.6,
     "winner": "Fernanda Labrana",
     "correct": true
    },
@@ -665,7 +665,7 @@
     "round": "Round 1",
     "pick": "Anna-Lena Friedsam",
     "other": "Lisa Pigato",
-    "prob": 52.9,
+    "prob": 53.0,
     "winner": "Lisa Pigato",
     "correct": false
    },
@@ -687,7 +687,7 @@
     "round": "Round 1",
     "pick": "Jenny Lim",
     "other": "Sarah Iliev",
-    "prob": 52.8,
+    "prob": 52.7,
     "winner": "Sarah Iliev",
     "correct": false
    },
@@ -698,7 +698,7 @@
     "round": "Round 1",
     "pick": "Elena Pridankina",
     "other": "Valentina Ryser",
-    "prob": 74.6,
+    "prob": 74.5,
     "winner": "Elena Pridankina",
     "correct": true
    },
@@ -720,7 +720,7 @@
     "round": "Semifinal",
     "pick": "Julia Riera",
     "other": "Veronika Erjavec",
-    "prob": 56.4,
+    "prob": 56.0,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -731,7 +731,7 @@
     "round": "Semifinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Varvara Lepchenko",
-    "prob": 67.5,
+    "prob": 67.4,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -753,7 +753,7 @@
     "round": "Quarterfinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Maria Lourdes Carle",
-    "prob": 60.5,
+    "prob": 60.4,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -764,7 +764,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Samson",
     "other": "Varvara Lepchenko",
-    "prob": 61.5,
+    "prob": 61.4,
     "winner": "Varvara Lepchenko",
     "correct": false
    },
@@ -808,7 +808,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Nuria Brancaccio",
-    "prob": 66.4,
+    "prob": 66.3,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -830,7 +830,7 @@
     "round": "Round 2",
     "pick": "Julia Riera",
     "other": "Ipek Oz",
-    "prob": 70.4,
+    "prob": 70.3,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -841,7 +841,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Alicia Herrero Linana",
-    "prob": 53.4,
+    "prob": 53.5,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -863,7 +863,7 @@
     "round": "Round 1",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 66.4,
+    "prob": 66.3,
     "winner": "Nadia Podoroska",
     "correct": false
    },
@@ -874,7 +874,7 @@
     "round": "Round 1",
     "pick": "Irene Burillo",
     "other": "Lourdes Ayala",
-    "prob": 68.1,
+    "prob": 68.2,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -885,7 +885,7 @@
     "round": "Round 1",
     "pick": "Lucia Bronzetti",
     "other": "Alicia Herrero Linana",
-    "prob": 60.7,
+    "prob": 60.8,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -907,7 +907,7 @@
     "round": "Round 1",
     "pick": "Veronika Erjavec",
     "other": "Zhibek Kulambayeva",
-    "prob": 72.1,
+    "prob": 72.0,
     "winner": "Veronika Erjavec",
     "correct": true
    },
@@ -951,7 +951,7 @@
     "round": "Round 1",
     "pick": "Nuria Brancaccio",
     "other": "Anastasia Zolotareva",
-    "prob": 58.2,
+    "prob": 58.3,
     "winner": "Nuria Brancaccio",
     "correct": true
    },
@@ -962,7 +962,7 @@
     "round": "Round 1",
     "pick": "Ipek Oz",
     "other": "Alexandra Osborne",
-    "prob": 82.4,
+    "prob": 82.5,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -973,7 +973,7 @@
     "round": "Round 1",
     "pick": "Ariana Geerlings",
     "other": "Josefina Estevez",
-    "prob": 73.1,
+    "prob": 73.2,
     "winner": "Ariana Geerlings",
     "correct": true
    },
@@ -995,7 +995,7 @@
     "round": "Round 1",
     "pick": "Martina Trevisan",
     "other": "Ayana Akli",
-    "prob": 72.0,
+    "prob": 71.9,
     "winner": "Martina Trevisan",
     "correct": true
    },
@@ -1006,7 +1006,7 @@
     "round": "Final",
     "pick": "Rebeka Masarova",
     "other": "Leyre Romero Gormaz",
-    "prob": 50.6,
+    "prob": 50.5,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -1039,7 +1039,7 @@
     "round": "Qualifying Final",
     "pick": "Lourdes Ayala",
     "other": "Marina Bulbarella",
-    "prob": 72.5,
+    "prob": 72.4,
     "winner": "Lourdes Ayala",
     "correct": true
    },
@@ -1072,7 +1072,7 @@
     "round": "Semifinal",
     "pick": "Rebeka Masarova",
     "other": "Guiomar Maristany Zuleta De Reales",
-    "prob": 58.8,
+    "prob": 58.9,
     "winner": "Rebeka Masarova",
     "correct": true
    },
@@ -1083,7 +1083,7 @@
     "round": "Semifinal",
     "pick": "Leyre Romero Gormaz",
     "other": "Lucia Bronzetti",
-    "prob": 57.8,
+    "prob": 57.7,
     "winner": "Leyre Romero Gormaz",
     "correct": true
    },
@@ -1111,12 +1111,12 @@
    }
   ],
   "last100_correct": 66,
-  "from": "2025-12-05",
-  "to": "2026-12-05",
-  "matches": 10094,
-  "accuracy": 66.2,
+  "from": "2025-12-06",
+  "to": "2026-12-06",
+  "matches": 10086,
+  "accuracy": 66.3,
   "elo_only_accuracy": 64.5,
-  "brier": 0.2101,
+  "brier": 0.21,
   "coin_flip_brier": 0.25,
   "buckets": [
    {
@@ -1127,87 +1127,87 @@
    },
    {
     "range": "60-70%",
-    "matches": 2981,
+    "matches": 2986,
     "predicted": 64.8,
-    "actual": 64.3
+    "actual": 64.4
    },
    {
     "range": "70-80%",
-    "matches": 2222,
+    "matches": 2213,
     "predicted": 74.5,
-    "actual": 75.7
+    "actual": 75.8
    },
    {
     "range": "80-90%",
-    "matches": 1122,
+    "matches": 1123,
     "predicted": 84.3,
-    "actual": 85.1
+    "actual": 85.0
    },
    {
     "range": "90-100%",
-    "matches": 223,
-    "predicted": 92.6,
-    "actual": 93.7
+    "matches": 218,
+    "predicted": 92.7,
+    "actual": 94.0
    }
   ],
-  "logloss": 0.6065,
-  "train_matches": 42815,
+  "logloss": 0.6063,
+  "train_matches": 42823,
   "monthly": [
    {
     "key": "2025-12",
-    "n": 48,
-    "acc": 64.6,
-    "elo": 52.1,
-    "ll": 0.6486
+    "n": 40,
+    "acc": 70.0,
+    "elo": 55.0,
+    "ll": 0.6186
    },
    {
     "key": "2026-01",
     "n": 945,
-    "acc": 66.6,
+    "acc": 66.3,
     "elo": 65.5,
-    "ll": 0.5932
+    "ll": 0.5931
    },
    {
     "key": "2026-02",
     "n": 965,
-    "acc": 67.9,
+    "acc": 67.8,
     "elo": 66.0,
     "ll": 0.6041
    },
    {
     "key": "2026-03",
     "n": 812,
-    "acc": 66.7,
+    "acc": 66.6,
     "elo": 65.1,
     "ll": 0.5981
    },
    {
     "key": "2026-04",
     "n": 842,
-    "acc": 66.6,
+    "acc": 66.7,
     "elo": 63.9,
-    "ll": 0.6156
+    "ll": 0.6155
    },
    {
     "key": "2026-05",
     "n": 1043,
     "acc": 65.0,
     "elo": 63.1,
-    "ll": 0.6153
+    "ll": 0.6151
    },
    {
     "key": "2026-06",
     "n": 1121,
-    "acc": 62.1,
+    "acc": 62.2,
     "elo": 61.2,
-    "ll": 0.6398
+    "ll": 0.6397
    },
    {
     "key": "2026-07",
     "n": 980,
     "acc": 67.8,
     "elo": 65.7,
-    "ll": 0.5935
+    "ll": 0.5934
    },
    {
     "key": "2026-08",
@@ -1219,14 +1219,14 @@
    {
     "key": "2026-09",
     "n": 908,
-    "acc": 69.9,
+    "acc": 70.0,
     "elo": 65.9,
-    "ll": 0.5714
+    "ll": 0.5715
    },
    {
     "key": "2026-10",
     "n": 1049,
-    "acc": 65.4,
+    "acc": 65.6,
     "elo": 64.3,
     "ll": 0.6158
    },
@@ -1235,14 +1235,14 @@
     "n": 389,
     "acc": 71.2,
     "elo": 65.3,
-    "ll": 0.5736
+    "ll": 0.5735
    },
    {
     "key": "2026-12",
     "n": 48,
     "acc": 60.4,
     "elo": 62.5,
-    "ll": 0.6301
+    "ll": 0.6299
    }
   ],
   "splits": [
@@ -1257,16 +1257,16 @@
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8231,
-    "acc": 66.0,
-    "elo": 63.9,
-    "ll": 0.6114
+    "n": 8223,
+    "acc": 66.1,
+    "elo": 64.0,
+    "ll": 0.6111
    },
    {
     "kind": "surface",
     "key": "clay",
     "n": 2822,
-    "acc": 66.6,
+    "acc": 66.5,
     "elo": 63.3,
     "ll": 0.6139
    },
@@ -1276,29 +1276,29 @@
     "n": 86,
     "acc": 72.1,
     "elo": 74.4,
-    "ll": 0.5381
+    "ll": 0.5377
    },
    {
     "kind": "surface",
     "key": "grass",
     "n": 1173,
-    "acc": 63.9,
+    "acc": 64.0,
     "elo": 63.2,
     "ll": 0.6191
    },
    {
     "kind": "surface",
     "key": "hard",
-    "n": 5429,
+    "n": 5421,
     "acc": 66.4,
-    "elo": 64.9,
-    "ll": 0.6016
+    "elo": 65.0,
+    "ll": 0.6013
    },
    {
     "kind": "surface",
     "key": "hard indoor",
     "n": 584,
-    "acc": 67.0,
+    "acc": 67.1,
     "elo": 67.6,
     "ll": 0.6009
    },
@@ -1313,10 +1313,10 @@
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6338,
+    "n": 6330,
     "acc": 66.6,
     "elo": 64.7,
-    "ll": 0.6013
+    "ll": 0.601
    }
   ]
  },
@@ -1536,321 +1536,6 @@
  },
  "matches": [
   {
-   "id": "186920",
-   "date": "2026-12-06T05:00Z",
-   "tour": "WTA",
-   "event": "Quito Open",
-   "round": "Final",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Quito",
-   "court": "",
-   "weather": {
-    "temp": 15.1,
-    "wind": 8.1,
-    "rain": 68.5
-   },
-   "a": {
-    "name": "Darja Semenistaja",
-    "country": "Latvia",
-    "elo": 1560,
-    "selo": 1563,
-    "matches": 179,
-    "form": "LWWWW",
-    "hist": [
-     [
-      "2026-05-19",
-      1602
-     ],
-     [
-      "2026-05-20",
-      1589
-     ],
-     [
-      "2026-06-04",
-      1593
-     ],
-     [
-      "2026-06-04",
-      1602
-     ],
-     [
-      "2026-06-05",
-      1610
-     ],
-     [
-      "2026-06-06",
-      1627
-     ],
-     [
-      "2026-06-07",
-      1614
-     ],
-     [
-      "2026-06-09",
-      1623
-     ],
-     [
-      "2026-06-10",
-      1609
-     ],
-     [
-      "2026-06-23",
-      1614
-     ],
-     [
-      "2026-06-24",
-      1620
-     ],
-     [
-      "2026-06-25",
-      1606
-     ],
-     [
-      "2026-06-29",
-      1599
-     ],
-     [
-      "2026-07-06",
-      1590
-     ],
-     [
-      "2026-07-14",
-      1576
-     ],
-     [
-      "2026-07-21",
-      1571
-     ],
-     [
-      "2026-07-28",
-      1557
-     ],
-     [
-      "2026-08-25",
-      1567
-     ],
-     [
-      "2026-08-26",
-      1576
-     ],
-     [
-      "2026-08-28",
-      1565
-     ],
-     [
-      "2026-09-01",
-      1560
-     ],
-     [
-      "2026-09-07",
-      1549
-     ],
-     [
-      "2026-09-15",
-      1556
-     ],
-     [
-      "2026-09-16",
-      1544
-     ],
-     [
-      "2026-10-13",
-      1536
-     ],
-     [
-      "2026-11-17",
-      1520
-     ],
-     [
-      "2026-12-01",
-      1529
-     ],
-     [
-      "2026-12-03",
-      1537
-     ],
-     [
-      "2026-12-04",
-      1549
-     ],
-     [
-      "2026-12-05",
-      1560
-     ]
-    ]
-   },
-   "b": {
-    "name": "Ipek Oz",
-    "country": "T\u00fcrkiye",
-    "elo": 1533,
-    "selo": 1614,
-    "matches": 66,
-    "form": "LWWWW",
-    "hist": [
-     [
-      "2024-12-08",
-      1441
-     ],
-     [
-      "2024-12-10",
-      1433
-     ],
-     [
-      "2024-12-28",
-      1468
-     ],
-     [
-      "2024-12-29",
-      1507
-     ],
-     [
-      "2024-12-31",
-      1484
-     ],
-     [
-      "2025-02-07",
-      1471
-     ],
-     [
-      "2025-03-16",
-      1429
-     ],
-     [
-      "2025-03-26",
-      1423
-     ],
-     [
-      "2025-04-02",
-      1405
-     ],
-     [
-      "2025-09-08",
-      1441
-     ],
-     [
-      "2025-09-09",
-      1430
-     ],
-     [
-      "2025-09-14",
-      1412
-     ],
-     [
-      "2025-10-01",
-      1405
-     ],
-     [
-      "2026-02-25",
-      1395
-     ],
-     [
-      "2026-03-04",
-      1428
-     ],
-     [
-      "2026-03-05",
-      1408
-     ],
-     [
-      "2026-03-11",
-      1396
-     ],
-     [
-      "2026-07-12",
-      1430
-     ],
-     [
-      "2026-07-13",
-      1422
-     ],
-     [
-      "2026-07-14",
-      1417
-     ],
-     [
-      "2026-09-06",
-      1436
-     ],
-     [
-      "2026-09-07",
-      1457
-     ],
-     [
-      "2026-09-08",
-      1447
-     ],
-     [
-      "2026-11-16",
-      1441
-     ],
-     [
-      "2026-11-23",
-      1449
-     ],
-     [
-      "2026-11-25",
-      1440
-     ],
-     [
-      "2026-12-01",
-      1464
-     ],
-     [
-      "2026-12-02",
-      1482
-     ],
-     [
-      "2026-12-04",
-      1515
-     ],
-     [
-      "2026-12-05",
-      1533
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 44.1,
-   "confidence": "Toss-up",
-   "why": [
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.6
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.2
-    },
-    {
-     "factor": "Share of games won, last 20",
-     "favours": "a",
-     "weight": 0.16
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.11
-    },
-    {
-     "factor": "Games played, last 3 days",
-     "favours": "b",
-     "weight": 0.11
-    },
-    {
-     "factor": "Form, last 10 matches",
-     "favours": "a",
-     "weight": 0.11
-    }
-   ]
-  },
-  {
    "id": "186881",
    "date": "2026-12-06T14:00Z",
    "tour": "WTA",
@@ -1862,9 +1547,9 @@
    "city": "Central",
    "court": "Central",
    "weather": {
-    "temp": 26.8,
+    "temp": 26.6,
     "wind": 21.9,
-    "rain": 0.7
+    "rain": 0.4
    },
    "a": {
     "name": "Aliona Falei",
@@ -2162,6 +1847,321 @@
      "factor": "Form, last 10 matches",
      "favours": "a",
      "weight": 0.16
+    }
+   ]
+  },
+  {
+   "id": "186920",
+   "date": "2026-12-06T16:00Z",
+   "tour": "WTA",
+   "event": "Quito Open",
+   "round": "Final",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Quito",
+   "court": "Center Court",
+   "weather": {
+    "temp": 17.7,
+    "wind": 7.6,
+    "rain": 36.5
+   },
+   "a": {
+    "name": "Darja Semenistaja",
+    "country": "Latvia",
+    "elo": 1560,
+    "selo": 1563,
+    "matches": 179,
+    "form": "LWWWW",
+    "hist": [
+     [
+      "2026-05-19",
+      1602
+     ],
+     [
+      "2026-05-20",
+      1589
+     ],
+     [
+      "2026-06-04",
+      1593
+     ],
+     [
+      "2026-06-04",
+      1602
+     ],
+     [
+      "2026-06-05",
+      1610
+     ],
+     [
+      "2026-06-06",
+      1627
+     ],
+     [
+      "2026-06-07",
+      1614
+     ],
+     [
+      "2026-06-09",
+      1623
+     ],
+     [
+      "2026-06-10",
+      1609
+     ],
+     [
+      "2026-06-23",
+      1614
+     ],
+     [
+      "2026-06-24",
+      1620
+     ],
+     [
+      "2026-06-25",
+      1606
+     ],
+     [
+      "2026-06-29",
+      1599
+     ],
+     [
+      "2026-07-06",
+      1590
+     ],
+     [
+      "2026-07-14",
+      1576
+     ],
+     [
+      "2026-07-21",
+      1571
+     ],
+     [
+      "2026-07-28",
+      1557
+     ],
+     [
+      "2026-08-25",
+      1567
+     ],
+     [
+      "2026-08-26",
+      1576
+     ],
+     [
+      "2026-08-28",
+      1565
+     ],
+     [
+      "2026-09-01",
+      1560
+     ],
+     [
+      "2026-09-07",
+      1549
+     ],
+     [
+      "2026-09-15",
+      1556
+     ],
+     [
+      "2026-09-16",
+      1544
+     ],
+     [
+      "2026-10-13",
+      1536
+     ],
+     [
+      "2026-11-17",
+      1520
+     ],
+     [
+      "2026-12-01",
+      1529
+     ],
+     [
+      "2026-12-03",
+      1537
+     ],
+     [
+      "2026-12-04",
+      1549
+     ],
+     [
+      "2026-12-05",
+      1560
+     ]
+    ]
+   },
+   "b": {
+    "name": "Ipek Oz",
+    "country": "T\u00fcrkiye",
+    "elo": 1533,
+    "selo": 1614,
+    "matches": 66,
+    "form": "LWWWW",
+    "hist": [
+     [
+      "2024-12-08",
+      1441
+     ],
+     [
+      "2024-12-10",
+      1433
+     ],
+     [
+      "2024-12-28",
+      1468
+     ],
+     [
+      "2024-12-29",
+      1507
+     ],
+     [
+      "2024-12-31",
+      1484
+     ],
+     [
+      "2025-02-07",
+      1471
+     ],
+     [
+      "2025-03-16",
+      1429
+     ],
+     [
+      "2025-03-26",
+      1423
+     ],
+     [
+      "2025-04-02",
+      1405
+     ],
+     [
+      "2025-09-08",
+      1441
+     ],
+     [
+      "2025-09-09",
+      1430
+     ],
+     [
+      "2025-09-14",
+      1412
+     ],
+     [
+      "2025-10-01",
+      1405
+     ],
+     [
+      "2026-02-25",
+      1395
+     ],
+     [
+      "2026-03-04",
+      1428
+     ],
+     [
+      "2026-03-05",
+      1408
+     ],
+     [
+      "2026-03-11",
+      1396
+     ],
+     [
+      "2026-07-12",
+      1430
+     ],
+     [
+      "2026-07-13",
+      1422
+     ],
+     [
+      "2026-07-14",
+      1417
+     ],
+     [
+      "2026-09-06",
+      1436
+     ],
+     [
+      "2026-09-07",
+      1457
+     ],
+     [
+      "2026-09-08",
+      1447
+     ],
+     [
+      "2026-11-16",
+      1441
+     ],
+     [
+      "2026-11-23",
+      1449
+     ],
+     [
+      "2026-11-25",
+      1440
+     ],
+     [
+      "2026-12-01",
+      1464
+     ],
+     [
+      "2026-12-02",
+      1482
+     ],
+     [
+      "2026-12-04",
+      1515
+     ],
+     [
+      "2026-12-05",
+      1533
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 44.9,
+   "confidence": "Toss-up",
+   "why": [
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "b",
+     "weight": 0.6
+    },
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.2
+    },
+    {
+     "factor": "Share of games won, last 20",
+     "favours": "a",
+     "weight": 0.16
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "a",
+     "weight": 0.11
+    },
+    {
+     "factor": "Form, last 10 matches",
+     "favours": "a",
+     "weight": 0.11
+    },
+    {
+     "factor": "Strength on this surface",
+     "favours": "b",
+     "weight": 0.09
     }
    ]
   }
@@ -5826,7 +5826,7 @@
     "hard": 1846,
     "clay": 1928,
     "grass": 1737,
-    "trend": -4,
+    "trend": 4,
     "age": 23.6,
     "form": "WWLLWWLLWW",
     "last": "2026-11-11",
@@ -7446,7 +7446,7 @@
     "hard": 1888,
     "clay": 1390,
     "grass": 1507,
-    "trend": 64,
+    "trend": 40,
     "age": 21.9,
     "form": "LWWWLWWWWL",
     "last": "2026-11-03",
@@ -7986,8 +7986,8 @@
     "hard": 1776,
     "clay": 1835,
     "grass": 1859,
-    "trend": 2,
-    "age": 30.6,
+    "trend": -2,
+    "age": 30.7,
     "form": "LWLWLLWLWW",
     "last": "2026-11-04",
     "hist": [
@@ -9336,7 +9336,7 @@
     "hard": 1750,
     "clay": 1761,
     "grass": 1704,
-    "trend": 1,
+    "trend": -3,
     "age": 26.1,
     "form": "LWLWLWWWLL",
     "last": "2026-11-09",
@@ -9876,7 +9876,7 @@
     "hard": 1673,
     "clay": 1739,
     "grass": 1571,
-    "trend": 26,
+    "trend": 18,
     "age": 29.0,
     "form": "WWLWWLWWWL",
     "last": "2026-11-04",
@@ -10146,7 +10146,7 @@
     "hard": 1735,
     "clay": 1577,
     "grass": 1670,
-    "trend": -1,
+    "trend": -9,
     "age": 29.3,
     "form": "LWLWWWLWWL",
     "last": "2026-10-20",
@@ -10551,7 +10551,7 @@
     "hard": 1722,
     "clay": 1753,
     "grass": 1560,
-    "trend": 9,
+    "trend": 2,
     "age": 30.1,
     "form": "WLWWLLWWLL",
     "last": "2026-11-10",
@@ -10821,7 +10821,7 @@
     "hard": 1744,
     "clay": 1648,
     "grass": 1727,
-    "trend": -17,
+    "trend": -9,
     "age": 38.2,
     "form": "WWLLLWLLLL",
     "last": "2026-10-19",
@@ -11226,7 +11226,7 @@
     "hard": 1683,
     "clay": 1555,
     "grass": 1732,
-    "trend": -8,
+    "trend": 0,
     "age": 30.9,
     "form": "LLLWLWLWLL",
     "last": "2026-10-07",
@@ -11768,7 +11768,7 @@
     "hard": 2079,
     "clay": 2090,
     "grass": 1756,
-    "trend": -19,
+    "trend": -2,
     "age": 22.7,
     "form": "WWWLWWLWLW",
     "last": "2026-11-12",
@@ -11903,7 +11903,7 @@
     "hard": 2079,
     "clay": 2094,
     "grass": 1940,
-    "trend": -16,
+    "trend": -24,
     "age": 25.5,
     "form": "WLWWWLWWWL",
     "last": "2026-10-17",
@@ -12308,7 +12308,7 @@
     "hard": 2022,
     "clay": 2052,
     "grass": 1744,
-    "trend": -1,
+    "trend": -6,
     "age": 32.2,
     "form": "WLWWLLWWWL",
     "last": "2026-11-15",
@@ -12984,7 +12984,7 @@
     "clay": 1762,
     "grass": 1925,
     "trend": 13,
-    "age": 22.0,
+    "age": 22.1,
     "form": "WWLWWLWWLL",
     "last": "2026-11-14",
     "hist": [
@@ -13253,7 +13253,7 @@
     "hard": 2012,
     "clay": 1918,
     "grass": 1487,
-    "trend": 41,
+    "trend": 36,
     "age": 24.2,
     "form": "WWWLWWWWWW",
     "last": "2026-10-11",
@@ -13523,7 +13523,7 @@
     "hard": 1894,
     "clay": 1789,
     "grass": 1837,
-    "trend": -31,
+    "trend": -19,
     "age": 19.0,
     "form": "WWWWWLWLWL",
     "last": "2026-10-23",
@@ -13929,7 +13929,7 @@
     "clay": 1907,
     "grass": 1353,
     "trend": 102,
-    "age": 25.1,
+    "age": 25.2,
     "form": "WWLLWWWWWW",
     "last": "2026-10-18",
     "hist": [
@@ -14738,8 +14738,8 @@
     "hard": 1837,
     "clay": 1790,
     "grass": 1830,
-    "trend": -3,
-    "age": 31.0,
+    "trend": -22,
+    "age": 31.1,
     "form": "LWWWWLLLWL",
     "last": "2026-10-29",
     "hist": [
@@ -15279,7 +15279,7 @@
     "clay": 1796,
     "grass": 1753,
     "trend": 0,
-    "age": 25.5,
+    "age": 25.6,
     "form": "WLLWLWWWWL",
     "last": "2026-09-09",
     "hist": [
@@ -17160,7 +17160,7 @@
     "hard": 1792,
     "clay": 1732,
     "grass": 1522,
-    "trend": 17,
+    "trend": 23,
     "age": 26.4,
     "form": "WLWWLWWWLL",
     "last": "2026-10-27",
@@ -18736,7 +18736,7 @@
     "hard": 1802,
     "clay": 1638,
     "grass": 1608,
-    "trend": 60,
+    "trend": 53,
     "age": 32.7,
     "form": "LWWWLWWWWL",
     "last": "2026-11-06",
@@ -19006,7 +19006,7 @@
     "hard": 1774,
     "clay": 1569,
     "grass": 1628,
-    "trend": 61,
+    "trend": 75,
     "age": 26.5,
     "form": "WWLWLWWWWW",
     "last": "2026-11-08",
@@ -20310,11 +20310,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-05T20:32+00:00",
-   "accuracy": 66.2,
-   "brier": 0.2101
+   "trained_at": "2026-12-06T07:38+00:00",
+   "accuracy": 66.3,
+   "brier": 0.21
   },
-  "graded_now": 4
+  "graded_now": 0
  },
  "history_matches": 60341
 }
