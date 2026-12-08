@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T02:04+00:00",
+ "updated": "2026-12-08T18:33+00:00",
  "today": "2026-12-08",
  "backtest": {
   "high": {
@@ -21675,7 +21675,7 @@
  },
  "learning": {
   "graded": 68,
-  "waiting": 13,
+  "waiting": 12,
   "correct": 41,
   "expected": 44.6,
   "accuracy": 60.3,
@@ -22435,7 +22435,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-08T02:04+00:00",
+   "trained_at": "2026-12-08T18:33+00:00",
    "accuracy": 66.3,
    "brier": 0.21
   },
