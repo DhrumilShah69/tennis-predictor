@@ -2175,28 +2175,32 @@
   "score": "4.0-1.0 4.0-2.0 4.0-2.0"
  },
  "187750": {
-  "date": "2026-12-11T05:00Z",
+  "date": "2026-12-11T18:30Z",
   "tour": "ATP",
   "event": "Next Gen ATP Finals",
   "round": "Group Stage",
   "surface": "hard (indoor)",
   "a": "Federico Cina",
   "b": "Martin Landaluce",
-  "prob_a": 43.9,
+  "prob_a": 33.4,
   "market_a": null,
   "contrib": {
-   "elo": -0.036,
-   "surface_elo": -0.042,
+   "elo": -0.124,
+   "surface_elo": -0.14,
    "form_last10": 0.021,
-   "this_tournament": -0.067,
-   "experience": -0.124,
-   "games_share": 0.024,
-   "peak_elo": -0.056,
+   "best_of_5_skill": -0.047,
+   "this_tournament": -0.14,
+   "indoor": -0.048,
+   "fatigue_7d": 0.025,
+   "experience": -0.121,
+   "games_share_vs_expected": -0.045,
+   "peak_elo": -0.055,
    "age": 0.062,
-   "games_3d": -0.037
+   "games_1d": -0.027,
+   "games_3d": -0.071
   },
-  "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "made_at": "2026-12-10T22:49+00:00",
+  "model": "2026-12-10T22:49+00:00"
  },
  "187751": {
   "date": "2026-12-10T20:00Z",
@@ -2222,7 +2226,10 @@
    "games_3d": -0.037
   },
   "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "model": "2026-12-10T03:07+00:00",
+  "winner": "Martin Landaluce",
+  "correct": true,
+  "score": "4.0-1.0 4.0-2.0 4.0-3.0"
  },
  "187754": {
   "date": "2026-12-10T18:30Z",
@@ -2247,60 +2254,63 @@
    "games_3d": 0.037
   },
   "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "model": "2026-12-10T03:07+00:00",
+  "winner": "Joel Josef Schwaerzler",
+  "correct": false,
+  "score": "4.0-3.0 4.0-3.0 2.0-4.0 4.0-1.0"
  },
  "187755": {
-  "date": "2026-12-11T05:00Z",
+  "date": "2026-12-11T20:00Z",
   "tour": "ATP",
   "event": "Next Gen ATP Finals",
   "round": "Group Stage",
   "surface": "hard (indoor)",
   "a": "Joel Josef Schwaerzler",
   "b": "Darwin Blanch",
-  "prob_a": 23.8,
+  "prob_a": 36.1,
   "market_a": null,
   "contrib": {
-   "elo": -0.348,
-   "surface_elo": -0.284,
-   "this_tournament": -0.067,
-   "indoor": -0.077,
-   "experience": -0.076,
-   "games_share": -0.047,
-   "games_share_vs_expected": -0.024,
-   "peak_elo": -0.137,
+   "elo": -0.225,
+   "surface_elo": -0.146,
+   "best_of_5_skill": 0.058,
+   "experience": -0.072,
+   "games_share": -0.028,
+   "games_share_vs_expected": 0.026,
+   "peak_elo": -0.134,
    "age": -0.085,
-   "games_3d": 0.037
+   "games_1d": 0.069
   },
-  "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "made_at": "2026-12-10T22:49+00:00",
+  "model": "2026-12-10T22:49+00:00"
  },
  "187756": {
-  "date": "2026-12-11T05:00Z",
+  "date": "2026-12-11T14:30Z",
   "tour": "ATP",
   "event": "Next Gen ATP Finals",
   "round": "Group Stage",
   "surface": "hard (indoor)",
   "a": "Rei Sakamoto",
   "b": "Moise Kouame",
-  "prob_a": 64.7,
+  "prob_a": 72.1,
   "market_a": null,
   "contrib": {
-   "elo": 0.389,
-   "surface_elo": 0.333,
-   "form_last10": 0.021,
-   "elo_trend_60d": -0.023,
-   "best_of_5_skill": -0.18,
-   "this_tournament": -0.1,
-   "indoor": -0.11,
-   "fatigue_7d": -0.023,
-   "experience": 0.166,
-   "games_share": 0.056,
-   "peak_elo": 0.125,
-   "age": -0.138,
-   "games_3d": 0.074
+   "elo": 0.464,
+   "surface_elo": 0.409,
+   "form_last10": 0.035,
+   "best_of_5_skill": -0.136,
+   "this_tournament": -0.055,
+   "indoor": -0.075,
+   "fatigue_7d": -0.025,
+   "experience": 0.16,
+   "games_share": 0.058,
+   "games_share_vs_expected": 0.032,
+   "peak_elo": 0.122,
+   "age": -0.137,
+   "games_1d": 0.058,
+   "games_3d": 0.062
   },
-  "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "made_at": "2026-12-10T22:49+00:00",
+  "model": "2026-12-10T22:49+00:00"
  },
  "187757": {
   "date": "2026-12-10T14:30Z",
@@ -2326,7 +2336,10 @@
    "games_3d": 0.074
   },
   "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "model": "2026-12-10T03:07+00:00",
+  "winner": "Jan Kumstat",
+  "correct": true,
+  "score": "4.0-0.0 4.0-1.0 4.0-2.0"
  },
  "187760": {
   "date": "2026-12-10T13:00Z",
@@ -2354,33 +2367,36 @@
    "games_3d": -0.074
   },
   "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "model": "2026-12-10T03:07+00:00",
+  "winner": "Rei Sakamoto",
+  "correct": true,
+  "score": "4.0-3.0 4.0-2.0 4.0-1.0"
  },
  "187761": {
-  "date": "2026-12-11T05:00Z",
+  "date": "2026-12-11T13:00Z",
   "tour": "ATP",
   "event": "Next Gen ATP Finals",
   "round": "Group Stage",
   "surface": "hard (indoor)",
   "a": "Pierluigi Basile",
   "b": "Jan Kumstat",
-  "prob_a": 23.2,
+  "prob_a": 15.5,
   "market_a": null,
   "contrib": {
-   "elo": -0.372,
-   "surface_elo": -0.33,
-   "best_of_5_skill": -0.097,
-   "tiebreaks": 0.025,
-   "this_tournament": -0.1,
-   "indoor": -0.077,
-   "fatigue_7d": 0.023,
-   "experience": 0.059,
-   "games_share": -0.034,
-   "games_share_vs_expected": -0.105,
-   "peak_elo": -0.102,
-   "games_3d": -0.074
+   "elo": -0.519,
+   "surface_elo": -0.451,
+   "best_of_5_skill": -0.118,
+   "tiebreaks": 0.03,
+   "this_tournament": -0.128,
+   "indoor": -0.093,
+   "fatigue_7d": 0.025,
+   "experience": 0.046,
+   "games_share": -0.06,
+   "games_share_vs_expected": -0.168,
+   "peak_elo": -0.136,
+   "games_3d": -0.09
   },
-  "made_at": "2026-12-10T03:07+00:00",
-  "model": "2026-12-10T03:07+00:00"
+  "made_at": "2026-12-10T22:49+00:00",
+  "model": "2026-12-10T22:49+00:00"
  }
 }
