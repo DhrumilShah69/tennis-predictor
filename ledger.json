@@ -2182,25 +2182,25 @@
   "surface": "hard (indoor)",
   "a": "Federico Cina",
   "b": "Martin Landaluce",
-  "prob_a": 33.4,
+  "prob_a": 33.2,
   "market_a": null,
   "contrib": {
-   "elo": -0.124,
+   "elo": -0.123,
    "surface_elo": -0.14,
    "form_last10": 0.021,
-   "best_of_5_skill": -0.047,
-   "this_tournament": -0.14,
-   "indoor": -0.048,
-   "fatigue_7d": 0.025,
+   "best_of_5_skill": -0.048,
+   "this_tournament": -0.141,
+   "indoor": -0.049,
+   "fatigue_7d": 0.023,
    "experience": -0.121,
-   "games_share_vs_expected": -0.045,
-   "peak_elo": -0.055,
+   "games_share_vs_expected": -0.046,
+   "peak_elo": -0.056,
    "age": 0.062,
    "games_1d": -0.027,
    "games_3d": -0.071
   },
-  "made_at": "2026-12-10T22:49+00:00",
-  "model": "2026-12-10T22:49+00:00"
+  "made_at": "2026-12-11T15:13+00:00",
+  "model": "2026-12-11T15:13+00:00"
  },
  "187751": {
   "date": "2026-12-10T20:00Z",
@@ -2267,21 +2267,22 @@
   "surface": "hard (indoor)",
   "a": "Joel Josef Schwaerzler",
   "b": "Darwin Blanch",
-  "prob_a": 36.1,
+  "prob_a": 36.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.225,
+   "elo": -0.223,
    "surface_elo": -0.146,
-   "best_of_5_skill": 0.058,
+   "best_of_5_skill": 0.059,
+   "indoor": -0.02,
    "experience": -0.072,
    "games_share": -0.028,
-   "games_share_vs_expected": 0.026,
-   "peak_elo": -0.134,
+   "games_share_vs_expected": 0.027,
+   "peak_elo": -0.138,
    "age": -0.085,
-   "games_1d": 0.069
+   "games_1d": 0.068
   },
-  "made_at": "2026-12-10T22:49+00:00",
-  "model": "2026-12-10T22:49+00:00"
+  "made_at": "2026-12-11T15:13+00:00",
+  "model": "2026-12-11T15:13+00:00"
  },
  "187756": {
   "date": "2026-12-11T14:30Z",
@@ -2397,6 +2398,9 @@
    "games_3d": -0.09
   },
   "made_at": "2026-12-10T22:49+00:00",
-  "model": "2026-12-10T22:49+00:00"
+  "model": "2026-12-10T22:49+00:00",
+  "winner": "Jan Kumstat",
+  "correct": true,
+  "score": "4.0-1.0 4.0-0.0 4.0-1.0"
  }
 }
