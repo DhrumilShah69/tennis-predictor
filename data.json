@@ -1,14 +1,47 @@
 {
- "updated": "2026-12-11T15:13+00:00",
- "today": "2026-12-11",
+ "updated": "2026-12-12T09:38+00:00",
+ "today": "2026-12-12",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1342,
+   "matches": 1343,
    "share": 13.3,
    "accuracy": 86.4
   },
   "last100": [
+   {
+    "date": "2026-12-11T20:20Z",
+    "tour": "ATP",
+    "event": "Next Gen ATP Finals",
+    "round": "Group Stage",
+    "pick": "Darwin Blanch",
+    "other": "Joel Josef Schwaerzler",
+    "prob": 65.4,
+    "winner": "Darwin Blanch",
+    "correct": true
+   },
+   {
+    "date": "2026-12-11T18:30Z",
+    "tour": "ATP",
+    "event": "Next Gen ATP Finals",
+    "round": "Group Stage",
+    "pick": "Martin Landaluce",
+    "other": "Federico Cina",
+    "prob": 68.0,
+    "winner": "Martin Landaluce",
+    "correct": true
+   },
+   {
+    "date": "2026-12-11T14:15Z",
+    "tour": "ATP",
+    "event": "Next Gen ATP Finals",
+    "round": "Group Stage",
+    "pick": "Rei Sakamoto",
+    "other": "Moise Kouame",
+    "prob": 72.4,
+    "winner": "Rei Sakamoto",
+    "correct": true
+   },
    {
     "date": "2026-12-11T13:10Z",
     "tour": "ATP",
@@ -115,7 +148,7 @@
     "round": "Final",
     "pick": "Ipek Oz",
     "other": "Darja Semenistaja",
-    "prob": 51.4,
+    "prob": 51.1,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -126,7 +159,7 @@
     "round": "Final",
     "pick": "Clara Burel",
     "other": "Aliona Falei",
-    "prob": 61.7,
+    "prob": 61.9,
     "winner": "Clara Burel",
     "correct": true
    },
@@ -137,7 +170,7 @@
     "round": "Semifinal",
     "pick": "Darja Semenistaja",
     "other": "Anastasia Zolotareva",
-    "prob": 61.8,
+    "prob": 61.7,
     "winner": "Darja Semenistaja",
     "correct": true
    },
@@ -148,7 +181,7 @@
     "round": "Semifinal",
     "pick": "Clara Burel",
     "other": "Teodora Kostovic",
-    "prob": 63.4,
+    "prob": 63.3,
     "winner": "Clara Burel",
     "correct": true
    },
@@ -170,7 +203,7 @@
     "round": "Semifinal",
     "pick": "Zhang Shuai",
     "other": "Aliona Falei",
-    "prob": 60.0,
+    "prob": 59.9,
     "winner": "Aliona Falei",
     "correct": false
    },
@@ -181,7 +214,7 @@
     "round": "Quarterfinal",
     "pick": "Teodora Kostovic",
     "other": "Weronika Falkowska",
-    "prob": 53.4,
+    "prob": 53.5,
     "winner": "Teodora Kostovic",
     "correct": true
    },
@@ -192,7 +225,7 @@
     "round": "Quarterfinal",
     "pick": "Sonay Kartal",
     "other": "Clara Burel",
-    "prob": 75.3,
+    "prob": 75.0,
     "winner": "Clara Burel",
     "correct": false
    },
@@ -203,7 +236,7 @@
     "round": "Quarterfinal",
     "pick": "Julia Riera",
     "other": "Ipek Oz",
-    "prob": 64.8,
+    "prob": 65.0,
     "winner": "Ipek Oz",
     "correct": false
    },
@@ -214,7 +247,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Pigossi",
     "other": "Marie Vogt",
-    "prob": 51.6,
+    "prob": 51.7,
     "winner": "Laura Pigossi",
     "correct": true
    },
@@ -225,7 +258,7 @@
     "round": "Quarterfinal",
     "pick": "Anastasia Zolotareva",
     "other": "Valeriya Strakhova",
-    "prob": 63.9,
+    "prob": 63.8,
     "winner": "Anastasia Zolotareva",
     "correct": true
    },
@@ -236,7 +269,7 @@
     "round": "Quarterfinal",
     "pick": "Elena Pridankina",
     "other": "Aliona Falei",
-    "prob": 58.7,
+    "prob": 58.5,
     "winner": "Aliona Falei",
     "correct": false
    },
@@ -247,7 +280,7 @@
     "round": "Quarterfinal",
     "pick": "Darja Semenistaja",
     "other": "Diletta Cherubini",
-    "prob": 54.7,
+    "prob": 54.8,
     "winner": "Darja Semenistaja",
     "correct": true
    },
@@ -258,7 +291,7 @@
     "round": "Quarterfinal",
     "pick": "Zhang Shuai",
     "other": "Mina Hodzic",
-    "prob": 72.1,
+    "prob": 71.9,
     "winner": "Zhang Shuai",
     "correct": true
    },
@@ -291,7 +324,7 @@
     "round": "Round 2",
     "pick": "Tatjana Maria",
     "other": "Laura Pigossi",
-    "prob": 85.3,
+    "prob": 85.2,
     "winner": "Laura Pigossi",
     "correct": false
    },
@@ -302,7 +335,7 @@
     "round": "Round 2",
     "pick": "Darja Semenistaja",
     "other": "Fernanda Labrana",
-    "prob": 74.1,
+    "prob": 74.3,
     "winner": "Darja Semenistaja",
     "correct": true
    },
@@ -313,7 +346,7 @@
     "round": "Round 2",
     "pick": "Diletta Cherubini",
     "other": "Abigail Rencheli",
-    "prob": 51.0,
+    "prob": 51.2,
     "winner": "Diletta Cherubini",
     "correct": true
    },
@@ -324,7 +357,7 @@
     "round": "Round 2",
     "pick": "Marie Vogt",
     "other": "Miriana Tona",
-    "prob": 55.5,
+    "prob": 55.3,
     "winner": "Marie Vogt",
     "correct": true
    },
@@ -346,7 +379,7 @@
     "round": "Round 2",
     "pick": "Oceane Dodin",
     "other": "Mina Hodzic",
-    "prob": 54.4,
+    "prob": 54.5,
     "winner": "Mina Hodzic",
     "correct": false
    },
@@ -357,7 +390,7 @@
     "round": "Round 2",
     "pick": "Veronika Podrez",
     "other": "Weronika Falkowska",
-    "prob": 50.5,
+    "prob": 50.8,
     "winner": "Weronika Falkowska",
     "correct": false
    },
@@ -368,7 +401,7 @@
     "round": "Round 2",
     "pick": "Elena Pridankina",
     "other": "Lisa Pigato",
-    "prob": 63.7,
+    "prob": 63.6,
     "winner": "Elena Pridankina",
     "correct": true
    },
@@ -379,7 +412,7 @@
     "round": "Round 2",
     "pick": "Zhang Shuai",
     "other": "Sarah Iliev",
-    "prob": 83.1,
+    "prob": 83.0,
     "winner": "Zhang Shuai",
     "correct": true
    },
@@ -390,7 +423,7 @@
     "round": "Round 2",
     "pick": "Julia Riera",
     "other": "Carolina Alves",
-    "prob": 76.5,
+    "prob": 76.6,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -401,7 +434,7 @@
     "round": "Round 2",
     "pick": "Sonay Kartal",
     "other": "Greet Minnen",
-    "prob": 84.3,
+    "prob": 84.1,
     "winner": "Sonay Kartal",
     "correct": true
    },
@@ -412,7 +445,7 @@
     "round": "Round 2",
     "pick": "Polona Hercog",
     "other": "Ipek Oz",
-    "prob": 62.7,
+    "prob": 62.5,
     "winner": "Ipek Oz",
     "correct": false
    },
@@ -423,7 +456,7 @@
     "round": "Round 2",
     "pick": "Zhibek Kulambayeva",
     "other": "Anastasia Zolotareva",
-    "prob": 61.7,
+    "prob": 61.6,
     "winner": "Anastasia Zolotareva",
     "correct": false
    },
@@ -434,7 +467,7 @@
     "round": "Round 2",
     "pick": "Teodora Kostovic",
     "other": "Jessika Ponchet",
-    "prob": 66.3,
+    "prob": 66.4,
     "winner": "Teodora Kostovic",
     "correct": true
    },
@@ -445,7 +478,7 @@
     "round": "Round 1",
     "pick": "Katarina Zavatska",
     "other": "Diana Martynov",
-    "prob": 63.8,
+    "prob": 63.6,
     "winner": "Katarina Zavatska",
     "correct": true
    },
@@ -456,7 +489,7 @@
     "round": "Round 1",
     "pick": "Mariam Bolkvadze",
     "other": "Veronika Podrez",
-    "prob": 53.8,
+    "prob": 53.7,
     "winner": "Veronika Podrez",
     "correct": false
    },
@@ -467,7 +500,7 @@
     "round": "Round 1",
     "pick": "Alexandra Osborne",
     "other": "Mell Reasco Gonzalez",
-    "prob": 52.7,
+    "prob": 52.6,
     "winner": "Mell Reasco Gonzalez",
     "correct": false
    },
@@ -478,7 +511,7 @@
     "round": "Round 1",
     "pick": "Alice Tubello",
     "other": "Oceane Dodin",
-    "prob": 76.0,
+    "prob": 75.9,
     "winner": "Oceane Dodin",
     "correct": false
    },
@@ -489,7 +522,7 @@
     "round": "Round 1",
     "pick": "Valeriya Strakhova",
     "other": "Vivian Wolff",
-    "prob": 66.7,
+    "prob": 66.8,
     "winner": "Valeriya Strakhova",
     "correct": true
    },
@@ -500,7 +533,7 @@
     "round": "Round 1",
     "pick": "Despina Papamichail",
     "other": "Miriana Tona",
-    "prob": 74.2,
+    "prob": 74.0,
     "winner": "Miriana Tona",
     "correct": false
    },
@@ -511,7 +544,7 @@
     "round": "Round 1",
     "pick": "Marie Vogt",
     "other": "Camila Romero",
-    "prob": 68.9,
+    "prob": 69.0,
     "winner": "Marie Vogt",
     "correct": true
    },
@@ -533,7 +566,7 @@
     "round": "Round 1",
     "pick": "Clara Burel",
     "other": "Clervie Ngounoue",
-    "prob": 74.4,
+    "prob": 74.5,
     "winner": "Clara Burel",
     "correct": true
    },
@@ -555,7 +588,7 @@
     "round": "Round 1",
     "pick": "Tatjana Maria",
     "other": "Sol Ailin Larraya Guidi",
-    "prob": 88.2,
+    "prob": 88.1,
     "winner": "Tatjana Maria",
     "correct": true
    },
@@ -566,7 +599,7 @@
     "round": "Round 1",
     "pick": "Darja Semenistaja",
     "other": "Daria Egorova",
-    "prob": 68.2,
+    "prob": 68.3,
     "winner": "Darja Semenistaja",
     "correct": true
    },
@@ -577,7 +610,7 @@
     "round": "Round 1",
     "pick": "Lourdes Ayala",
     "other": "Fernanda Labrana",
-    "prob": 54.5,
+    "prob": 54.6,
     "winner": "Fernanda Labrana",
     "correct": false
    },
@@ -599,7 +632,7 @@
     "round": "Round 1",
     "pick": "Ipek Oz",
     "other": "Bianca Jolie Fernandez",
-    "prob": 78.2,
+    "prob": 78.1,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -610,7 +643,7 @@
     "round": "Round 1",
     "pick": "Aliona Falei",
     "other": "Alice Soulie",
-    "prob": 83.7,
+    "prob": 83.6,
     "winner": "Aliona Falei",
     "correct": true
    },
@@ -632,7 +665,7 @@
     "round": "Round 1",
     "pick": "Greet Minnen",
     "other": "Lidia Encheva",
-    "prob": 63.4,
+    "prob": 63.6,
     "winner": "Greet Minnen",
     "correct": true
    },
@@ -654,7 +687,7 @@
     "round": "Round 1",
     "pick": "Samira De Stefano",
     "other": "Mina Hodzic",
-    "prob": 53.7,
+    "prob": 53.8,
     "winner": "Mina Hodzic",
     "correct": false
    },
@@ -665,7 +698,7 @@
     "round": "Round 1",
     "pick": "Carolina Alves",
     "other": "Aran Teixido Garcia",
-    "prob": 57.2,
+    "prob": 57.3,
     "winner": "Carolina Alves",
     "correct": true
    },
@@ -676,7 +709,7 @@
     "round": "Round 1",
     "pick": "Laura Pigossi",
     "other": "Valentina Vargas",
-    "prob": 75.7,
+    "prob": 75.6,
     "winner": "Laura Pigossi",
     "correct": true
    },
@@ -687,7 +720,7 @@
     "round": "Round 1",
     "pick": "Teodora Kostovic",
     "other": "Manon Leonard",
-    "prob": 82.9,
+    "prob": 83.0,
     "winner": "Teodora Kostovic",
     "correct": true
    },
@@ -698,7 +731,7 @@
     "round": "Round 1",
     "pick": "Sonay Kartal",
     "other": "Barbora Palicova",
-    "prob": 90.8,
+    "prob": 90.7,
     "winner": "Sonay Kartal",
     "correct": true
    },
@@ -720,7 +753,7 @@
     "round": "Round 1",
     "pick": "Darya Khamutsianskaya",
     "other": "Jessika Ponchet",
-    "prob": 53.5,
+    "prob": 53.6,
     "winner": "Jessika Ponchet",
     "correct": false
    },
@@ -742,7 +775,7 @@
     "round": "Round 1",
     "pick": "Polona Hercog",
     "other": "Lea Ma",
-    "prob": 70.2,
+    "prob": 70.1,
     "winner": "Polona Hercog",
     "correct": true
    },
@@ -753,7 +786,7 @@
     "round": "Qualifying Final",
     "pick": "Ana Isabel Martin Morales",
     "other": "Alexandra Osborne",
-    "prob": 56.7,
+    "prob": 56.5,
     "winner": "Alexandra Osborne",
     "correct": false
    },
@@ -775,7 +808,7 @@
     "round": "Qualifying Final",
     "pick": "Fernanda Labrana",
     "other": "Rafaella Bernal",
-    "prob": 56.5,
+    "prob": 56.6,
     "winner": "Fernanda Labrana",
     "correct": true
    },
@@ -786,7 +819,7 @@
     "round": "Round 1",
     "pick": "Anna-Lena Friedsam",
     "other": "Lisa Pigato",
-    "prob": 53.4,
+    "prob": 53.2,
     "winner": "Lisa Pigato",
     "correct": false
    },
@@ -797,7 +830,7 @@
     "round": "Round 1",
     "pick": "Zhang Shuai",
     "other": "Darya Astakhova",
-    "prob": 73.2,
+    "prob": 73.1,
     "winner": "Zhang Shuai",
     "correct": true
    },
@@ -808,7 +841,7 @@
     "round": "Round 1",
     "pick": "Jenny Lim",
     "other": "Sarah Iliev",
-    "prob": 52.8,
+    "prob": 52.7,
     "winner": "Sarah Iliev",
     "correct": false
    },
@@ -830,7 +863,7 @@
     "round": "Final",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Veronika Erjavec",
-    "prob": 55.6,
+    "prob": 55.7,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -841,7 +874,7 @@
     "round": "Semifinal",
     "pick": "Julia Riera",
     "other": "Veronika Erjavec",
-    "prob": 55.9,
+    "prob": 56.0,
     "winner": "Veronika Erjavec",
     "correct": false
    },
@@ -852,7 +885,7 @@
     "round": "Semifinal",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Varvara Lepchenko",
-    "prob": 67.4,
+    "prob": 67.5,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -885,7 +918,7 @@
     "round": "Quarterfinal",
     "pick": "Laura Samson",
     "other": "Varvara Lepchenko",
-    "prob": 61.4,
+    "prob": 61.6,
     "winner": "Varvara Lepchenko",
     "correct": false
    },
@@ -896,7 +929,7 @@
     "round": "Round 2",
     "pick": "Nadia Podoroska",
     "other": "Maria Lourdes Carle",
-    "prob": 60.4,
+    "prob": 60.3,
     "winner": "Maria Lourdes Carle",
     "correct": false
    },
@@ -907,7 +940,7 @@
     "round": "Round 2",
     "pick": "Laura Samson",
     "other": "Irene Burillo",
-    "prob": 55.0,
+    "prob": 55.2,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -918,7 +951,7 @@
     "round": "Round 2",
     "pick": "Varvara Lepchenko",
     "other": "Sofia Costoulas",
-    "prob": 50.5,
+    "prob": 50.3,
     "winner": "Varvara Lepchenko",
     "correct": true
    },
@@ -929,7 +962,7 @@
     "round": "Round 2",
     "pick": "Guiomar Maristany Zuleta De Reales",
     "other": "Nuria Brancaccio",
-    "prob": 66.4,
+    "prob": 66.5,
     "winner": "Guiomar Maristany Zuleta De Reales",
     "correct": true
    },
@@ -951,7 +984,7 @@
     "round": "Round 2",
     "pick": "Julia Riera",
     "other": "Ipek Oz",
-    "prob": 70.2,
+    "prob": 70.4,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -962,7 +995,7 @@
     "round": "Round 2",
     "pick": "Ariana Geerlings",
     "other": "Alicia Herrero Linana",
-    "prob": 53.7,
+    "prob": 53.4,
     "winner": "Alicia Herrero Linana",
     "correct": false
    },
@@ -984,7 +1017,7 @@
     "round": "Round 1",
     "pick": "Leyre Romero Gormaz",
     "other": "Nadia Podoroska",
-    "prob": 66.2,
+    "prob": 66.3,
     "winner": "Nadia Podoroska",
     "correct": false
    },
@@ -995,7 +1028,7 @@
     "round": "Round 1",
     "pick": "Irene Burillo",
     "other": "Lourdes Ayala",
-    "prob": 68.2,
+    "prob": 68.4,
     "winner": "Irene Burillo",
     "correct": true
    },
@@ -1039,7 +1072,7 @@
     "round": "Round 1",
     "pick": "Laura Samson",
     "other": "Victoria Bosio",
-    "prob": 79.9,
+    "prob": 80.1,
     "winner": "Laura Samson",
     "correct": true
    },
@@ -1061,7 +1094,7 @@
     "round": "Round 1",
     "pick": "Varvara Lepchenko",
     "other": "Abigail Rencheli",
-    "prob": 76.0,
+    "prob": 75.9,
     "winner": "Varvara Lepchenko",
     "correct": true
    },
@@ -1072,112 +1105,79 @@
     "round": "Round 1",
     "pick": "Nuria Brancaccio",
     "other": "Anastasia Zolotareva",
-    "prob": 58.4,
+    "prob": 58.2,
     "winner": "Nuria Brancaccio",
-    "correct": true
-   },
-   {
-    "date": "2026-11-23T15:25Z",
-    "tour": "WTA",
-    "event": "IEB+ Argentina Open",
-    "round": "Round 1",
-    "pick": "Ipek Oz",
-    "other": "Alexandra Osborne",
-    "prob": 82.3,
-    "winner": "Ipek Oz",
-    "correct": true
-   },
-   {
-    "date": "2026-11-23T15:20Z",
-    "tour": "WTA",
-    "event": "IEB+ Argentina Open",
-    "round": "Round 1",
-    "pick": "Ariana Geerlings",
-    "other": "Josefina Estevez",
-    "prob": 73.1,
-    "winner": "Ariana Geerlings",
-    "correct": true
-   },
-   {
-    "date": "2026-11-23T14:05Z",
-    "tour": "WTA",
-    "event": "IEB+ Argentina Open",
-    "round": "Round 1",
-    "pick": "Carole Monnet",
-    "other": "Berta Bonardi",
-    "prob": 82.2,
-    "winner": "Carole Monnet",
     "correct": true
    }
   ],
   "last100_correct": 64,
-  "from": "2025-12-11",
-  "to": "2026-12-11",
-  "matches": 10070,
-  "accuracy": 66.3,
-  "elo_only_accuracy": 64.5,
+  "from": "2025-12-12",
+  "to": "2026-12-12",
+  "matches": 10067,
+  "accuracy": 66.2,
+  "elo_only_accuracy": 64.6,
   "brier": 0.21,
   "coin_flip_brier": 0.25,
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3537,
+    "matches": 3539,
     "predicted": 54.9,
-    "actual": 54.3
+    "actual": 54.2
    },
    {
     "range": "60-70%",
-    "matches": 2981,
+    "matches": 2980,
     "predicted": 64.8,
-    "actual": 64.2
+    "actual": 64.3
    },
    {
     "range": "70-80%",
-    "matches": 2210,
-    "predicted": 74.6,
-    "actual": 75.8
+    "matches": 2205,
+    "predicted": 74.5,
+    "actual": 75.9
    },
    {
     "range": "80-90%",
-    "matches": 1123,
+    "matches": 1125,
     "predicted": 84.3,
     "actual": 85.0
    },
    {
     "range": "90-100%",
-    "matches": 219,
+    "matches": 218,
     "predicted": 92.7,
     "actual": 93.6
    }
   ],
-  "logloss": 0.6064,
-  "train_matches": 42850,
+  "logloss": 0.6063,
+  "train_matches": 42856,
   "monthly": [
    {
     "key": "2025-12",
-    "n": 13,
-    "acc": 69.2,
-    "elo": 61.5,
-    "ll": 0.574
+    "n": 7,
+    "acc": 71.4,
+    "elo": 57.1,
+    "ll": 0.6433
    },
    {
     "key": "2026-01",
     "n": 945,
-    "acc": 66.6,
+    "acc": 66.5,
     "elo": 65.5,
     "ll": 0.5931
    },
    {
     "key": "2026-02",
     "n": 965,
-    "acc": 67.8,
+    "acc": 67.7,
     "elo": 66.0,
-    "ll": 0.6042
+    "ll": 0.6041
    },
    {
     "key": "2026-03",
     "n": 812,
-    "acc": 66.7,
+    "acc": 66.9,
     "elo": 65.1,
     "ll": 0.5981
    },
@@ -1186,40 +1186,40 @@
     "n": 842,
     "acc": 66.5,
     "elo": 63.9,
-    "ll": 0.6156
+    "ll": 0.6155
    },
    {
     "key": "2026-05",
     "n": 1043,
-    "acc": 65.2,
+    "acc": 65.1,
     "elo": 63.1,
     "ll": 0.6152
    },
    {
     "key": "2026-06",
     "n": 1121,
-    "acc": 62.1,
+    "acc": 62.0,
     "elo": 61.2,
-    "ll": 0.6399
+    "ll": 0.6398
    },
    {
     "key": "2026-07",
     "n": 980,
     "acc": 67.9,
     "elo": 65.7,
-    "ll": 0.5935
+    "ll": 0.5934
    },
    {
     "key": "2026-08",
     "n": 944,
-    "acc": 63.9,
+    "acc": 64.0,
     "elo": 65.4,
     "ll": 0.6195
    },
    {
     "key": "2026-09",
     "n": 908,
-    "acc": 70.2,
+    "acc": 69.9,
     "elo": 65.9,
     "ll": 0.5713
    },
@@ -1228,21 +1228,21 @@
     "n": 1049,
     "acc": 65.4,
     "elo": 64.3,
-    "ll": 0.6158
+    "ll": 0.6157
    },
    {
     "key": "2026-11",
     "n": 389,
-    "acc": 70.4,
+    "acc": 70.7,
     "elo": 65.3,
-    "ll": 0.5736
+    "ll": 0.5735
    },
    {
     "key": "2026-12",
-    "n": 59,
-    "acc": 62.7,
-    "elo": 62.7,
-    "ll": 0.6385
+    "n": 62,
+    "acc": 64.5,
+    "elo": 64.5,
+    "ll": 0.6255
    }
   ],
   "splits": [
@@ -1257,8 +1257,8 @@
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8207,
-    "acc": 66.1,
+    "n": 8204,
+    "acc": 66.0,
     "elo": 64.0,
     "ll": 0.6111
    },
@@ -1268,7 +1268,7 @@
     "n": 2822,
     "acc": 66.5,
     "elo": 63.3,
-    "ll": 0.614
+    "ll": 0.6139
    },
    {
     "kind": "surface",
@@ -1276,7 +1276,7 @@
     "n": 86,
     "acc": 72.1,
     "elo": 74.4,
-    "ll": 0.538
+    "ll": 0.5382
    },
    {
     "kind": "surface",
@@ -1289,31 +1289,31 @@
    {
     "kind": "surface",
     "key": "hard",
-    "n": 5396,
+    "n": 5390,
     "acc": 66.4,
     "elo": 65.0,
-    "ll": 0.6011
+    "ll": 0.6012
    },
    {
     "kind": "surface",
     "key": "hard indoor",
-    "n": 593,
-    "acc": 67.1,
-    "elo": 67.6,
-    "ll": 0.6022
+    "n": 596,
+    "acc": 67.3,
+    "elo": 67.8,
+    "ll": 0.6011
    },
    {
     "kind": "tour",
     "key": "ATP",
-    "n": 3765,
+    "n": 3768,
     "acc": 65.7,
     "elo": 64.2,
-    "ll": 0.6156
+    "ll": 0.6154
    },
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6305,
+    "n": 6299,
     "acc": 66.6,
     "elo": 64.8,
     "ll": 0.6009
@@ -1324,11 +1324,11 @@
   "ATP": [
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.373
+    "weight": 0.374
    },
    {
     "factor": "Tour experience",
-    "weight": 0.326
+    "weight": 0.325
    },
    {
     "factor": "Age (younger = still improving)",
@@ -1336,43 +1336,43 @@
    },
    {
     "factor": "Strength on this surface",
-    "weight": 0.32
+    "weight": 0.321
    },
    {
     "factor": "Peak rating, recent",
     "weight": 0.134
    },
    {
-    "factor": "Days since last match (rust)",
-    "weight": -0.123
-   },
-   {
     "factor": "Rating gap after a layoff",
     "weight": -0.123
    },
    {
+    "factor": "Days since last match (rust)",
+    "weight": -0.122
+   },
+   {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.089
+    "weight": 0.09
    },
    {
     "factor": "Record in best-of-3",
-    "weight": -0.08
+    "weight": -0.081
    },
    {
     "factor": "Games played, last 3 days",
-    "weight": -0.078
+    "weight": -0.079
    },
    {
     "factor": "Past results at this tournament",
-    "weight": 0.052
+    "weight": 0.053
    },
    {
     "factor": "Rest since last match",
-    "weight": -0.046
+    "weight": -0.047
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
-    "weight": 0.039
+    "weight": 0.041
    },
    {
     "factor": "Games played, last 14 days",
@@ -1384,7 +1384,7 @@
    },
    {
     "factor": "Share of games won, last 20",
-    "weight": 0.031
+    "weight": 0.029
    },
    {
     "factor": "Came through qualifying",
@@ -1392,7 +1392,7 @@
    },
    {
     "factor": "Record in best-of-5",
-    "weight": 0.024
+    "weight": 0.023
    },
    {
     "factor": "Grand Slam record",
@@ -1400,7 +1400,7 @@
    },
    {
     "factor": "Indoor record",
-    "weight": 0.016
+    "weight": 0.017
    },
    {
     "factor": "Form, last 10 matches",
@@ -1412,19 +1412,19 @@
    },
    {
     "factor": "Rising / falling, last 60 days",
-    "weight": 0.014
+    "weight": 0.013
    },
    {
     "factor": "Tiebreak record",
-    "weight": -0.012
+    "weight": -0.013
    },
    {
     "factor": "Played the day before",
-    "weight": -0.01
+    "weight": -0.011
    },
    {
     "factor": "Lucky loser (lost in qualifying)",
-    "weight": -0.004
+    "weight": -0.005
    }
   ],
   "WTA": [
@@ -1536,11 +1536,11 @@
  },
  "matches": [
   {
-   "id": "187750",
-   "date": "2026-12-11T18:30Z",
+   "id": "187763",
+   "date": "2026-12-12T18:00Z",
    "tour": "ATP",
    "event": "Next Gen ATP Finals",
-   "round": "Group Stage",
+   "round": "Semifinal",
    "slam": false,
    "surface": "hard (indoor)",
    "best_of": 5,
@@ -1548,147 +1548,143 @@
    "court": "Centre Court",
    "weather": null,
    "a": {
-    "name": "Federico Cina",
-    "country": "Italy",
-    "elo": 1544,
-    "selo": 1508,
-    "matches": 40,
-    "form": "WWLLL",
+    "name": "Rei Sakamoto",
+    "country": "Japan",
+    "elo": 1694,
+    "selo": 1693,
+    "matches": 48,
+    "form": "WLLWW",
     "hist": [
      [
-      "2026-03-31",
-      1515
+      "2026-01-15",
+      1645
      ],
      [
-      "2026-04-22",
-      1490
+      "2026-01-20",
+      1625
      ],
      [
-      "2026-05-07",
-      1480
+      "2026-03-03",
+      1603
      ],
      [
-      "2026-05-18",
-      1520
+      "2026-03-20",
+      1622
      ],
      [
-      "2026-05-20",
-      1561
+      "2026-03-21",
+      1616
      ],
      [
-      "2026-05-24",
-      1597
+      "2026-03-29",
+      1632
      ],
      [
-      "2026-05-27",
-      1557
-     ],
-     [
-      "2026-06-22",
-      1592
-     ],
-     [
-      "2026-06-24",
-      1558
-     ],
-     [
-      "2026-07-11",
-      1575
-     ],
-     [
-      "2026-07-12",
-      1589
-     ],
-     [
-      "2026-07-14",
-      1574
-     ],
-     [
-      "2026-07-18",
-      1583
-     ],
-     [
-      "2026-07-19",
-      1592
-     ],
-     [
-      "2026-07-20",
-      1570
-     ],
-     [
-      "2026-08-26",
-      1590
-     ],
-     [
-      "2026-08-28",
-      1610
-     ],
-     [
-      "2026-08-31",
-      1591
-     ],
-     [
-      "2026-09-22",
-      1604
-     ],
-     [
-      "2026-09-23",
-      1571
-     ],
-     [
-      "2026-09-24",
-      1608
-     ],
-     [
-      "2026-09-26",
-      1582
-     ],
-     [
-      "2026-10-05",
-      1590
-     ],
-     [
-      "2026-10-06",
+      "2026-03-30",
       1602
      ],
      [
+      "2026-04-20",
+      1641
+     ],
+     [
+      "2026-04-21",
+      1622
+     ],
+     [
+      "2026-05-19",
+      1585
+     ],
+     [
+      "2026-06-22",
+      1593
+     ],
+     [
+      "2026-06-24",
+      1605
+     ],
+     [
+      "2026-06-25",
+      1593
+     ],
+     [
+      "2026-08-24",
+      1603
+     ],
+     [
+      "2026-08-26",
+      1633
+     ],
+     [
+      "2026-08-28",
+      1661
+     ],
+     [
+      "2026-08-31",
+      1674
+     ],
+     [
+      "2026-09-02",
+      1664
+     ],
+     [
+      "2026-09-30",
+      1650
+     ],
+     [
+      "2026-10-05",
+      1664
+     ],
+     [
+      "2026-10-06",
+      1679
+     ],
+     [
       "2026-10-07",
-      1586
+      1698
+     ],
+     [
+      "2026-10-09",
+      1729
+     ],
+     [
+      "2026-10-11",
+      1720
      ],
      [
       "2026-10-17",
-      1597
+      1729
      ],
      [
       "2026-10-18",
-      1609
+      1741
      ],
      [
-      "2026-10-19",
-      1596
+      "2026-10-20",
+      1723
      ],
      [
       "2026-12-09",
-      1573
+      1676
      ],
      [
       "2026-12-10",
-      1544
+      1685
+     ],
+     [
+      "2026-12-11",
+      1694
      ]
     ]
    },
    "b": {
     "name": "Martin Landaluce",
     "country": "Spain",
-    "elo": 1608,
-    "selo": 1589,
-    "matches": 73,
-    "form": "LLLWW",
+    "elo": 1624,
+    "selo": 1608,
+    "matches": 74,
+    "form": "LLWWW",
     "hist": [
-     [
-      "2026-04-23",
-      1603
-     ],
      [
       "2026-05-04",
       1634
@@ -1804,6 +1800,10 @@
      [
       "2026-12-10",
       1608
+     ],
+     [
+      "2026-12-11",
+      1624
      ]
     ]
    },
@@ -1811,47 +1811,47 @@
     0,
     0
    ],
-   "prob_a": 33.2,
-   "confidence": "Lean",
+   "prob_a": 56.7,
+   "confidence": "Toss-up",
    "why": [
     {
-     "factor": "Past results at this tournament",
-     "favours": "b",
-     "weight": 0.14
-    },
-    {
      "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.14
+     "favours": "a",
+     "weight": 0.15
     },
     {
      "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.14
+    },
+    {
+     "factor": "Past results at this tournament",
      "favours": "b",
-     "weight": 0.12
+     "weight": 0.09
     },
     {
      "factor": "Tour experience",
      "favours": "b",
-     "weight": 0.12
+     "weight": 0.09
     },
     {
      "factor": "Games played, last 3 days",
-     "favours": "b",
-     "weight": 0.07
+     "favours": "a",
+     "weight": 0.08
     },
     {
-     "factor": "Age (younger = still improving)",
+     "factor": "Games played yesterday",
      "favours": "a",
-     "weight": 0.06
+     "weight": 0.07
     }
    ]
   },
   {
-   "id": "187755",
-   "date": "2026-12-11T20:00Z",
+   "id": "187762",
+   "date": "2026-12-12T19:30Z",
    "tour": "ATP",
    "event": "Next Gen ATP Finals",
-   "round": "Group Stage",
+   "round": "Semifinal",
    "slam": false,
    "surface": "hard (indoor)",
    "best_of": 5,
@@ -1859,94 +1859,12 @@
    "court": "Centre Court",
    "weather": null,
    "a": {
-    "name": "Joel Josef Schwaerzler",
-    "country": "Austria",
-    "elo": 1388,
-    "selo": 1416,
-    "matches": 18,
-    "form": "LLLLW",
-    "hist": [
-     [
-      "2023-07-29",
-      1421
-     ],
-     [
-      "2024-07-22",
-      1399
-     ],
-     [
-      "2024-10-21",
-      1395
-     ],
-     [
-      "2025-07-21",
-      1386
-     ],
-     [
-      "2025-10-18",
-      1373
-     ],
-     [
-      "2026-03-30",
-      1415
-     ],
-     [
-      "2026-03-31",
-      1377
-     ],
-     [
-      "2026-05-19",
-      1447
-     ],
-     [
-      "2026-05-20",
-      1431
-     ],
-     [
-      "2026-06-22",
-      1414
-     ],
-     [
-      "2026-07-13",
-      1404
-     ],
-     [
-      "2026-07-20",
-      1379
-     ],
-     [
-      "2026-08-24",
-      1405
-     ],
-     [
-      "2026-08-26",
-      1389
-     ],
-     [
-      "2026-10-17",
-      1374
-     ],
-     [
-      "2026-10-24",
-      1367
-     ],
-     [
-      "2026-12-09",
-      1348
-     ],
-     [
-      "2026-12-10",
-      1388
-     ]
-    ]
-   },
-   "b": {
     "name": "Darwin Blanch",
     "country": "USA",
-    "elo": 1503,
-    "selo": 1487,
-    "matches": 26,
-    "form": "LLLWL",
+    "elo": 1518,
+    "selo": 1507,
+    "matches": 27,
+    "form": "LLWLW",
     "hist": [
      [
       "2024-03-20",
@@ -2051,6 +1969,36 @@
      [
       "2026-12-10",
       1503
+     ],
+     [
+      "2026-12-11",
+      1518
+     ]
+    ]
+   },
+   "b": {
+    "name": "Jan Kumstat",
+    "country": "Czechia",
+    "elo": 1670,
+    "selo": 1676,
+    "matches": 4,
+    "form": "LWWW",
+    "hist": [
+     [
+      "2026-10-18",
+      1460
+     ],
+     [
+      "2026-12-09",
+      1594
+     ],
+     [
+      "2026-12-10",
+      1645
+     ],
+     [
+      "2026-12-11",
+      1670
      ]
     ]
    },
@@ -2058,38 +2006,38 @@
     0,
     0
    ],
-   "prob_a": 36.0,
-   "confidence": "Lean",
+   "prob_a": 31.1,
+   "confidence": "Low data",
    "why": [
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.35
+    },
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.22
+     "weight": 0.3
     },
     {
      "factor": "Strength on this surface",
      "favours": "b",
-     "weight": 0.15
+     "weight": 0.29
     },
     {
-     "factor": "Peak rating, recent",
+     "factor": "Games won vs expected, last 20",
      "favours": "b",
-     "weight": 0.14
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.08
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.07
+     "weight": 0.22
     },
     {
      "factor": "Games played yesterday",
-     "favours": "a",
-     "weight": 0.07
+     "favours": "b",
+     "weight": 0.1
+    },
+    {
+     "factor": "Record in best-of-5",
+     "favours": "b",
+     "weight": 0.09
     }
    ]
   }
@@ -2099,7 +2047,7 @@
    "tour": "ATP",
    "name": "Next Gen ATP Finals",
    "start": "2026-12-09",
-   "end": "2026-12-12",
+   "end": "2026-12-13",
    "slam": false,
    "surface": "hard (indoor)",
    "venue": "Centre Court, Reggio Calabria, Italy",
@@ -2120,20 +2068,20 @@
     {
      "name": "Rei Sakamoto",
      "country": "Japan",
-     "rating": 1683,
-     "form": "WWLLW"
+     "rating": 1693,
+     "form": "WLLWW"
     },
     {
      "name": "Martin Landaluce",
      "country": "Spain",
-     "rating": 1589,
-     "form": "LLLWW"
+     "rating": 1608,
+     "form": "LLWWW"
     },
     {
-     "name": "Federico Cina",
-     "country": "Italy",
-     "rating": 1508,
-     "form": "WWLLL"
+     "name": "Darwin Blanch",
+     "country": "USA",
+     "rating": 1507,
+     "form": "LLWLW"
     }
    ]
   },
@@ -3897,7 +3845,7 @@
     "hard": 2043,
     "clay": 2029,
     "grass": 1839,
-    "trend": 3,
+    "trend": 1,
     "age": 29.6,
     "form": "WWWLLWWWWL",
     "last": "2026-11-22",
@@ -4842,7 +4790,7 @@
     "hard": 1934,
     "clay": 1842,
     "grass": 1850,
-    "trend": 5,
+    "trend": 0,
     "age": 27.8,
     "form": "WWWLWWWWLL",
     "last": "2026-11-04",
@@ -5652,7 +5600,7 @@
     "hard": 1876,
     "clay": 1740,
     "grass": 1764,
-    "trend": 19,
+    "trend": 15,
     "age": 27.5,
     "form": "WWWWLWWWWW",
     "last": "2026-10-18",
@@ -5787,7 +5735,7 @@
     "hard": 1846,
     "clay": 1818,
     "grass": 1874,
-    "trend": -12,
+    "trend": -7,
     "age": 29.8,
     "form": "WWWWWWLWLL",
     "last": "2026-11-02",
@@ -6327,7 +6275,7 @@
     "hard": 1861,
     "clay": 1860,
     "grass": 1529,
-    "trend": -24,
+    "trend": -13,
     "age": 21.3,
     "form": "WWLWLWWLWL",
     "last": "2026-10-28",
@@ -6597,7 +6545,7 @@
     "hard": 1810,
     "clay": 1781,
     "grass": 1804,
-    "trend": 2,
+    "trend": 4,
     "age": 29.5,
     "form": "WLWWLLWWLW",
     "last": "2026-10-23",
@@ -7542,7 +7490,7 @@
     "hard": 1888,
     "clay": 1390,
     "grass": 1507,
-    "trend": -5,
+    "trend": -26,
     "age": 21.9,
     "form": "LWWWLWWWWL",
     "last": "2026-11-03",
@@ -7947,7 +7895,7 @@
     "hard": 1808,
     "clay": 1785,
     "grass": 1738,
-    "trend": -8,
+    "trend": -3,
     "age": 30.6,
     "form": "WLWWLWWLLL",
     "last": "2026-11-04",
@@ -9163,7 +9111,7 @@
     "clay": 1840,
     "grass": 1493,
     "trend": -18,
-    "age": 21.3,
+    "age": 21.4,
     "form": "WLLWLWLWLL",
     "last": "2026-10-21",
     "hist": [
@@ -12809,7 +12757,7 @@
     "hard": 1897,
     "clay": 2035,
     "grass": 1677,
-    "trend": -48,
+    "trend": -31,
     "age": 24.5,
     "form": "LWWWLLLLLL",
     "last": "2026-11-12",
@@ -13484,7 +13432,7 @@
     "hard": 1948,
     "clay": 1890,
     "grass": 1650,
-    "trend": 38,
+    "trend": 32,
     "age": 22.7,
     "form": "LWWWLWWWWL",
     "last": "2026-11-13",
@@ -14024,7 +13972,7 @@
     "hard": 1845,
     "clay": 1907,
     "grass": 1353,
-    "trend": 102,
+    "trend": 88,
     "age": 25.2,
     "form": "WWLLWWWWWW",
     "last": "2026-10-18",
@@ -14159,7 +14107,7 @@
     "hard": 1880,
     "clay": 1878,
     "grass": 1499,
-    "trend": -44,
+    "trend": -34,
     "age": 36.7,
     "form": "WWLLWLLWWL",
     "last": "2026-11-06",
@@ -14564,7 +14512,7 @@
     "hard": 1844,
     "clay": 1602,
     "grass": 1754,
-    "trend": -31,
+    "trend": -37,
     "age": 20.8,
     "form": "WLWWWWLWLL",
     "last": "2026-10-27",
@@ -14834,7 +14782,7 @@
     "hard": 1837,
     "clay": 1790,
     "grass": 1830,
-    "trend": -27,
+    "trend": -15,
     "age": 31.1,
     "form": "LWWWWLLLWL",
     "last": "2026-10-29",
@@ -14969,7 +14917,7 @@
     "hard": 1866,
     "clay": 1710,
     "grass": 1708,
-    "trend": 34,
+    "trend": 46,
     "age": 30.6,
     "form": "WLWLLWWWWW",
     "last": "2026-10-28",
@@ -16049,7 +15997,7 @@
     "hard": 1779,
     "clay": 1839,
     "grass": 1858,
-    "trend": 41,
+    "trend": 29,
     "age": 29.5,
     "form": "LWLWLWWWWL",
     "last": "2026-10-17",
@@ -16312,141 +16260,6 @@
     ]
    },
    {
-    "name": "Emma Raducanu",
-    "country": "Great Britain",
-    "elo": 1868,
-    "matches": 104,
-    "hard": 1808,
-    "clay": 1678,
-    "grass": 1798,
-    "trend": 0,
-    "age": 24.1,
-    "form": "LWLLLWWWWL",
-    "last": "2026-06-14",
-    "hist": [
-     [
-      "2025-08-02",
-      1925
-     ],
-     [
-      "2025-08-09",
-      1941
-     ],
-     [
-      "2025-08-11",
-      1937
-     ],
-     [
-      "2025-08-24",
-      1944
-     ],
-     [
-      "2025-08-27",
-      1957
-     ],
-     [
-      "2025-08-29",
-      1942
-     ],
-     [
-      "2025-09-17",
-      1951
-     ],
-     [
-      "2025-09-18",
-      1934
-     ],
-     [
-      "2025-09-27",
-      1942
-     ],
-     [
-      "2025-09-29",
-      1930
-     ],
-     [
-      "2025-10-14",
-      1907
-     ],
-     [
-      "2026-01-14",
-      1914
-     ],
-     [
-      "2026-01-15",
-      1880
-     ],
-     [
-      "2026-01-18",
-      1886
-     ],
-     [
-      "2026-01-21",
-      1866
-     ],
-     [
-      "2026-02-02",
-      1877
-     ],
-     [
-      "2026-02-04",
-      1887
-     ],
-     [
-      "2026-02-05",
-      1899
-     ],
-     [
-      "2026-02-06",
-      1907
-     ],
-     [
-      "2026-02-07",
-      1887
-     ],
-     [
-      "2026-02-16",
-      1863
-     ],
-     [
-      "2026-03-06",
-      1875
-     ],
-     [
-      "2026-03-08",
-      1865
-     ],
-     [
-      "2026-05-19",
-      1846
-     ],
-     [
-      "2026-05-24",
-      1823
-     ],
-     [
-      "2026-06-09",
-      1834
-     ],
-     [
-      "2026-06-12",
-      1857
-     ],
-     [
-      "2026-06-13",
-      1865
-     ],
-     [
-      "2026-06-13",
-      1891
-     ],
-     [
-      "2026-06-14",
-      1868
-     ]
-    ]
-   },
-   {
     "name": "Maria Sakkari",
     "country": "Greece",
     "elo": 1850,
@@ -16454,7 +16267,7 @@
     "hard": 1844,
     "clay": 1708,
     "grass": 1573,
-    "trend": 29,
+    "trend": 12,
     "age": 31.4,
     "form": "LWWWLLWWWL",
     "last": "2026-11-07",
@@ -16724,7 +16537,7 @@
     "hard": 1835,
     "clay": 1612,
     "grass": 1646,
-    "trend": 146,
+    "trend": 133,
     "age": 26.5,
     "form": "WWWWWLWWWW",
     "last": "2026-11-14",
@@ -16994,7 +16807,7 @@
     "hard": 1833,
     "clay": 1448,
     "grass": 1465,
-    "trend": 89,
+    "trend": 62,
     "age": 18.1,
     "form": "WWLWWLWWWL",
     "last": "2026-10-31",
@@ -17391,7 +17204,7 @@
     "hard": 1778,
     "clay": 1744,
     "grass": 1420,
-    "trend": 64,
+    "trend": 71,
     "age": 18.8,
     "form": "LLWWLWWWWL",
     "last": "2026-11-01",
@@ -17526,7 +17339,7 @@
     "hard": 1757,
     "clay": 1611,
     "grass": 1776,
-    "trend": 47,
+    "trend": 37,
     "age": 22.6,
     "form": "WLWWLWWWWL",
     "last": "2026-10-25",
@@ -18022,7 +17835,7 @@
     "hard": 1758,
     "clay": 1668,
     "grass": 1691,
-    "trend": -40,
+    "trend": -56,
     "age": 24.7,
     "form": "LWWWLWLWLL",
     "last": "2026-10-26",
@@ -18157,7 +17970,7 @@
     "hard": 1757,
     "clay": 1736,
     "grass": 1720,
-    "trend": -24,
+    "trend": -29,
     "age": 24.9,
     "form": "WLWLWWWLLL",
     "last": "2026-11-02",
@@ -18292,7 +18105,7 @@
     "hard": 1731,
     "clay": 1771,
     "grass": 1779,
-    "trend": -30,
+    "trend": -42,
     "age": 28.1,
     "form": "WWLWLWLLLL",
     "last": "2026-11-03",
@@ -18967,7 +18780,7 @@
     "hard": 1772,
     "clay": 1753,
     "grass": 1552,
-    "trend": 17,
+    "trend": 9,
     "age": 31.9,
     "form": "WWLWWLWWWL",
     "last": "2026-10-29",
@@ -19633,6 +19446,141 @@
       1772
      ]
     ]
+   },
+   {
+    "name": "Elisabetta Cocciaretto",
+    "country": "Italy",
+    "elo": 1769,
+    "matches": 186,
+    "hard": 1742,
+    "clay": 1701,
+    "grass": 1689,
+    "trend": 0,
+    "age": 25.9,
+    "form": "WWLLLLWWLL",
+    "last": "2026-08-31",
+    "hist": [
+     [
+      "2026-01-14",
+      1722
+     ],
+     [
+      "2026-01-15",
+      1738
+     ],
+     [
+      "2026-01-16",
+      1755
+     ],
+     [
+      "2026-01-17",
+      1770
+     ],
+     [
+      "2026-01-20",
+      1760
+     ],
+     [
+      "2026-02-06",
+      1765
+     ],
+     [
+      "2026-02-07",
+      1749
+     ],
+     [
+      "2026-02-08",
+      1758
+     ],
+     [
+      "2026-02-10",
+      1781
+     ],
+     [
+      "2026-02-11",
+      1788
+     ],
+     [
+      "2026-02-12",
+      1779
+     ],
+     [
+      "2026-02-13",
+      1785
+     ],
+     [
+      "2026-02-14",
+      1792
+     ],
+     [
+      "2026-03-19",
+      1799
+     ],
+     [
+      "2026-03-20",
+      1796
+     ],
+     [
+      "2026-04-01",
+      1805
+     ],
+     [
+      "2026-04-02",
+      1803
+     ],
+     [
+      "2026-04-14",
+      1809
+     ],
+     [
+      "2026-04-16",
+      1798
+     ],
+     [
+      "2026-04-22",
+      1779
+     ],
+     [
+      "2026-05-06",
+      1790
+     ],
+     [
+      "2026-05-08",
+      1803
+     ],
+     [
+      "2026-05-10",
+      1799
+     ],
+     [
+      "2026-05-26",
+      1783
+     ],
+     [
+      "2026-06-22",
+      1773
+     ],
+     [
+      "2026-06-29",
+      1763
+     ],
+     [
+      "2026-07-27",
+      1771
+     ],
+     [
+      "2026-07-29",
+      1783
+     ],
+     [
+      "2026-07-31",
+      1780
+     ],
+     [
+      "2026-08-31",
+      1769
+     ]
+    ]
    }
   ]
  },
@@ -19645,11 +19593,11 @@
   "matched": 0
  },
  "learning": {
-  "graded": 77,
-  "waiting": 3,
-  "correct": 47,
-  "expected": 51.0,
-  "accuracy": 61.0,
+  "graded": 80,
+  "waiting": 2,
+  "correct": 50,
+  "expected": 53.0,
+  "accuracy": 62.5,
   "bands": [
    {
     "range": "50-60%",
@@ -19659,15 +19607,15 @@
    },
    {
     "range": "60-70%",
-    "n": 18,
-    "right": 83.3,
+    "n": 20,
+    "right": 85.0,
     "said": 65.2
    },
    {
     "range": "70-80%",
-    "n": 16,
-    "right": 68.8,
-    "said": 74.0
+    "n": 17,
+    "right": 70.6,
+    "said": 73.9
    },
    {
     "range": "80-90%",
@@ -19685,23 +19633,23 @@
   "reasons": [
    {
     "factor": "Tour experience",
-    "n": 72,
-    "held": 68.1
+    "n": 75,
+    "held": 69.3
    },
    {
     "factor": "Overall strength (Elo)",
-    "n": 70,
-    "held": 57.1
+    "n": 73,
+    "held": 58.9
    },
    {
     "factor": "Peak rating, recent",
-    "n": 65,
-    "held": 61.5
+    "n": 68,
+    "held": 63.2
    },
    {
     "factor": "Strength on this surface",
-    "n": 64,
-    "held": 62.5
+    "n": 67,
+    "held": 64.2
    },
    {
     "factor": "Games won vs expected, last 20",
@@ -19715,13 +19663,13 @@
    },
    {
     "factor": "Age (younger = still improving)",
-    "n": 53,
-    "held": 43.4
+    "n": 56,
+    "held": 42.9
    },
    {
     "factor": "Share of games won, last 20",
-    "n": 51,
-    "held": 41.2
+    "n": 52,
+    "held": 42.3
    },
    {
     "factor": "Record in best-of-3",
@@ -19740,8 +19688,8 @@
    },
    {
     "factor": "Games played, last 3 days",
-    "n": 22,
-    "held": 54.5
+    "n": 24,
+    "held": 58.3
    },
    {
     "factor": "Rest since last match",
@@ -19755,8 +19703,8 @@
    },
    {
     "factor": "Games played yesterday",
-    "n": 14,
-    "held": 35.7
+    "n": 16,
+    "held": 37.5
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
@@ -19770,8 +19718,8 @@
    },
    {
     "factor": "Past results at this tournament",
-    "n": 9,
-    "held": 44.4
+    "n": 11,
+    "held": 45.5
    },
    {
     "factor": "Came through qualifying",
@@ -19780,25 +19728,25 @@
    },
    {
     "factor": "Record in best-of-5",
+    "n": 5,
+    "held": 40.0
+   },
+   {
+    "factor": "Indoor record",
     "n": 3,
-    "held": 66.7
+    "held": 33.3
    },
    {
     "factor": "Tiebreak record",
     "n": 2,
     "held": 100.0
-   },
-   {
-    "factor": "Indoor record",
-    "n": 2,
-    "held": 50.0
    }
   ],
   "main": [
    {
     "factor": "Overall strength (Elo)",
-    "n": 33,
-    "right": 63.6
+    "n": 35,
+    "right": 65.7
    },
    {
     "factor": "Tour experience",
@@ -19834,6 +19782,11 @@
     "factor": "Age (younger = still improving)",
     "n": 1,
     "right": 0.0
+   },
+   {
+    "factor": "Past results at this tournament",
+    "n": 1,
+    "right": 100.0
    }
   ],
   "misses": [
@@ -20416,11 +20369,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-11T15:13+00:00",
-   "accuracy": 66.3,
+   "trained_at": "2026-12-12T09:38+00:00",
+   "accuracy": 66.2,
    "brier": 0.21
   },
-  "graded_now": 1
+  "graded_now": 3
  },
- "history_matches": 60352
+ "history_matches": 60355
 }
