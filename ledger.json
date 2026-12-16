@@ -2727,7 +2727,10 @@
    "games_14d": -0.064
   },
   "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "model": "2026-12-16T08:38+00:00",
+  "winner": "Zhang Shuai",
+  "correct": true,
+  "score": "6.0-1.0 6.0-3.0"
  },
  "187596": {
   "date": "2026-12-15T05:00Z",
@@ -2930,7 +2933,10 @@
    "age": -0.097
   },
   "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "model": "2026-12-16T08:38+00:00",
+  "winner": "Jessika Ponchet",
+  "correct": true,
+  "score": "6.0-4.0 6.0-1.0"
  },
  "187594": {
   "date": "2026-12-16T12:00Z",
@@ -2956,7 +2962,10 @@
    "age": 0.119
   },
   "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "model": "2026-12-16T08:38+00:00",
+  "winner": "Sara Sorribes Tormo",
+  "correct": false,
+  "score": "3.0-6.0 6.0-1.0 6.0-4.0"
  },
  "187597": {
   "date": "2026-12-14T15:30Z",
@@ -3086,7 +3095,10 @@
    "qualifier": 0.236
   },
   "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "model": "2026-12-16T08:38+00:00",
+  "winner": "Vendula Valdmannova",
+  "correct": true,
+  "score": "7.0-6.0 7.0-5.0"
  },
  "187610": {
   "date": "2026-12-16T16:30Z",
@@ -3114,37 +3126,40 @@
    "qualifier": -0.236
   },
   "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "model": "2026-12-16T08:38+00:00",
+  "winner": "Lisa Pigato",
+  "correct": true,
+  "score": "6.0-4.0 6.0-1.0"
  },
  "187608": {
-  "date": "2026-12-17T05:00Z",
+  "date": "2026-12-17T09:00Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Round 2",
   "surface": "hard",
   "a": "Ekaterine Gorgodze",
   "b": "Joanna Garland",
-  "prob_a": 29.4,
+  "prob_a": 29.2,
   "market_a": null,
   "contrib": {
-   "elo": -0.534,
-   "surface_elo": -0.295,
-   "form_last10": 0.052,
+   "elo": -0.541,
+   "surface_elo": -0.297,
+   "form_last10": 0.054,
    "best_of_3_skill": 0.038,
-   "tiebreaks": -0.033,
-   "experience": 0.071,
-   "games_share": 0.141,
-   "games_share_vs_expected": -0.157,
-   "peak_elo": -0.131,
+   "tiebreaks": -0.039,
+   "experience": 0.072,
+   "games_share": 0.136,
+   "games_share_vs_expected": -0.152,
+   "peak_elo": -0.125,
    "age": -0.174,
-   "games_3d": -0.065,
-   "rest_days": 0.14
+   "games_3d": -0.063,
+   "rest_days": 0.137
   },
-  "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "made_at": "2026-12-16T21:08+00:00",
+  "model": "2026-12-16T21:08+00:00"
  },
  "187606": {
-  "date": "2026-12-17T05:00Z",
+  "date": "2026-12-17T11:30Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Round 2",
@@ -3154,21 +3169,21 @@
   "prob_a": 36.2,
   "market_a": null,
   "contrib": {
-   "elo": -0.534,
-   "surface_elo": -0.27,
-   "form_last10": 0.157,
-   "best_of_3_skill": 0.106,
-   "fatigue_7d": -0.036,
+   "elo": -0.541,
+   "surface_elo": -0.272,
+   "form_last10": 0.162,
+   "best_of_3_skill": 0.107,
+   "fatigue_7d": -0.034,
    "experience": -0.104,
-   "games_share": 0.231,
-   "games_share_vs_expected": -0.206,
-   "peak_elo": -0.173,
+   "games_share": 0.222,
+   "games_share_vs_expected": -0.2,
+   "peak_elo": -0.165,
    "age": 0.084,
-   "rest_days": -0.043,
+   "rest_days": -0.042,
    "qualifier": 0.236
   },
-  "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "made_at": "2026-12-16T21:08+00:00",
+  "model": "2026-12-16T21:08+00:00"
  },
  "187609": {
   "date": "2026-12-16T18:00Z",
@@ -3198,29 +3213,109 @@
   "model": "2026-12-16T08:38+00:00"
  },
  "187613": {
-  "date": "2026-12-17T05:00Z",
+  "date": "2026-12-17T14:30Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Round 2",
   "surface": "hard",
   "a": "Mia Ristic",
   "b": "Ekaterina Alexandrova",
-  "prob_a": 11.0,
+  "prob_a": 11.1,
   "market_a": null,
   "contrib": {
-   "elo": -1.001,
-   "surface_elo": -0.476,
-   "form_last10": 0.052,
-   "best_of_3_skill": 0.028,
+   "elo": -1.014,
+   "surface_elo": -0.479,
+   "form_last10": 0.054,
+   "best_of_3_skill": 0.029,
    "this_tournament": 0.068,
-   "experience": -0.296,
-   "games_share": 0.104,
-   "games_share_vs_expected": -0.327,
-   "peak_elo": -0.379,
-   "age": 0.209,
-   "rest_days": -0.055
+   "experience": -0.297,
+   "games_share": 0.1,
+   "games_share_vs_expected": -0.318,
+   "peak_elo": -0.361,
+   "age": 0.208,
+   "rest_days": -0.054
   },
-  "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "made_at": "2026-12-16T21:08+00:00",
+  "model": "2026-12-16T21:08+00:00"
+ },
+ "187614": {
+  "date": "2026-12-17T10:30Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Round 2",
+  "surface": "hard",
+  "a": "Vendula Valdmannova",
+  "b": "Zhang Shuai",
+  "prob_a": 41.4,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.212,
+   "surface_elo": -0.081,
+   "best_of_3_skill": 0.023,
+   "this_tournament": 0.029,
+   "experience": -0.34,
+   "games_share": -0.123,
+   "games_share_vs_expected": 0.08,
+   "age": 0.341,
+   "games_1d": 0.065,
+   "games_3d": -0.041,
+   "games_14d": -0.037
+  },
+  "made_at": "2026-12-16T21:08+00:00",
+  "model": "2026-12-16T21:08+00:00"
+ },
+ "187607": {
+  "date": "2026-12-17T13:00Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Round 2",
+  "surface": "hard",
+  "a": "Anna-Lena Friedsam",
+  "b": "Jessika Ponchet",
+  "prob_a": 61.3,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.079,
+   "surface_elo": 0.143,
+   "this_tournament": 0.077,
+   "experience": 0.027,
+   "games_share": -0.063,
+   "games_share_vs_expected": 0.109,
+   "peak_elo": 0.07,
+   "age": -0.048,
+   "games_1d": 0.069,
+   "back_to_back": 0.159,
+   "rest_days": -0.137
+  },
+  "made_at": "2026-12-16T21:08+00:00",
+  "model": "2026-12-16T21:08+00:00"
+ },
+ "187615": {
+  "date": "2026-12-17T16:00Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Round 2",
+  "surface": "hard",
+  "a": "Sara Sorribes Tormo",
+  "b": "Alice Tubello",
+  "prob_a": 44.9,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.141,
+   "surface_elo": -0.102,
+   "form_last10": 0.108,
+   "elo_trend_60d": 0.021,
+   "best_of_3_skill": 0.112,
+   "tiebreaks": 0.026,
+   "experience": 0.246,
+   "games_share": 0.176,
+   "games_share_vs_expected": -0.485,
+   "peak_elo": -0.096,
+   "age": -0.078,
+   "back_to_back": -0.159,
+   "rest_days": 0.157
+  },
+  "made_at": "2026-12-16T21:08+00:00",
+  "model": "2026-12-16T21:08+00:00"
  }
 }
