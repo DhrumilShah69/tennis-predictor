@@ -35,8 +35,8 @@ def fit(Xm, tr, w, yy=y):
 
 def rows(tour, before):
     if tour == "atp":
-        r = (t == "atp") & (d >= P.MEN_FROM) & (d < before)
-        return r, 0.5 ** ((day[r].max() - day[r]) / P.MEN_HALF_LIFE)
+        r = (t == "atp") & (d >= P.TRAIN_FROM) & (d < before)
+        return r, 0.5 ** ((day[r].max() - day[r]) / P.HALF_LIFE)
     r = (t == "wta") & (d >= exp9.WTA_FROM) & (d < before)
     return r, None
 
@@ -111,7 +111,7 @@ P.get_json = lambda url, cache_file=None, max_age_h=None: (
     json.load(open(cache_file, encoding="utf-8")) if cache_file and os.path.exists(cache_file) else None)
 P.time.sleep = lambda s: None
 done, _ = P.parse_matches(E.load_cached_events())
-old, _ = P.parse_matches(P.load_old_atp())
+old, _ = P.parse_matches(P.load_old())
 ids = {(m["tour"], m["id"]) for m in done}
 done = sorted([m for m in old if (m["tour"], m["id"]) not in ids] + done, key=lambda m: m["date"])
 assert len(done) == n

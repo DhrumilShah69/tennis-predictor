@@ -33,7 +33,7 @@ def dataset():
         json.load(open(cache_file, encoding="utf-8")) if cache_file and os.path.exists(cache_file) else None)
     P.time.sleep = lambda s: None  # cache-only: no network from here
     done, _ = P.parse_matches(E.load_cached_events())
-    old, _ = P.parse_matches(P.load_old_atp())
+    old, _ = P.parse_matches(P.load_old())
     ids = {(m["tour"], m["id"]) for m in done}
     done = sorted([m for m in old if (m["tour"], m["id"]) not in ids] + done, key=lambda m: m["date"])
     wx = P.weather_table({m["city"] for m in done if m["city"] and not m["indoor"] and m["date"] >= P.START.isoformat()}, date(2026, 11, 28))
@@ -78,8 +78,8 @@ def main():
     def train_rows(tour, before):
         """Same rule as the live model (women: own rows; men: own rows from 2015, old ones count less)."""
         if tour == "atp":
-            r = (t == "atp") & (d >= P.MEN_FROM) & (d < before)
-            return r, 0.5 ** ((day[r].max() - day[r]) / P.MEN_HALF_LIFE)
+            r = (t == "atp") & (d >= P.TRAIN_FROM) & (d < before)
+            return r, 0.5 ** ((day[r].max() - day[r]) / P.HALF_LIFE)
         r = (t == "wta") & (d >= WTA_FROM) & (d < before)
         return r, np.ones(int(r.sum()))
 

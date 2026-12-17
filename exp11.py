@@ -25,7 +25,7 @@ P.get_json = lambda url, cache_file=None, max_age_h=None: (
     json.load(open(cache_file, encoding="utf-8")) if cache_file and os.path.exists(cache_file) else None)
 P.time.sleep = lambda s: None  # cache-only
 done, _ = P.parse_matches(E.load_cached_events())
-old, _ = P.parse_matches(P.load_old_atp())
+old, _ = P.parse_matches(P.load_old())
 ids = {(m["tour"], m["id"]) for m in done}
 done = sorted([m for m in old if (m["tour"], m["id"]) not in ids] + done, key=lambda m: m["date"])
 assert len(done) == n and all(m["date"][:10] == x for m, x in zip(done, d)), "match order differs from exp9 dataset"
@@ -127,7 +127,7 @@ def replay(Xm):
             if not te.any():
                 continue
             if tour == "atp":
-                tr = (t == "atp") & (d >= P.MEN_FROM) & (d < mo + "-01"); w = 0.5 ** ((day[tr].max() - day[tr]) / P.MEN_HALF_LIFE)
+                tr = (t == "atp") & (d >= P.TRAIN_FROM) & (d < mo + "-01"); w = 0.5 ** ((day[tr].max() - day[tr]) / P.HALF_LIFE)
             else:
                 tr = (t == "wta") & (d >= exp9.WTA_FROM) & (d < mo + "-01"); w = None
             mod = LogisticRegression(C=1.0, max_iter=4000, fit_intercept=False).fit(Xm[tr], y[tr], sample_weight=w)

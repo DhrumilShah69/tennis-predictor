@@ -16,11 +16,10 @@ from sklearn.linear_model import LogisticRegression
 ROOT = os.path.dirname(os.path.abspath(__file__))
 CACHE = os.path.join(ROOT, "cache")
 START = date(2023, 1, 1)
-OLD_ATP = os.path.join(ROOT, "cache_old", "espn", "atp")  # ESPN men's results 2014-2022, frozen (fetch_old.py)
-MEN_FROM, MEN_HALF_LIFE = "2015-01-01", 730  # men's model: trains on 2015+, a match 2 years older counts half
-WOMEN_ONLY = True                            # True = women's model trains on women's matches only
-SPLIT_MEN = True                             # False = the old single model (for comparisons)
-ALL_FROM = "2024-01-01"                      # women's model: unchanged (both tours since 2024, equal weight)
+OLD = os.path.join(ROOT, "cache_old", "espn")  # ESPN results 2014-2022 per tour, frozen (fetch_old.py)
+# each tour's model trains on its own matches from 2015, a match 2 years older counts half
+# (men since 28 Nov; women since 17 Dec, exp13.py: log loss +2.3e-3 [+0.4,+4.3] on Jul 2024-Dec 2026, accuracy flat)
+TRAIN_FROM, HALF_LIFE = "2015-01-01", 730
 AHEAD = 70  # days of schedule to look ahead (tournament list); matchups only exist once draws are out
 TOURS = {"atp": "Men's Singles", "wta": "Women's Singles"}
 ESPN = "https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/scoreboard?dates={d}"
@@ -187,13 +186,15 @@ def fetch_events(today):
     return list(events.values())
 
 
-def load_old_atp():
-    """Men's results 2014-2022 (28 Nov round 8: ~24k more matches = better men's ratings and model)."""
+def load_old():
+    """Results 2014-2022, both tours (men 28 Nov round 8, women 17 Dec: ~24k + ~23k more matches = better ratings and models)."""
     out = {}
-    for fn in sorted(os.listdir(OLD_ATP)) if os.path.isdir(OLD_ATP) else []:
-        with open(os.path.join(OLD_ATP, fn), encoding="utf-8") as f:
-            for e in json.load(f).get("events", []):
-                out[e["id"]] = ("atp", e)  # each event sits in several day files: keep the newest copy once
+    for tour in TOURS:
+        folder = os.path.join(OLD, tour)
+        for fn in sorted(os.listdir(folder)) if os.path.isdir(folder) else []:
+            with open(os.path.join(folder, fn), encoding="utf-8") as f:
+                for e in json.load(f).get("events", []):
+                    out[(tour, e["id"])] = (tour, e)  # each event sits in several day files: keep the newest copy once
     return list(out.values())
 
 
@@ -417,6 +418,12 @@ class Player:
         self.gs = deque(maxlen=20)  # (games share - 0.5, games share - Elo-expected share)
 
 
+def pk(tour, pid):
+    """Player key. ESPN numbers men and women separately, so the same id can be a man and a woman
+    (17 Dec 2026: 2 such ids in the live data, 6 with old women's results). Without the tour they shared one rating."""
+    return f"{tour}:{pid}"
+
+
 class Engine:
     """Walks matches in date order. features() only sees matches before this one (no peeking)."""
     # 28 Nov Phase 2 (exp6/exp7): head-to-head, heat, wind and home crowd added nothing -> removed;
@@ -456,6 +463,8 @@ class Engine:
         return ctx
 
     def features(self, m, a, b, wx, when):
+        ra, rb = a, b  # ESPN's own ids (bios)
+        a, b = pk(m.get("tour"), a), pk(m.get("tour"), b)
         A, B = self.pl[a], self.pl[b]
         s = m["surface"]
         ctx = self.contexts(m, wx)
@@ -527,7 +536,7 @@ class Engine:
             gs(A, 1) - gs(B, 1),
             (A.elo - B.elo) / 100 * max(rust(A), rust(B)),
             (peak(A) - peak(B)) / 100,
-            (age(a) - age(b)) / 5,
+            (age(ra) - age(rb)) / 5,
             (games(a, 1) - games(b, 1)) / 20, (games(a, 3) - games(b, 3)) / 40, (games(a, 14) - games(b, 14)) / 100,
             b2b(a) - b2b(b), rest(a) - rest(b),
             q(a, self.qual) - q(b, self.qual), q(a, self.lost_qual) - q(b, self.lost_qual),
@@ -536,7 +545,8 @@ class Engine:
     def update(self, m, wx, when):
         w = m["p"][0] if m["p"][0]["winner"] else m["p"][1]
         l = m["p"][1] if w is m["p"][0] else m["p"][0]
-        W, L = self.pl[w["id"]], self.pl[l["id"]]
+        kw_, kl_ = pk(m.get("tour"), w["id"]), pk(m.get("tour"), l["id"])
+        W, L = self.pl[kw_], self.pl[kl_]
         s = m["surface"]
         exp = 1 / (1 + 10 ** ((L.elo - W.elo) / 400))
         sexp = 1 / (1 + 10 ** ((L.selo[s] - W.selo[s]) / 400))
@@ -563,19 +573,19 @@ class Engine:
         for P, res in ((W, 1), (L, 0)):
             P.n += 1; P.sn[s] += 1; P.recent.append(res)
             P.history.append((when, nsets)); P.elo_log.append((when, P.elo))
-        key = tuple(sorted((w["id"], l["id"])))
-        i = 0 if w["id"] == key[0] else 1
+        key = tuple(sorted((kw_, kl_)))
+        i = 0 if kw_ == key[0] else 1
         self.h2h[key][i] += 1; self.h2hs[(key, s)][i] += 1
         if gw + gl:
             sh, es = gw / (gw + gl), 0.5 + 0.35 * (exp - 0.5)  # win prob .9 -> ~.64 games share
             W.gs.append((sh - 0.5, sh - es)); L.gs.append((0.5 - sh, es - sh))
         qround = "qual" in m.get("round", "").lower()
-        for x in (w, l):
-            self.load[x["id"]].append((when, gw + gl))
+        for x in (kw_, kl_):
+            self.load[x].append((when, gw + gl))
             if qround:
-                self.qual.add((m.get("event_id"), x["id"]))
+                self.qual.add((m.get("event_id"), x))
         if qround:
-            self.lost_qual.add((m.get("event_id"), l["id"]))
+            self.lost_qual.add((m.get("event_id"), kl_))
 
 
 def when_of(m):
@@ -612,7 +622,7 @@ def build(today):
     print("1/5 fetching ESPN results + schedule ...")
     events = fetch_events(today)
     done, upcoming = parse_matches(events)
-    old, _ = parse_matches(load_old_atp())
+    old, _ = parse_matches(load_old())
     ids = {(m["tour"], m["id"]) for m in done}
     done = sorted([m for m in old if (m["tour"], m["id"]) not in ids] + done, key=lambda m: m["date"])
     print(f"    {len(done)} finished singles matches ({sum(m['tour'] == 'atp' for m in done)} men's), {len(upcoming)} upcoming")
@@ -634,7 +644,7 @@ def build(today):
             a, b = b, a  # random-looking but fixed side per match, so runs stay comparable
         X.append(eng.features(m, a, b, w, when))
         y.append(int(m["p"][0]["winner"] == (m["p"][0]["id"] == a)))
-        meta.append((m["date"], eng.pl[a].n, eng.pl[b].n, m["tour"], m, a))
+        meta.append((m["date"], eng.pl[pk(m["tour"], a)].n, eng.pl[pk(m["tour"], b)].n, m["tour"], m, a))
         for x in m["p"]:
             seen[(m["tour"], x["id"])] = (x["name"], x["country"], m["date"])
         eng.update(m, w, when)
@@ -648,13 +658,8 @@ def build(today):
 
     def rows(tour, before):
         """Training rows + weights for one tour's model, using only matches before `before`."""
-        if tour == "atp" and SPLIT_MEN:
-            r = (tours == "atp") & (dates >= MEN_FROM) & (dates < before)
-            return r, 0.5 ** ((days[r].max() - days[r]) / MEN_HALF_LIFE)
-        r = (dates >= ALL_FROM) & (dates < before)
-        if tour == "wta" and WOMEN_ONLY:
-            r &= tours == "wta"
-        return r, None
+        r = (tours == tour) & (dates >= TRAIN_FROM) & (dates < before)
+        return r, 0.5 ** ((days[r].max() - days[r]) / HALF_LIFE)
 
     def fit_models(before):
         out = {}
@@ -740,7 +745,7 @@ def build(today):
         cf = coefs[m["tour"]]
         contrib = sorted(((LABELS[k], cf[k] * v) for k, v in zip(Engine.FEATURES, f) if abs(cf[k] * v) > 0.02),
                          key=lambda x: -abs(x[1]))
-        A, B = eng.pl[a], eng.pl[b]
+        A, B = eng.pl[pk(m["tour"], a)], eng.pl[pk(m["tour"], b)]
         preds.append({
             "id": m["id"], "date": m["date"], "tour": m["tour"].upper(), "event": m["event"], "round": m["round"], "slam": m["slam"],
             "surface": m["surface"] + (" (indoor)" if m["indoor"] else ""), "best_of": m["best_of"],
@@ -750,7 +755,7 @@ def build(today):
                   "matches": A.n, "form": "".join("W" if x else "L" for x in list(A.recent)[-5:]), "hist": elo_hist(A)},
             "b": {"name": m["p"][1]["name"], "country": m["p"][1]["country"], "elo": round(B.elo), "selo": round(B.selo[m["surface"]]),
                   "matches": B.n, "form": "".join("W" if x else "L" for x in list(B.recent)[-5:]), "hist": elo_hist(B)},
-            "h2h": eng.h2h[tuple(sorted((a, b)))][::1 if a < b else -1],  # [wins a, wins b]
+            "h2h": eng.h2h[tuple(sorted((pk(m["tour"], a), pk(m["tour"], b))))][::1 if pk(m["tour"], a) < pk(m["tour"], b) else -1],  # [wins a, wins b]
             "prob_a": round(pa * 100, 1), "confidence": confidence(pa, A.n, B.n),
             "why": [{"factor": k, "favours": "a" if v > 0 else "b", "weight": round(abs(v), 2)} for k, v in contrib[:6]],
             "contrib": {k: round(float(cf[k] * v), 3) for k, v in zip(Engine.FEATURES, f) if abs(cf[k] * v) > 0.02},
@@ -793,7 +798,7 @@ def save_json(path, obj):
         json.dump(obj, f, indent=1)
 
 
-MODEL_VERSION = 2  # 2 = separate men's (2015+, time-weighted) and women's models
+MODEL_VERSION = 3  # 2 = separate men's (2015+, time-weighted) and women's models; 3 = women also 2014+ history, same recipe
 
 
 def choose_model(candidates, backtest, n_train, path=MODEL):
@@ -899,7 +904,7 @@ def player_rankings(eng, seen, bios, today, top=60):
     for tour in TOURS:
         rows = []
         for (t, pid), (name, country, last) in seen.items():
-            P = eng.pl[pid]
+            P = eng.pl[pk(t, pid)]
             if t != tour or last < active or P.n < 15:
                 continue
             old = [e for d, e in P.elo_log if (today - d.date()).days >= 60]
@@ -926,7 +931,7 @@ def upcoming_events(events, eng, seen, preds, today, bios):
         slam = bool(ev.get("major")) or any(x in ev["name"].lower() for x in SLAMS)
 
         def rating(pid):
-            P = eng.pl[pid]
+            P = eng.pl[pk(tour, pid)]
             return P.elo + (P.selo[surface] - P.elo) * min(1.0, P.sn[surface] / 15)
 
         def eligible(t, pid):  # Next Gen Finals = 20 and under that season
@@ -936,14 +941,14 @@ def upcoming_events(events, eng, seen, preds, today, bios):
             return dob[:4].isdigit() and int(start[:4]) - int(dob[:4]) <= 20
 
         pool = [(rating(pid), pid, v) for (t, pid), v in seen.items()
-                if t == tour and v[2] >= active and eng.pl[pid].n >= 15 and eligible(t, pid)]
+                if t == tour and v[2] >= active and eng.pl[pk(t, pid)].n >= 15 and eligible(t, pid)]
         top = sorted(pool, key=lambda x: -x[0])[:5]
         out.append({"tour": tour.upper(), "name": ev["name"], "start": start, "end": end, "slam": slam,
                     "surface": surface + (" (indoor)" if indoor else ""),
                     "venue": (ev.get("venue") or {}).get("displayName", ""),
                     "predicted": sum(1 for p in preds if p["event"] == ev["name"]),
                     "favourites": [{"name": v[0], "country": v[1], "rating": round(r),
-                                    "form": "".join("W" if x else "L" for x in list(eng.pl[pid].recent)[-5:])} for r, pid, v in top]})
+                                    "form": "".join("W" if x else "L" for x in list(eng.pl[pk(tour, pid)].recent)[-5:])} for r, pid, v in top]})
     out.sort(key=lambda e: (e["start"], not e["slam"], e["tour"]))
     return out
 
@@ -980,7 +985,10 @@ def selftest():
     fb = eng.features(mk(99, "A", "B"), "B", "A", None, t0 + timedelta(days=30))
     fa = eng.features(mk(99, "A", "B"), "A", "B", None, t0 + timedelta(days=30))
     assert all(abs(x + y) < 1e-9 for x, y in zip(fa, fb)), "swapping players must flip every feature"
-    assert eng.pl["A"].elo + eng.pl["B"].elo < 3001 and eng.pl["A"].elo > 1700
+    assert eng.pl[pk(None, "A")].elo + eng.pl[pk(None, "B")].elo < 3001 and eng.pl[pk(None, "A")].elo > 1700
+    e2 = Engine()  # same ESPN id on both tours = two different people
+    e2.update({**mk(1, "7", "8"), "tour": "atp"}, None, t0)
+    assert e2.pl[pk("atp", "7")].n == 1 and e2.pl[pk("wta", "7")].n == 0
     assert tournament_info("Wimbledon", "atp") == ("grass", False)
     assert tournament_info("Porsche Tennis Grand Prix", "wta") == ("clay", True)
     assert tournament_info("Boss Open Stuttgart", "atp")[0] == "grass"

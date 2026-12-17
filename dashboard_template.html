@@ -391,13 +391,13 @@
 
   <section data-panel="model" hidden>
     <div class="panel"><h2>What moves a prediction</h2>
-      <div class="sub">Learned by the computer, not set by hand: the men's model from matches since 2015 (older ones count less), the women's from matches since 2024. Bar = learned weight × how much that factor usually differs between two players, so sizes compare fairly. Right (yellow) = being ahead on it raises the win chance. Left (blue-grey) = the model leans against it, usually because it overlaps with a bigger factor (for example best-of-3 record vs overall rating) and is correcting it.</div>
+      <div class="sub">Learned by the computer, not set by hand: one model per tour, from matches since 2015 (older ones count less). Bar = learned weight × how much that factor usually differs between two players, so sizes compare fairly. Right (yellow) = being ahead on it raises the win chance. Left (blue-grey) = the model leans against it, usually because it overlaps with a bigger factor (for example best-of-3 record vs overall rating) and is correcting it.</div>
       <div class="filters"><div class="seg" id="wTour"></div></div>
       <div id="cWeights" style="margin-top:6px"></div></div>
     <div class="panel prose"><h2>How it works</h2>
-      <p><b>Data.</b> ATP and WTA tour-level and Grand Slam singles results from ESPN: men since 2014 (about 40,000 matches), women since 2023, daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
+      <p><b>Data.</b> ATP and WTA tour-level and Grand Slam singles results from ESPN: since 2014 for both tours (about 84,000 matches), daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
       <p><b>Ratings.</b> Each player has an Elo rating overall and per surface. Beating a stronger player, or winning by a big score, moves it more. New players move faster.</p>
-      <p><b>Model.</b> 24 factors per match feed a logistic regression: one for men (trained on 2015 onward, a match two years older counts half, so the Federer and Nadal era weighs less) and one for women. It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
+      <p><b>Model.</b> 26 factors per match feed a logistic regression, one for men and one for women (each trained on 2015 onward; a match two years older counts half, so the Federer and Nadal era weighs less). It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
       <p id="oddsStatus"></p>
       <p><b>Honest ceiling.</b> Published studies get about 66% to 70% from this kind of data; betting markets get about 72%. Going higher needs serve and return stats or odds history.</p>
     </div>
@@ -547,7 +547,7 @@ $("tiles").innerHTML = [
   ["Last 100 matches", bt.last100_correct + " / 100", "picked correctly"],
   ["Coming up", DATA.matches.length + " matches", `${(DATA.events || []).length} tournaments in the next 10 weeks`],
 ].map(([k, v, s]) => `<div class="tile"><div class="k">${esc(k)}</div><div class="v" data-count>${esc(v)}</div><div class="s">${esc(s)}</div></div>`).join("");
-$("updated").textContent = `Updated ${fmtTime(DATA.updated)} · refreshes every 6 hours · built from ${DATA.history_matches.toLocaleString()} matches (men since 2014, women since 2023)`;
+$("updated").textContent = `Updated ${fmtTime(DATA.updated)} · refreshes every 6 hours · built from ${DATA.history_matches.toLocaleString()} matches (since 2014)`;
 /* floodlights: spotlight follows the cursor on cards; on the stat strip it spans every tile */
 if (matchMedia("(hover:hover)").matches) {
   let lit = [], raf = 0, pe, mag = null;

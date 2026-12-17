@@ -18,7 +18,7 @@ p, judged = pr["lr"], pr["judged"]
 X, y, d, t, ev, pa, pb = (ds[k] for k in ("X", "y", "d", "t", "ev", "pa", "pb"))
 
 done, _ = P.parse_matches(E.load_cached_events())
-old, _ = P.parse_matches(P.load_old_atp())
+old, _ = P.parse_matches(P.load_old())
 ids = {(m["tour"], m["id"]) for m in done}
 done = sorted([m for m in old if (m["tour"], m["id"]) not in ids] + done, key=lambda m: m["date"])
 assert len(done) == len(y) and all(m["date"][:10] == x for m, x in zip(done, d)), "match order differs from exp9 dataset"
