@@ -637,6 +637,7 @@ def build(today):
     eng = Engine(bios)
     X, y, meta = [], [], []
     seen = {}  # (tour, id) -> (name, country, last match date)
+    plog, since = defaultdict(list), (today - timedelta(days=730)).isoformat()  # last 2 years per player, for search
     for m in done:
         when, w = when_of(m), wx_of(m, wx)
         a, b = m["p"][0]["id"], m["p"][1]["id"]
@@ -647,6 +648,8 @@ def build(today):
         meta.append((m["date"], eng.pl[pk(m["tour"], a)].n, eng.pl[pk(m["tour"], b)].n, m["tour"], m, a))
         for x in m["p"]:
             seen[(m["tour"], x["id"])] = (x["name"], x["country"], m["date"])
+        if m["date"] >= since:
+            log_match(plog, eng, m)
         eng.update(m, w, when)
     X, y = np.array(X), np.array(y)
 
@@ -773,11 +776,13 @@ def build(today):
         p.pop("contrib", None)  # kept in the ledger, not needed on the page
     coming = upcoming_events(events, eng, seen, preds, today, bios)
     rankings = player_rankings(eng, seen, bios, today)
+    players = player_profiles(eng, seen, plog, bios, today)
     # weight x typical spread of the factor = how much it actually moves a prediction (comparable across factors)
     weights = {t.upper(): sorted(({"factor": LABELS[k], "weight": round(float(v * spread[t][k]), 3)} for k, v in coefs[t].items()),
                                  key=lambda x: -abs(x["weight"])) for t in TOURS}
     return {"updated": datetime.now(timezone.utc).isoformat(timespec="minutes"), "today": today.isoformat(),
-            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "odds": odds_status, "learning": learning, "history_matches": len(done)}
+            "backtest": backtest, "weights": weights, "matches": preds, "events": coming, "rankings": rankings, "odds": odds_status, "learning": learning, "history_matches": len(done),
+            "players": players}
 
 
 # ---------------------------------------------------------------- learning loop
@@ -918,6 +923,59 @@ def player_rankings(eng, seen, bios, today, top=60):
     return out
 
 
+def log_match(plog, eng, m):
+    """Each player's side of a finished match, with both ratings from before it (so 'chance' is an honest pre-match number)."""
+    (p0, k0), (p1, k1) = ((x, pk(m["tour"], x["id"])) for x in m["p"])
+    for me, km, op, ko in ((p0, k0, p1, k1), (p1, k1, p0, k0)):
+        e_me, e_op = eng.pl[km].elo, eng.pl[ko].elo
+        plog[km].append({"d": m["date"][:10], "ev": m["event"], "rd": m["round"], "s": m["surface"] + (" indoor" if m["indoor"] else ""),
+                         "slam": m["slam"], "op": op["name"], "oc": op["country"], "w": bool(me["winner"]),
+                         "sc": " ".join(f"{int(x)}-{int(y)}" for x, y in zip(me["sets"], op["sets"])),
+                         "oe": round(e_op), "ch": round(100 / (1 + 10 ** ((e_op - e_me) / 400)))})
+
+
+def player_profiles(eng, seen, plog, bios, today):
+    """Everyone who played in the last 2 years: ratings, records, insights, last 20 matches. Written to site/players.json,
+    which the page only downloads when someone searches for a player."""
+    year_ago, season = (today - timedelta(days=365)).isoformat(), str(today.year)
+    active = (today - timedelta(days=180)).isoformat()
+    rank = {}
+    for tour in TOURS:  # same rule as the Rankings tab: played in the last 6 months, 15+ matches
+        pool = sorted((-eng.pl[pk(t, pid)].elo, pid) for (t, pid), v in seen.items()
+                      if t == tour and v[2] >= active and eng.pl[pk(t, pid)].n >= 15)
+        rank.update({(tour, pid): i + 1 for i, (_, pid) in enumerate(pool)})
+
+    def wl(rows):
+        w = sum(r["w"] for r in rows)
+        return [w, len(rows) - w]
+
+    out = []
+    for (t, pid), (name, country, last) in seen.items():
+        rows = plog.get(pk(t, pid))
+        if not rows:
+            continue
+        P, yr = eng.pl[pk(t, pid)], [r for r in rows if r["d"] >= year_ago]
+        dob = (bios.get((t, pid)) or {}).get("dob")
+        wins = [r for r in yr if r["w"]]
+        best = max(wins, key=lambda r: r["oe"], default=None)
+        under = [r for r in yr if r["ch"] < 50]
+        out.append({
+            "name": name, "country": country, "tour": t.upper(), "rank": rank.get((t, pid)), "last": last[:10],
+            "age": round((today - date.fromisoformat(dob[:10])).days / 365.25, 1) if dob else None,
+            "elo": round(P.elo), "peak": round(max((e for _, e in P.elo_log), default=P.elo)), "matches": P.n,
+            "selo": {s: round(P.selo[s]) for s in ("hard", "clay", "grass")},
+            "form": "".join("W" if x else "L" for x in P.recent),
+            "season": wl([r for r in rows if r["d"].startswith(season)]), "year": wl(yr),
+            "surf": {s: wl([r for r in rows if r["s"].startswith(s)]) for s in ("hard", "clay", "grass")},  # last 2 years
+            "slams": wl([r for r in rows if r["slam"]]),
+            "upsets": [sum(r["w"] for r in under), len(under)],  # last 12 months as the lower-rated player: won, played
+            "letdowns": [sum(not r["w"] for r in yr if r["ch"] >= 50), sum(r["ch"] >= 50 for r in yr)],  # lost as favourite, played as favourite
+            "tb": P.tb, "decider": P.decider,
+            "best": best and {k: best[k] for k in ("d", "ev", "rd", "op", "oe", "sc")},
+            "hist": elo_hist(P), "recent": rows[::-1][:20]})
+    return sorted(out, key=lambda p: (p["rank"] is None, p["rank"] or 0, -p["elo"]))
+
+
 def upcoming_events(events, eng, seen, preds, today, bios):
     """Tournaments running now or starting in the next AHEAD days, with today's top 5 on that surface."""
     now, cut = today.isoformat(), (today + timedelta(days=AHEAD)).isoformat()
@@ -956,9 +1014,13 @@ def upcoming_events(events, eng, seen, preds, today, bios):
 def write_dashboard(data):
     with open(os.path.join(ROOT, "dashboard_template.html"), encoding="utf-8") as f:
         tpl = f.read()
+    players = data.pop("players", [])  # big: its own file, fetched by the page only when someone searches
     blob = json.dumps(data).replace("</", "<\\/")  # can't break out of the <script> tag
     out = os.path.join(ROOT, "site", "index.html")  # only site/ is published (Cloudflare Pages / Vercel)
     os.makedirs(os.path.dirname(out), exist_ok=True)
+    with open(os.path.join(ROOT, "site", "players.json"), "w", encoding="utf-8") as f:
+        f.write('{"updated":%s,"players":[\n%s]}' % (json.dumps(data["updated"]),  # one player per line: small git diffs
+                                                     ",\n".join(json.dumps(p, separators=(",", ":")) for p in players)))
     with open(out, "w", encoding="utf-8") as f:
         f.write(tpl.replace("/*__DATA__*/null", blob))
     with open(os.path.join(ROOT, "data.json"), "w", encoding="utf-8") as f:

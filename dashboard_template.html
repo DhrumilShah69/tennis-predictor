@@ -171,6 +171,9 @@
   .form i { font:600 9.5px/15px var(--mono); display:inline-block; width:15px; height:15px; text-align:center; border-radius:2px; margin-right:2px; }
   .form .W { background:color-mix(in srgb, var(--good) 20%, transparent); color:var(--good); }
   .form .L { background:var(--grid); color:var(--mute); }
+  .pcard { padding:0; overflow:hidden; } .pcard .phead { padding:16px 22px; cursor:pointer; display:flex; flex-wrap:wrap; gap:6px 14px; align-items:baseline; }
+  .pcard .phead b { font:400 22px/1.2 var(--serif); } .pcard .phead:focus-visible { outline:2px solid var(--accent); outline-offset:-2px; }
+  .insights { margin:0; padding-left:18px; line-height:1.75; font-size:13.5px; color:var(--ink2); }
   .ok { color:var(--good); font-weight:600; } .no { color:var(--bad); font-weight:600; }
   .up { color:var(--good); } .down { color:var(--bad); }
   .empty { border:1px dashed var(--line2); border-radius:3px; padding:44px 24px; text-align:center; color:var(--ink2); line-height:1.9; }
@@ -344,10 +347,11 @@
       <div class="seg" id="tourSeg"></div>
       <select id="conf" aria-label="Confidence"><option value="">Any confidence</option><option>Strong</option><option>Lean</option><option>Toss-up</option><option>Low data</option></select>
       <select id="sort" aria-label="Sort"><option value="time">Sort: start time</option><option value="conf">Sort: most confident</option><option value="close">Sort: closest matches</option></select>
-      <input type="search" id="q" placeholder="Search player or tournament">
+      <input type="search" id="q" placeholder="Search any player, or a tournament">
       <label class="toggle"><input type="checkbox" id="high"> 80%+ picks only</label>
       <span class="count" id="count"></span>
     </div>
+    <div id="plist"></div>
     <div id="list"></div>
     <div class="note">Win chances only. No bet calls: being right 70% of the time still loses money once the bookmaker's margin is taken out, and real-money betting is illegal in India.</div>
   </section>
@@ -594,7 +598,7 @@ function seg(el, opts, val, onChange) {
   el.querySelectorAll("button").forEach(b => b.onclick = () => { el.querySelectorAll("button").forEach(x => x.setAttribute("aria-pressed", x === b)); place(); onChange(b.dataset.v); });
   new ResizeObserver(place).observe(el); place();
 }
-const state = {tour: "", tour2: "", rkTour: "ATP", rkSurf: "elo", wTour: "ATP", open: new Set(), rkOpen: null};
+const state = {tour: "ATP", tour2: "ATP", pOpen: undefined, rkTour: "ATP", rkSurf: "elo", wTour: "ATP", open: new Set(), rkOpen: null};
 const TOUR_OPTS = [["", "All"], ["ATP", "ATP"], ["WTA", "WTA"], ["SLAM", "Grand Slams"]];
 const tourOk = (x, t) => !t || (t === "SLAM" ? x.slam : x.tour === t);
 const last = name => name.split(" ").slice(-1)[0];
@@ -643,7 +647,7 @@ function matchCard(m, idx, pos = 0) {
 function renderMatches(anim = true) {
   const c = $("conf").value, q = $("q").value.toLowerCase().trim(), only = $("high").checked, sort = $("sort").value;
   const conf = m => Math.max(m.prob_a, 100 - m.prob_a);
-  const rows = DATA.matches.map((m, i) => [m, i]).filter(([m]) => tourOk(m, state.tour) && (!c || m.confidence === c) &&
+  const rows = DATA.matches.map((m, i) => [m, i]).filter(([m]) => tourOk(m, q ? "" : state.tour) && (!c || m.confidence === c) &&
     (!only || conf(m) >= 80) && (!q || (m.a.name + " " + m.b.name + " " + m.event).toLowerCase().includes(q)));
   if (sort === "conf") rows.sort((x, y) => conf(y[0]) - conf(x[0]));
   if (sort === "close") rows.sort((x, y) => conf(x[0]) - conf(y[0]));
@@ -651,8 +655,11 @@ function renderMatches(anim = true) {
   let html = "", lastDay = "";
   rows.forEach(([m, i], k) => { const d = fmtDay(m.date); if (sort === "time" && d !== lastDay) { html += `<div class="day" style="--i:${Math.min(k, 12)}">${esc(d)}</div>`; lastDay = d; } html += matchCard(m, i, k); });
   $("list").classList.toggle("anim", !!anim && !RM);
-  const next = (DATA.events || []).find(e => !e.predicted && e.start >= DATA.today && tourOk(e, state.tour));
-  $("list").innerHTML = html || `<div class="empty">${DATA.matches.length ? "No matches fit these filters." :
+  const next = !q && (DATA.events || []).find(e => !e.predicted && e.start >= DATA.today && tourOk(e, state.tour));
+  const tname = {ATP: "men's", WTA: "women's", SLAM: "Grand Slam"}[state.tour];
+  $("list").innerHTML = html || `<div class="empty">${q ? `No upcoming match for “${esc($("q").value.trim())}”.` :
+    DATA.matches.length && tname && !DATA.matches.some(m => tourOk(m, state.tour)) ? `No ${tname} matches with both players known yet (${DATA.matches.length} under All).` :
+    DATA.matches.length ? "No matches fit these filters." :
     "No singles matches with both players known yet. The tour is in its off-season (late Nov to late Dec)."}
     ${next ? `<br>Next up: <b>${esc(next.name)}</b> (${esc(next.tour)}), from ${esc(shortDay(next.start))}. <a href="#events">See all tournaments →</a>` : ""}</div>`;
   if (anim) { countUp($("list")); [...$("list").querySelectorAll(".sc")].slice(0, 16).forEach((el, i) => setTimeout(() => scramble(el, 550), 120 + i * 35)); }
@@ -667,8 +674,70 @@ function renderMatches(anim = true) {
       {h: 180, yFmt: v => Math.round(v), xFmt: i => n - 1 - i ? `${n - 1 - i} matches ago` : "latest", anim: !RM && (!!anim || state.justOpened === +el.dataset.idx)}); });
   state.justOpened = null;
 }
-seg($("tourSeg"), TOUR_OPTS, "", v => { state.tour = v; renderMatches(); });
-["conf", "sort", "q", "high"].forEach(id => $(id).addEventListener("input", renderMatches));
+seg($("tourSeg"), TOUR_OPTS, "ATP", v => { state.tour = v; renderMatches(); });
+["conf", "sort", "high"].forEach(id => $(id).addEventListener("input", renderMatches));
+$("q").addEventListener("input", () => { state.pOpen = undefined; renderMatches(); renderPlayers(); });
+
+/* ---------- player search: players.json (everyone who played in the last 2 years) loads on the first search ---------- */
+let PLAYERS = null, plLoad = null;
+const fold = s => String(s).normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+const loadPlayers = () => plLoad ||= fetch("players.json").then(r => r.json())
+  .then(d => { PLAYERS = d.players; PLAYERS.forEach(p => p.key = fold(p.name + " " + p.country).split(/[\s-]+/)); }).catch(() => { PLAYERS = []; });
+const rec = ([w, l]) => w + l ? `${w}-${l} <span class="sub">(${Math.round(100 * w / (w + l))}%)</span>` : `<span class="sub">none</span>`;
+function insights(p) {
+  const men = p.tour === "ATP", out = [];
+  const surf = ["hard", "clay", "grass"].filter(s => p.surf[s][0] + p.surf[s][1] >= 5).sort((a, b) => p.selo[b] - p.selo[a]);
+  out.push(p.rank ? `Rated <b>#${p.rank}</b> of active ${men ? "men" : "women"} by this model (rating ${p.elo}, best in recent matches ${p.peak}).`
+    : `Not in the ratings list (needs 15+ matches and a match in the last 6 months). Rating ${p.elo}.`);
+  const f = p.form.slice(-10), fw = [...f].filter(x => x === "W").length;
+  if (f.length) out.push(`Form: won ${fw} of the last ${f.length} matches${f.slice(-3) === "WWW" ? ", on a winning run" : f.slice(-3) === "LLL" ? ", lost the last 3" : ""}.`);
+  if (surf.length > 1) out.push(`Strongest surface by rating: <b>${surf[0]}</b> (${p.selo[surf[0]]}, won-lost ${p.surf[surf[0]].join("-")} in 2 years). Lowest: ${surf.at(-1)} (${p.selo[surf.at(-1)]}, ${p.surf[surf.at(-1)].join("-")}).`);
+  if (p.upsets[1]) out.push(`As the lower-rated player (last 12 months): won ${p.upsets[0]} of ${p.upsets[1]}${p.upsets[0] / p.upsets[1] >= .4 ? ", a giant-killer" : ""}.`);
+  if (p.letdowns[1]) out.push(`As the higher-rated player: lost ${p.letdowns[0]} of ${p.letdowns[1]}${p.letdowns[0] / p.letdowns[1] >= .35 ? ", often upset" : p.letdowns[0] / p.letdowns[1] <= .15 ? ", rarely upset" : ""}.`);
+  if (p.best) out.push(`Best win (last 12 months): beat <b>${esc(p.best.op)}</b> (rating ${p.best.oe}), ${esc(p.best.ev)} ${esc(p.best.rd)}, ${esc(p.best.sc)}.`);
+  if (p.tb[1] >= 10) out.push(`Tiebreaks: won ${p.tb[0]} of ${p.tb[1]} (${Math.round(100 * p.tb[0] / p.tb[1])}%). Deciding sets: won ${p.decider[0]} of ${p.decider[1]}.`);
+  const nx = DATA.matches.find(m => m.a.name === p.name || m.b.name === p.name);
+  if (nx) { const a = nx.a.name === p.name; out.push(`Next: vs <b>${esc(a ? nx.b.name : nx.a.name)}</b>, ${esc(nx.event)} ${esc(nx.round)}, ${esc(fmtTime(nx.date))}. Win chance <b>${a ? nx.prob_a : +(100 - nx.prob_a).toFixed(1)}%</b>.`); }
+  return out;
+}
+function playerCard(p, open) {
+  return `<article class="panel pcard"><div class="phead" data-name="${esc(p.name)}" role="button" tabindex="0" aria-expanded="${open}">
+      <b>${esc(p.name)}</b><span class="sub">${esc(p.country)} · ${p.tour === "ATP" ? "Men" : "Women"}${p.age ? " · " + p.age + " yrs" : ""}</span>
+      <span class="chip ${p.rank && p.rank <= 20 ? "Strong" : ""}">${p.rank ? "#" + p.rank + " by rating" : "rating " + p.elo}</span>${form(p.form.slice(-5))}
+      <span class="sub" style="margin-left:auto">${open ? "Hide" : "Show profile →"}</span></div>
+    ${open ? `<div class="detail${RM ? "" : " unfold"}">
+      <div><h3>Insights</h3><ul class="insights">${insights(p).map(x => `<li>${x}</li>`).join("")}</ul></div>
+      <div><h3>Record</h3><table><tr><th></th><th class="n">Won-lost</th></tr>
+        <tr><td>This season (${DATA.today.slice(0, 4)})</td><td class="n">${rec(p.season)}</td></tr><tr><td>Last 12 months</td><td class="n">${rec(p.year)}</td></tr>
+        ${["hard", "clay", "grass"].map(s => `<tr><td>${s[0].toUpperCase() + s.slice(1)}, 2 yrs <span class="sub">rating ${p.selo[s]}</span></td><td class="n">${rec(p.surf[s])}</td></tr>`).join("")}
+        <tr><td>Grand Slams, 2 yrs</td><td class="n">${rec(p.slams)}</td></tr><tr><td>Matches in data (since 2014)</td><td class="n">${p.matches}</td></tr></table></div>
+      <div><h3>Rating over the last ${p.hist.length} matches</h3><div class="pchart"></div></div>
+      <div style="grid-column:1/-1"><h3>Last ${p.recent.length} matches</h3><div class="scroll"><table>
+        <thead><tr><th>Date</th><th>Tournament</th><th>Opponent</th><th>Result</th><th class="n hm">Chance before</th></tr></thead><tbody>
+        ${p.recent.map(r => `<tr><td>${esc(shortDay(r.d))} <span class="sub">${r.d.slice(0, 4)}</span></td><td>${esc(r.ev)} <span class="sub">${esc(r.rd)} · ${esc(r.s)}</span></td>
+          <td>${esc(r.op)} <span class="sub">${esc(r.oc)} · ${r.oe}</span></td><td>${r.w ? '<span class="ok">W</span>' : '<span class="no">L</span>'} <span class="sub">${esc(r.sc)}</span></td>
+          <td class="n hm" data-tip="Chance from the two ratings just before the match">${r.ch}%</td></tr>`).join("")}</tbody></table></div></div>
+    </div>` : ""}</article>`;
+}
+function renderPlayers() {
+  const raw = $("q").value.trim(), q = fold(raw), box = $("plist");
+  if (q.length < 3) { box.innerHTML = ""; return; }
+  if (!PLAYERS) { box.innerHTML = `<div class="sub" style="margin-top:14px">Looking up players…</div>`; loadPlayers().then(renderPlayers); return; }
+  const words = q.split(/\s+/), hits = PLAYERS.filter(p => words.every(w => p.key.some(k => k.startsWith(w)))).slice(0, 6);  // "iga" finds Iga, not Gigante
+  if (!hits.length && $("list").querySelector(".match")) { box.innerHTML = ""; return; }  // e.g. a tournament name
+  if (!hits.length) { box.innerHTML = `<div class="sub" style="margin-top:14px">No player matching “${esc(raw)}” in ATP/WTA tour and Grand Slam matches of the last 2 years (Challengers and ITF are not covered).</div>`; return; }
+  const open = state.pOpen === undefined ? (hits.length === 1 ? hits[0].name : null) : state.pOpen;  // one hit opens by itself
+  box.innerHTML = `<div class="day">Players</div>` + hits.map(p => playerCard(p, p.name === open)).join("");
+  box.querySelectorAll(".phead").forEach(el => { const t = () => { state.pOpen = open === el.dataset.name ? null : el.dataset.name; renderPlayers(); };
+    el.onclick = t; el.onkeydown = e => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); t(); } }; });
+  drawPlayerChart(box, hits.find(p => p.name === open));
+}
+function drawPlayerChart(box, p) {
+  const el = box.querySelector(".pchart"); if (!el || !p) return;
+  bindTips(box);
+  if (p.hist.length < 2) { el.innerHTML = '<div class="sub">Not enough history yet.</div>'; return; }
+  lineChart(el, [{name: p.name, color: css("--a"), pts: p.hist.map(h => h[1])}], {h: 180, yFmt: v => Math.round(v), xFmt: i => shortDay(p.hist[i][0]), anim: !RM});
+}
 
 /* ---------- tournaments ---------- */
 function renderEvents() {
@@ -687,7 +756,7 @@ function renderEvents() {
   $("evlist").querySelectorAll("[data-ev]").forEach(a => a.onclick = () => { $("q").value = a.dataset.ev; });
   ripple($("evlist"), ".ev");
 }
-seg($("tourSeg2"), TOUR_OPTS, "", v => { state.tour2 = v; renderEvents(); });
+seg($("tourSeg2"), TOUR_OPTS, "ATP", v => { state.tour2 = v; renderEvents(); });
 $("q2").addEventListener("input", renderEvents);
 
 /* ---------- rankings ---------- */
