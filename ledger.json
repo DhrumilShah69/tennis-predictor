@@ -3156,7 +3156,10 @@
    "rest_days": 0.088
   },
   "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "model": "2026-12-17T06:52+00:00",
+  "winner": "Joanna Garland",
+  "correct": true,
+  "score": "6.0-3.0 7.0-5.0"
  },
  "187606": {
   "date": "2026-12-17T11:30Z",
@@ -3218,7 +3221,7 @@
   "score": "7.0-5.0 6.0-3.0"
  },
  "187613": {
-  "date": "2026-12-17T14:30Z",
+  "date": "2026-12-17T15:30Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Round 2",
@@ -3228,19 +3231,19 @@
   "prob_a": 11.6,
   "market_a": null,
   "contrib": {
-   "elo": -0.872,
-   "surface_elo": -0.464,
-   "form_last10": 0.031,
-   "best_of_3_skill": 0.025,
-   "experience": -0.512,
-   "games_share": 0.08,
-   "games_share_vs_expected": -0.313,
-   "peak_elo": -0.38,
+   "elo": -0.884,
+   "surface_elo": -0.463,
+   "form_last10": 0.032,
+   "best_of_3_skill": 0.026,
+   "experience": -0.513,
+   "games_share": 0.079,
+   "games_share_vs_expected": -0.311,
+   "peak_elo": -0.372,
    "age": 0.412,
-   "rest_days": -0.034
+   "rest_days": -0.035
   },
-  "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "made_at": "2026-12-17T13:12+00:00",
+  "model": "2026-12-17T13:12+00:00"
  },
  "187614": {
   "date": "2026-12-17T10:30Z",
@@ -3265,59 +3268,62 @@
    "games_14d": -0.046
   },
   "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "model": "2026-12-17T06:52+00:00",
+  "winner": "Zhang Shuai",
+  "correct": true,
+  "score": "6.0-2.0 6.0-4.0"
  },
  "187607": {
-  "date": "2026-12-17T13:00Z",
+  "date": "2026-12-17T14:00Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Round 2",
   "surface": "hard",
   "a": "Anna-Lena Friedsam",
   "b": "Jessika Ponchet",
-  "prob_a": 60.0,
+  "prob_a": 60.1,
   "market_a": null,
   "contrib": {
-   "elo": 0.063,
+   "elo": 0.064,
    "surface_elo": 0.132,
-   "this_tournament": 0.052,
+   "this_tournament": 0.058,
    "experience": 0.155,
    "games_share": -0.05,
    "games_share_vs_expected": 0.086,
-   "peak_elo": 0.054,
+   "peak_elo": 0.053,
    "age": -0.095,
-   "games_1d": 0.047,
-   "back_to_back": 0.062,
+   "games_1d": 0.046,
+   "back_to_back": 0.063,
    "rest_days": -0.088
   },
-  "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "made_at": "2026-12-17T13:12+00:00",
+  "model": "2026-12-17T13:12+00:00"
  },
  "187615": {
-  "date": "2026-12-17T16:00Z",
+  "date": "2026-12-17T17:00Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Round 2",
   "surface": "hard",
   "a": "Sara Sorribes Tormo",
   "b": "Alice Tubello",
-  "prob_a": 48.7,
+  "prob_a": 48.8,
   "market_a": null,
   "contrib": {
    "elo": -0.047,
    "surface_elo": -0.044,
-   "form_last10": 0.062,
-   "best_of_3_skill": 0.085,
-   "experience": 0.5,
-   "games_share": 0.141,
-   "games_share_vs_expected": -0.593,
-   "peak_elo": -0.07,
-   "age": -0.154,
-   "back_to_back": -0.062,
+   "form_last10": 0.063,
+   "best_of_3_skill": 0.089,
+   "experience": 0.501,
+   "games_share": 0.139,
+   "games_share_vs_expected": -0.589,
+   "peak_elo": -0.069,
+   "age": -0.155,
+   "back_to_back": -0.063,
    "rest_days": 0.101
   },
-  "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "made_at": "2026-12-17T13:12+00:00",
+  "model": "2026-12-17T13:12+00:00"
  },
  "187604": {
   "date": "2026-12-18T05:00Z",
@@ -3327,20 +3333,20 @@
   "surface": "hard",
   "a": "Greet Minnen",
   "b": "Lisa Pigato",
-  "prob_a": 65.5,
+  "prob_a": 65.6,
   "market_a": null,
   "contrib": {
-   "elo": 0.225,
-   "form_last10": 0.031,
-   "best_of_3_skill": 0.11,
+   "elo": 0.228,
+   "form_last10": 0.032,
+   "best_of_3_skill": 0.115,
    "experience": 0.39,
    "games_share": -0.045,
    "games_share_vs_expected": 0.083,
-   "peak_elo": 0.147,
-   "age": -0.209,
-   "games_3d": -0.091
+   "peak_elo": 0.144,
+   "age": -0.21,
+   "games_3d": -0.092
   },
-  "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "made_at": "2026-12-17T13:12+00:00",
+  "model": "2026-12-17T13:12+00:00"
  }
 }
