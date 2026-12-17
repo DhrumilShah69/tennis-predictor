@@ -3142,21 +3142,21 @@
   "prob_a": 29.2,
   "market_a": null,
   "contrib": {
-   "elo": -0.541,
-   "surface_elo": -0.297,
+   "elo": -0.546,
+   "surface_elo": -0.296,
    "form_last10": 0.054,
    "best_of_3_skill": 0.038,
    "tiebreaks": -0.039,
-   "experience": 0.072,
-   "games_share": 0.136,
+   "experience": 0.071,
+   "games_share": 0.137,
    "games_share_vs_expected": -0.152,
-   "peak_elo": -0.125,
+   "peak_elo": -0.124,
    "age": -0.174,
    "games_3d": -0.063,
-   "rest_days": 0.137
+   "rest_days": 0.138
   },
-  "made_at": "2026-12-16T21:08+00:00",
-  "model": "2026-12-16T21:08+00:00"
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
  },
  "187606": {
   "date": "2026-12-17T11:30Z",
@@ -3166,24 +3166,24 @@
   "surface": "hard",
   "a": "Jenny Lim",
   "b": "Aneta Kucmova",
-  "prob_a": 36.2,
+  "prob_a": 36.3,
   "market_a": null,
   "contrib": {
-   "elo": -0.541,
-   "surface_elo": -0.272,
-   "form_last10": 0.162,
-   "best_of_3_skill": 0.107,
+   "elo": -0.546,
+   "surface_elo": -0.271,
+   "form_last10": 0.163,
+   "best_of_3_skill": 0.109,
    "fatigue_7d": -0.034,
    "experience": -0.104,
-   "games_share": 0.222,
-   "games_share_vs_expected": -0.2,
-   "peak_elo": -0.165,
+   "games_share": 0.224,
+   "games_share_vs_expected": -0.201,
+   "peak_elo": -0.164,
    "age": 0.084,
    "rest_days": -0.042,
-   "qualifier": 0.236
+   "qualifier": 0.235
   },
-  "made_at": "2026-12-16T21:08+00:00",
-  "model": "2026-12-16T21:08+00:00"
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
  },
  "187609": {
   "date": "2026-12-16T18:00Z",
@@ -3210,7 +3210,10 @@
    "rest_days": -0.226
   },
   "made_at": "2026-12-16T08:38+00:00",
-  "model": "2026-12-16T08:38+00:00"
+  "model": "2026-12-16T08:38+00:00",
+  "winner": "Greet Minnen",
+  "correct": false,
+  "score": "7.0-5.0 6.0-3.0"
  },
  "187613": {
   "date": "2026-12-17T14:30Z",
@@ -3223,20 +3226,20 @@
   "prob_a": 11.1,
   "market_a": null,
   "contrib": {
-   "elo": -1.014,
-   "surface_elo": -0.479,
+   "elo": -1.023,
+   "surface_elo": -0.477,
    "form_last10": 0.054,
    "best_of_3_skill": 0.029,
    "this_tournament": 0.068,
    "experience": -0.297,
-   "games_share": 0.1,
+   "games_share": 0.101,
    "games_share_vs_expected": -0.318,
-   "peak_elo": -0.361,
+   "peak_elo": -0.358,
    "age": 0.208,
    "rest_days": -0.054
   },
-  "made_at": "2026-12-16T21:08+00:00",
-  "model": "2026-12-16T21:08+00:00"
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
  },
  "187614": {
   "date": "2026-12-17T10:30Z",
@@ -3246,23 +3249,23 @@
   "surface": "hard",
   "a": "Vendula Valdmannova",
   "b": "Zhang Shuai",
-  "prob_a": 41.4,
+  "prob_a": 41.5,
   "market_a": null,
   "contrib": {
-   "elo": -0.212,
+   "elo": -0.214,
    "surface_elo": -0.081,
    "best_of_3_skill": 0.023,
-   "this_tournament": 0.029,
+   "this_tournament": 0.03,
    "experience": -0.34,
-   "games_share": -0.123,
+   "games_share": -0.124,
    "games_share_vs_expected": 0.08,
-   "age": 0.341,
-   "games_1d": 0.065,
-   "games_3d": -0.041,
+   "age": 0.342,
+   "games_1d": 0.067,
+   "games_3d": -0.04,
    "games_14d": -0.037
   },
-  "made_at": "2026-12-16T21:08+00:00",
-  "model": "2026-12-16T21:08+00:00"
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
  },
  "187607": {
   "date": "2026-12-17T13:00Z",
@@ -3275,7 +3278,7 @@
   "prob_a": 61.3,
   "market_a": null,
   "contrib": {
-   "elo": 0.079,
+   "elo": 0.08,
    "surface_elo": 0.143,
    "this_tournament": 0.077,
    "experience": 0.027,
@@ -3283,12 +3286,12 @@
    "games_share_vs_expected": 0.109,
    "peak_elo": 0.07,
    "age": -0.048,
-   "games_1d": 0.069,
-   "back_to_back": 0.159,
-   "rest_days": -0.137
+   "games_1d": 0.071,
+   "back_to_back": 0.158,
+   "rest_days": -0.138
   },
-  "made_at": "2026-12-16T21:08+00:00",
-  "model": "2026-12-16T21:08+00:00"
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
  },
  "187615": {
   "date": "2026-12-17T16:00Z",
@@ -3298,24 +3301,48 @@
   "surface": "hard",
   "a": "Sara Sorribes Tormo",
   "b": "Alice Tubello",
-  "prob_a": 44.9,
+  "prob_a": 45.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.141,
+   "elo": -0.143,
    "surface_elo": -0.102,
-   "form_last10": 0.108,
-   "elo_trend_60d": 0.021,
-   "best_of_3_skill": 0.112,
-   "tiebreaks": 0.026,
+   "form_last10": 0.109,
+   "best_of_3_skill": 0.114,
+   "tiebreaks": 0.025,
    "experience": 0.246,
-   "games_share": 0.176,
+   "games_share": 0.178,
    "games_share_vs_expected": -0.485,
-   "peak_elo": -0.096,
+   "peak_elo": -0.095,
    "age": -0.078,
-   "back_to_back": -0.159,
-   "rest_days": 0.157
+   "back_to_back": -0.158,
+   "rest_days": 0.158
   },
-  "made_at": "2026-12-16T21:08+00:00",
-  "model": "2026-12-16T21:08+00:00"
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
+ },
+ "187604": {
+  "date": "2026-12-18T05:00Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Quarterfinal",
+  "surface": "hard",
+  "a": "Greet Minnen",
+  "b": "Lisa Pigato",
+  "prob_a": 65.4,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.229,
+   "form_last10": 0.054,
+   "best_of_3_skill": 0.109,
+   "this_tournament": 0.025,
+   "experience": 0.267,
+   "games_share": -0.057,
+   "games_share_vs_expected": 0.106,
+   "peak_elo": 0.122,
+   "age": -0.106,
+   "games_3d": -0.094
+  },
+  "made_at": "2026-12-17T05:59+00:00",
+  "model": "2026-12-17T05:59+00:00"
  }
 }

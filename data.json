@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-16T21:08+00:00",
- "today": "2026-12-16",
+ "updated": "2026-12-17T05:59+00:00",
+ "today": "2026-12-17",
  "backtest": {
   "high": {
    "threshold": 80,
@@ -9,6 +9,17 @@
    "accuracy": 86.4
   },
   "last100": [
+   {
+    "date": "2026-12-16T19:50Z",
+    "tour": "WTA",
+    "event": "Open BLS de Limoges",
+    "round": "Round 2",
+    "pick": "Maria Timofeeva",
+    "other": "Greet Minnen",
+    "prob": 69.9,
+    "winner": "Greet Minnen",
+    "correct": false
+   },
    {
     "date": "2026-12-16T18:10Z",
     "tour": "WTA",
@@ -1097,25 +1108,14 @@
     "prob": 52.8,
     "winner": "Sarah Iliev",
     "correct": false
-   },
-   {
-    "date": "2026-11-30T09:05Z",
-    "tour": "WTA",
-    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-    "round": "Round 1",
-    "pick": "Elena Pridankina",
-    "other": "Valentina Ryser",
-    "prob": 74.5,
-    "winner": "Elena Pridankina",
-    "correct": true
    }
   ],
-  "last100_correct": 62,
-  "from": "2025-12-16",
-  "to": "2026-12-16",
-  "matches": 10083,
+  "last100_correct": 61,
+  "from": "2025-12-17",
+  "to": "2026-12-17",
+  "matches": 10084,
   "accuracy": 66.3,
-  "elo_only_accuracy": 64.6,
+  "elo_only_accuracy": 64.5,
   "brier": 0.21,
   "coin_flip_brier": 0.25,
   "buckets": [
@@ -1127,7 +1127,7 @@
    },
    {
     "range": "60-70%",
-    "matches": 2978,
+    "matches": 2979,
     "predicted": 64.8,
     "actual": 64.1
    },
@@ -1232,10 +1232,10 @@
    },
    {
     "key": "2026-12",
-    "n": 85,
-    "acc": 61.2,
-    "elo": 63.5,
-    "ll": 0.627
+    "n": 86,
+    "acc": 60.5,
+    "elo": 62.8,
+    "ll": 0.6337
    }
   ],
   "splits": [
@@ -1250,7 +1250,7 @@
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8220,
+    "n": 8221,
     "acc": 66.0,
     "elo": 64.0,
     "ll": 0.6112
@@ -1282,10 +1282,10 @@
    {
     "kind": "surface",
     "key": "hard",
-    "n": 5403,
+    "n": 5404,
     "acc": 66.4,
     "elo": 65.0,
-    "ll": 0.6012
+    "ll": 0.6013
    },
    {
     "kind": "surface",
@@ -1306,10 +1306,10 @@
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6312,
+    "n": 6313,
     "acc": 66.6,
     "elo": 64.8,
-    "ll": 0.6009
+    "ll": 0.601
    }
   ]
  },
@@ -1423,15 +1423,15 @@
   "WTA": [
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.549
-   },
-   {
-    "factor": "Strength on this surface",
-    "weight": 0.271
+    "weight": 0.554
    },
    {
     "factor": "Tour experience",
     "weight": 0.271
+   },
+   {
+    "factor": "Strength on this surface",
+    "weight": 0.27
    },
    {
     "factor": "Games won vs expected, last 20",
@@ -1439,11 +1439,11 @@
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.186
+    "weight": 0.185
    },
    {
     "factor": "Share of games won, last 20",
-    "weight": -0.143
+    "weight": -0.144
    },
    {
     "factor": "Age (younger = still improving)",
@@ -1451,11 +1451,11 @@
    },
    {
     "factor": "Form, last 10 matches",
-    "weight": -0.111
+    "weight": -0.112
    },
    {
     "factor": "Rest since last match",
-    "weight": -0.109
+    "weight": -0.11
    },
    {
     "factor": "Came through qualifying",
@@ -1463,7 +1463,7 @@
    },
    {
     "factor": "Record in best-of-3",
-    "weight": -0.09
+    "weight": -0.092
    },
    {
     "factor": "Rating gap after a layoff",
@@ -1471,7 +1471,7 @@
    },
    {
     "factor": "Days since last match (rust)",
-    "weight": -0.088
+    "weight": -0.089
    },
    {
     "factor": "Games played, last 3 days",
@@ -1483,7 +1483,7 @@
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
-    "weight": 0.058
+    "weight": 0.057
    },
    {
     "factor": "Games played, last 14 days",
@@ -1495,7 +1495,7 @@
    },
    {
     "factor": "Games played yesterday",
-    "weight": -0.032
+    "weight": -0.033
    },
    {
     "factor": "Grand Slam record",
@@ -1510,16 +1510,16 @@
     "weight": -0.014
    },
    {
-    "factor": "Deciding-set record",
-    "weight": -0.01
-   },
-   {
     "factor": "Indoor record",
     "weight": 0.01
    },
    {
+    "factor": "Deciding-set record",
+    "weight": -0.009
+   },
+   {
     "factor": "Rising / falling, last 60 days",
-    "weight": -0.008
+    "weight": -0.007
    },
    {
     "factor": "Record in best-of-5",
@@ -1540,8 +1540,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 11.4,
-    "wind": 22.6,
+    "temp": 11.8,
+    "wind": 20.6,
     "rain": 0
    },
    "a": {
@@ -1814,7 +1814,7 @@
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.54
+     "weight": 0.55
     },
     {
      "factor": "Strength on this surface",
@@ -1855,8 +1855,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 11.4,
-    "wind": 22.6,
+    "temp": 11.8,
+    "wind": 20.6,
     "rain": 0
    },
    "a": {
@@ -2099,7 +2099,7 @@
     0,
     0
    ],
-   "prob_a": 41.4,
+   "prob_a": 41.5,
    "confidence": "Toss-up",
    "why": [
     {
@@ -2146,8 +2146,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 11.4,
-    "wind": 22.6,
+    "temp": 11.8,
+    "wind": 20.6,
     "rain": 0
    },
    "a": {
@@ -2262,13 +2262,13 @@
     0,
     0
    ],
-   "prob_a": 36.2,
+   "prob_a": 36.3,
    "confidence": "Low data",
    "why": [
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.54
+     "weight": 0.55
     },
     {
      "factor": "Strength on this surface",
@@ -2293,7 +2293,7 @@
     {
      "factor": "Peak rating, recent",
      "favours": "b",
-     "weight": 0.17
+     "weight": 0.16
     }
    ]
   },
@@ -2309,8 +2309,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 11.4,
-    "wind": 22.6,
+    "temp": 11.8,
+    "wind": 20.6,
     "rain": 0
    },
    "a": {
@@ -2624,8 +2624,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 11.4,
-    "wind": 22.6,
+    "temp": 11.8,
+    "wind": 20.6,
     "rain": 0
    },
    "a": {
@@ -2898,7 +2898,7 @@
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 1.01
+     "weight": 1.02
     },
     {
      "factor": "Strength on this surface",
@@ -2939,8 +2939,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 11.4,
-    "wind": 22.6,
+    "temp": 11.8,
+    "wind": 20.6,
     "rain": 0
    },
    "a": {
@@ -3207,13 +3207,13 @@
     0,
     0
    ],
-   "prob_a": 44.9,
+   "prob_a": 45.0,
    "confidence": "Toss-up",
    "why": [
     {
      "factor": "Games won vs expected, last 20",
      "favours": "b",
-     "weight": 0.48
+     "weight": 0.49
     },
     {
      "factor": "Tour experience",
@@ -3226,19 +3226,334 @@
      "weight": 0.18
     },
     {
-     "factor": "Played the day before",
-     "favours": "b",
+     "factor": "Rest since last match",
+     "favours": "a",
      "weight": 0.16
     },
     {
-     "factor": "Rest since last match",
-     "favours": "a",
+     "factor": "Played the day before",
+     "favours": "b",
      "weight": 0.16
     },
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
      "weight": 0.14
+    }
+   ]
+  },
+  {
+   "id": "187604",
+   "date": "2026-12-18T05:00Z",
+   "tour": "WTA",
+   "event": "Open BLS de Limoges",
+   "round": "Quarterfinal",
+   "slam": false,
+   "surface": "hard",
+   "best_of": 3,
+   "city": "Centre",
+   "court": "",
+   "weather": {
+    "temp": 9.3,
+    "wind": 12.6,
+    "rain": 0
+   },
+   "a": {
+    "name": "Greet Minnen",
+    "country": "Belgium",
+    "elo": 1685,
+    "selo": 1600,
+    "matches": 162,
+    "form": "LWLWW",
+    "hist": [
+     [
+      "2026-01-14",
+      1698
+     ],
+     [
+      "2026-01-15",
+      1684
+     ],
+     [
+      "2026-02-02",
+      1675
+     ],
+     [
+      "2026-02-10",
+      1679
+     ],
+     [
+      "2026-02-12",
+      1666
+     ],
+     [
+      "2026-02-17",
+      1652
+     ],
+     [
+      "2026-04-14",
+      1662
+     ],
+     [
+      "2026-04-15",
+      1645
+     ],
+     [
+      "2026-05-18",
+      1655
+     ],
+     [
+      "2026-05-20",
+      1667
+     ],
+     [
+      "2026-05-21",
+      1649
+     ],
+     [
+      "2026-05-30",
+      1655
+     ],
+     [
+      "2026-05-31",
+      1662
+     ],
+     [
+      "2026-06-02",
+      1648
+     ],
+     [
+      "2026-06-06",
+      1662
+     ],
+     [
+      "2026-06-07",
+      1674
+     ],
+     [
+      "2026-06-09",
+      1689
+     ],
+     [
+      "2026-06-11",
+      1678
+     ],
+     [
+      "2026-06-23",
+      1694
+     ],
+     [
+      "2026-06-24",
+      1675
+     ],
+     [
+      "2026-07-09",
+      1681
+     ],
+     [
+      "2026-07-09",
+      1691
+     ],
+     [
+      "2026-07-10",
+      1697
+     ],
+     [
+      "2026-07-11",
+      1686
+     ],
+     [
+      "2026-07-29",
+      1664
+     ],
+     [
+      "2026-08-24",
+      1649
+     ],
+     [
+      "2026-12-01",
+      1660
+     ],
+     [
+      "2026-12-02",
+      1657
+     ],
+     [
+      "2026-12-15",
+      1669
+     ],
+     [
+      "2026-12-16",
+      1685
+     ]
+    ]
+   },
+   "b": {
+    "name": "Lisa Pigato",
+    "country": "Italy",
+    "elo": 1616,
+    "selo": 1607,
+    "matches": 43,
+    "form": "LWLWW",
+    "hist": [
+     [
+      "2026-03-10",
+      1405
+     ],
+     [
+      "2026-03-24",
+      1383
+     ],
+     [
+      "2026-04-07",
+      1431
+     ],
+     [
+      "2026-04-09",
+      1475
+     ],
+     [
+      "2026-04-10",
+      1514
+     ],
+     [
+      "2026-04-11",
+      1568
+     ],
+     [
+      "2026-04-12",
+      1610
+     ],
+     [
+      "2026-05-06",
+      1588
+     ],
+     [
+      "2026-05-11",
+      1556
+     ],
+     [
+      "2026-05-18",
+      1591
+     ],
+     [
+      "2026-05-20",
+      1553
+     ],
+     [
+      "2026-06-01",
+      1571
+     ],
+     [
+      "2026-06-03",
+      1544
+     ],
+     [
+      "2026-06-08",
+      1524
+     ],
+     [
+      "2026-06-23",
+      1499
+     ],
+     [
+      "2026-07-07",
+      1512
+     ],
+     [
+      "2026-08-24",
+      1482
+     ],
+     [
+      "2026-09-14",
+      1507
+     ],
+     [
+      "2026-09-16",
+      1519
+     ],
+     [
+      "2026-09-18",
+      1536
+     ],
+     [
+      "2026-09-19",
+      1572
+     ],
+     [
+      "2026-09-20",
+      1610
+     ],
+     [
+      "2026-10-12",
+      1619
+     ],
+     [
+      "2026-10-14",
+      1586
+     ],
+     [
+      "2026-10-28",
+      1626
+     ],
+     [
+      "2026-10-29",
+      1589
+     ],
+     [
+      "2026-11-30",
+      1603
+     ],
+     [
+      "2026-12-02",
+      1587
+     ],
+     [
+      "2026-12-14",
+      1596
+     ],
+     [
+      "2026-12-16",
+      1616
+     ]
+    ]
+   },
+   "h2h": [
+    0,
+    0
+   ],
+   "prob_a": 65.4,
+   "confidence": "Lean",
+   "why": [
+    {
+     "factor": "Tour experience",
+     "favours": "a",
+     "weight": 0.27
+    },
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.23
+    },
+    {
+     "factor": "Peak rating, recent",
+     "favours": "a",
+     "weight": 0.12
+    },
+    {
+     "factor": "Record in best-of-3",
+     "favours": "a",
+     "weight": 0.11
+    },
+    {
+     "factor": "Games won vs expected, last 20",
+     "favours": "a",
+     "weight": 0.11
+    },
+    {
+     "factor": "Age (younger = still improving)",
+     "favours": "b",
+     "weight": 0.11
     }
    ]
   }
@@ -3252,7 +3567,7 @@
    "slam": false,
    "surface": "hard",
    "venue": "Centre, Limoges, France",
-   "predicted": 6,
+   "predicted": 7,
    "favourites": [
     {
      "name": "Elena Rybakina",
@@ -6606,7 +6921,7 @@
     "hard": 1839,
     "clay": 1947,
     "grass": 1567,
-    "trend": -67,
+    "trend": -55,
     "age": 20.2,
     "form": "WWLWLWLLLL",
     "last": "2026-11-19",
@@ -7011,7 +7326,7 @@
     "hard": 1876,
     "clay": 1740,
     "grass": 1764,
-    "trend": 5,
+    "trend": 0,
     "age": 27.5,
     "form": "WWWWLWWWWW",
     "last": "2026-10-18",
@@ -11601,7 +11916,7 @@
     "hard": 1735,
     "clay": 1577,
     "grass": 1670,
-    "trend": -7,
+    "trend": -12,
     "age": 29.4,
     "form": "LWLWWWLWWL",
     "last": "2026-10-20",
@@ -15248,7 +15563,7 @@
     "hard": 1909,
     "clay": 1576,
     "grass": 1694,
-    "trend": -26,
+    "trend": -13,
     "age": 25.1,
     "form": "LWWWWWLWWL",
     "last": "2026-12-04",
@@ -15383,7 +15698,7 @@
     "hard": 1845,
     "clay": 1907,
     "grass": 1353,
-    "trend": 11,
+    "trend": 0,
     "age": 25.2,
     "form": "WWLLWWWWWW",
     "last": "2026-10-18",
@@ -17274,7 +17589,7 @@
     "clay": 1909,
     "grass": 1722,
     "trend": -5,
-    "age": 30.9,
+    "age": 31.0,
     "form": "WWLLWWLWLL",
     "last": "2026-10-27",
     "hist": [
@@ -17948,7 +18263,7 @@
     "hard": 1835,
     "clay": 1612,
     "grass": 1646,
-    "trend": 94,
+    "trend": 85,
     "age": 26.5,
     "form": "WWWWWLWWWW",
     "last": "2026-11-14",
@@ -19111,7 +19426,7 @@
     "hard": 1784,
     "clay": 1676,
     "grass": 1565,
-    "trend": -31,
+    "trend": 0,
     "age": 19.5,
     "form": "WWLWLWWWWL",
     "last": "2026-10-18",
@@ -19651,7 +19966,7 @@
     "hard": 1777,
     "clay": 1717,
     "grass": 1427,
-    "trend": 46,
+    "trend": 36,
     "age": 25.7,
     "form": "WWWWWWWWWW",
     "last": "2026-12-06",
@@ -19774,141 +20089,6 @@
      ],
      [
       "2026-12-06",
-      1800
-     ]
-    ]
-   },
-   {
-    "name": "Maria Timofeeva",
-    "country": "Uzbekistan",
-    "elo": 1800,
-    "matches": 126,
-    "hard": 1768,
-    "clay": 1730,
-    "grass": 1558,
-    "trend": -4,
-    "age": 23.1,
-    "form": "WWWWWLWLLW",
-    "last": "2026-12-14",
-    "hist": [
-     [
-      "2026-06-04",
-      1660
-     ],
-     [
-      "2026-06-04",
-      1668
-     ],
-     [
-      "2026-06-05",
-      1681
-     ],
-     [
-      "2026-06-06",
-      1697
-     ],
-     [
-      "2026-06-07",
-      1712
-     ],
-     [
-      "2026-06-15",
-      1692
-     ],
-     [
-      "2026-06-23",
-      1703
-     ],
-     [
-      "2026-06-24",
-      1718
-     ],
-     [
-      "2026-06-25",
-      1728
-     ],
-     [
-      "2026-06-30",
-      1739
-     ],
-     [
-      "2026-07-02",
-      1730
-     ],
-     [
-      "2026-07-14",
-      1713
-     ],
-     [
-      "2026-07-21",
-      1728
-     ],
-     [
-      "2026-07-23",
-      1712
-     ],
-     [
-      "2026-08-22",
-      1720
-     ],
-     [
-      "2026-08-23",
-      1729
-     ],
-     [
-      "2026-08-25",
-      1746
-     ],
-     [
-      "2026-08-31",
-      1757
-     ],
-     [
-      "2026-09-03",
-      1748
-     ],
-     [
-      "2026-09-22",
-      1755
-     ],
-     [
-      "2026-09-23",
-      1760
-     ],
-     [
-      "2026-09-25",
-      1774
-     ],
-     [
-      "2026-09-26",
-      1784
-     ],
-     [
-      "2026-09-27",
-      1795
-     ],
-     [
-      "2026-09-30",
-      1808
-     ],
-     [
-      "2026-10-02",
-      1804
-     ],
-     [
-      "2026-10-26",
-      1815
-     ],
-     [
-      "2026-10-29",
-      1800
-     ],
-     [
-      "2026-11-03",
-      1796
-     ],
-     [
-      "2026-12-14",
       1800
      ]
     ]
@@ -20191,7 +20371,7 @@
     "hard": 1772,
     "clay": 1753,
     "grass": 1552,
-    "trend": 15,
+    "trend": 8,
     "age": 31.9,
     "form": "WWLWWLWWWL",
     "last": "2026-10-29",
@@ -20326,7 +20506,7 @@
     "hard": 1774,
     "clay": 1569,
     "grass": 1628,
-    "trend": 78,
+    "trend": 67,
     "age": 26.6,
     "form": "WWLWLWWWWW",
     "last": "2026-11-08",
@@ -20724,6 +20904,141 @@
     ]
    },
    {
+    "name": "Maria Timofeeva",
+    "country": "Uzbekistan",
+    "elo": 1782,
+    "matches": 127,
+    "hard": 1742,
+    "clay": 1730,
+    "grass": 1558,
+    "trend": -21,
+    "age": 23.1,
+    "form": "WWWWLWLLWL",
+    "last": "2026-12-16",
+    "hist": [
+     [
+      "2026-06-04",
+      1668
+     ],
+     [
+      "2026-06-05",
+      1681
+     ],
+     [
+      "2026-06-06",
+      1697
+     ],
+     [
+      "2026-06-07",
+      1712
+     ],
+     [
+      "2026-06-15",
+      1692
+     ],
+     [
+      "2026-06-23",
+      1703
+     ],
+     [
+      "2026-06-24",
+      1718
+     ],
+     [
+      "2026-06-25",
+      1728
+     ],
+     [
+      "2026-06-30",
+      1739
+     ],
+     [
+      "2026-07-02",
+      1730
+     ],
+     [
+      "2026-07-14",
+      1713
+     ],
+     [
+      "2026-07-21",
+      1728
+     ],
+     [
+      "2026-07-23",
+      1712
+     ],
+     [
+      "2026-08-22",
+      1720
+     ],
+     [
+      "2026-08-23",
+      1729
+     ],
+     [
+      "2026-08-25",
+      1746
+     ],
+     [
+      "2026-08-31",
+      1757
+     ],
+     [
+      "2026-09-03",
+      1748
+     ],
+     [
+      "2026-09-22",
+      1755
+     ],
+     [
+      "2026-09-23",
+      1760
+     ],
+     [
+      "2026-09-25",
+      1774
+     ],
+     [
+      "2026-09-26",
+      1784
+     ],
+     [
+      "2026-09-27",
+      1795
+     ],
+     [
+      "2026-09-30",
+      1808
+     ],
+     [
+      "2026-10-02",
+      1804
+     ],
+     [
+      "2026-10-26",
+      1815
+     ],
+     [
+      "2026-10-29",
+      1800
+     ],
+     [
+      "2026-11-03",
+      1796
+     ],
+     [
+      "2026-12-14",
+      1800
+     ],
+     [
+      "2026-12-16",
+      1782
+     ]
+    ]
+   },
+   {
     "name": "Camila Osorio",
     "country": "Colombia",
     "elo": 1772,
@@ -21004,11 +21319,11 @@
   "matched": 0
  },
  "learning": {
-  "graded": 103,
+  "graded": 104,
   "waiting": 8,
   "correct": 63,
-  "expected": 68.3,
-  "accuracy": 61.2,
+  "expected": 69.0,
+  "accuracy": 60.6,
   "bands": [
    {
     "range": "50-60%",
@@ -21018,9 +21333,9 @@
    },
    {
     "range": "60-70%",
-    "n": 25,
-    "right": 80.0,
-    "said": 65.0
+    "n": 26,
+    "right": 76.9,
+    "said": 65.2
    },
    {
     "range": "70-80%",
@@ -21049,33 +21364,33 @@
    },
    {
     "factor": "Overall strength (Elo)",
-    "n": 94,
-    "held": 59.6
+    "n": 95,
+    "held": 58.9
    },
    {
     "factor": "Strength on this surface",
-    "n": 87,
-    "held": 62.1
+    "n": 88,
+    "held": 61.4
    },
    {
     "factor": "Games won vs expected, last 20",
-    "n": 84,
-    "held": 52.4
+    "n": 85,
+    "held": 51.8
    },
    {
     "factor": "Peak rating, recent",
-    "n": 83,
-    "held": 63.9
+    "n": 84,
+    "held": 63.1
    },
    {
     "factor": "Form, last 10 matches",
-    "n": 70,
-    "held": 44.3
+    "n": 71,
+    "held": 45.1
    },
    {
     "factor": "Age (younger = still improving)",
-    "n": 70,
-    "held": 42.9
+    "n": 71,
+    "held": 42.3
    },
    {
     "factor": "Share of games won, last 20",
@@ -21084,8 +21399,8 @@
    },
    {
     "factor": "Record in best-of-3",
-    "n": 53,
-    "held": 43.4
+    "n": 54,
+    "held": 44.4
    },
    {
     "factor": "Days since last match (rust)",
@@ -21104,8 +21419,13 @@
    },
    {
     "factor": "Rest since last match",
-    "n": 21,
-    "held": 42.9
+    "n": 22,
+    "held": 45.5
+   },
+   {
+    "factor": "Games played yesterday",
+    "n": 19,
+    "held": 31.6
    },
    {
     "factor": "Games played, last 14 days",
@@ -21113,9 +21433,9 @@
     "held": 66.7
    },
    {
-    "factor": "Games played yesterday",
-    "n": 18,
-    "held": 33.3
+    "factor": "Played the day before",
+    "n": 15,
+    "held": 46.7
    },
    {
     "factor": "Past results at this tournament",
@@ -21124,11 +21444,6 @@
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
-    "n": 14,
-    "held": 50.0
-   },
-   {
-    "factor": "Played the day before",
     "n": 14,
     "held": 50.0
    },
@@ -21156,8 +21471,8 @@
   "main": [
    {
     "factor": "Overall strength (Elo)",
-    "n": 45,
-    "right": 66.7
+    "n": 46,
+    "right": 65.2
    },
    {
     "factor": "Tour experience",
@@ -21206,6 +21521,29 @@
    }
   ],
   "misses": [
+   {
+    "date": "2026-12-16",
+    "event": "Open BLS de Limoges",
+    "round": "Round 2",
+    "pick": "Maria Timofeeva",
+    "prob": 69.3,
+    "winner": "Greet Minnen",
+    "score": "7.0-5.0 6.0-3.0",
+    "reasons": [
+     {
+      "factor": "Overall strength (Elo)",
+      "for_pick": true
+     },
+     {
+      "factor": "Strength on this surface",
+      "for_pick": true
+     },
+     {
+      "factor": "Rest since last match",
+      "for_pick": false
+     }
+    ]
+   },
    {
     "date": "2026-12-16",
     "event": "Open BLS de Limoges",
@@ -21757,39 +22095,16 @@
       "for_pick": true
      }
     ]
-   },
-   {
-    "date": "2026-12-02",
-    "event": "Open Angers Loire Tr\u00e9laz\u00e9",
-    "round": "Round 1",
-    "pick": "Mariam Bolkvadze",
-    "prob": 53.4,
-    "winner": "Veronika Podrez",
-    "score": "7.0-5.0 6.0-2.0",
-    "reasons": [
-     {
-      "factor": "Games won vs expected, last 20",
-      "for_pick": true
-     },
-     {
-      "factor": "Overall strength (Elo)",
-      "for_pick": true
-     },
-     {
-      "factor": "Age (younger = still improving)",
-      "for_pick": false
-     }
-    ]
    }
   ],
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-16T21:08+00:00",
+   "trained_at": "2026-12-17T05:59+00:00",
    "accuracy": 66.3,
    "brier": 0.21
   },
-  "graded_now": 5
+  "graded_now": 1
  },
- "history_matches": 60378
+ "history_matches": 60379
 }
