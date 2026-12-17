@@ -3188,7 +3188,10 @@
    "qualifier": 0.168
   },
   "made_at": "2026-12-17T06:52+00:00",
-  "model": "2026-12-17T06:52+00:00"
+  "model": "2026-12-17T06:52+00:00",
+  "winner": "Jenny Lim",
+  "correct": false,
+  "score": "6.0-1.0 6.0-1.0"
  },
  "187609": {
   "date": "2026-12-16T18:00Z",
@@ -3243,7 +3246,10 @@
    "rest_days": -0.035
   },
   "made_at": "2026-12-17T13:12+00:00",
-  "model": "2026-12-17T13:12+00:00"
+  "model": "2026-12-17T13:12+00:00",
+  "winner": "Ekaterina Alexandrova",
+  "correct": true,
+  "score": "7.0-5.0 6.0-2.0"
  },
  "187614": {
   "date": "2026-12-17T10:30Z",
@@ -3297,7 +3303,10 @@
    "rest_days": -0.088
   },
   "made_at": "2026-12-17T13:12+00:00",
-  "model": "2026-12-17T13:12+00:00"
+  "model": "2026-12-17T13:12+00:00",
+  "winner": "Jessika Ponchet",
+  "correct": false,
+  "score": "6.0-3.0 6.0-4.0"
  },
  "187615": {
   "date": "2026-12-17T17:00Z",
@@ -3323,30 +3332,113 @@
    "rest_days": 0.101
   },
   "made_at": "2026-12-17T13:12+00:00",
-  "model": "2026-12-17T13:12+00:00"
+  "model": "2026-12-17T13:12+00:00",
+  "winner": "Alice Tubello",
+  "correct": true,
+  "score": "6.0-3.0 6.0-1.0"
  },
  "187604": {
-  "date": "2026-12-18T05:00Z",
+  "date": "2026-12-18T10:30Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Quarterfinal",
   "surface": "hard",
   "a": "Greet Minnen",
   "b": "Lisa Pigato",
-  "prob_a": 65.6,
+  "prob_a": 65.7,
   "market_a": null,
   "contrib": {
-   "elo": 0.228,
+   "elo": 0.229,
    "form_last10": 0.032,
-   "best_of_3_skill": 0.115,
-   "experience": 0.39,
-   "games_share": -0.045,
+   "best_of_3_skill": 0.114,
+   "experience": 0.389,
+   "games_share": -0.046,
    "games_share_vs_expected": 0.083,
-   "peak_elo": 0.144,
-   "age": -0.21,
-   "games_3d": -0.092
+   "peak_elo": 0.145,
+   "age": -0.209,
+   "games_3d": -0.091
   },
-  "made_at": "2026-12-17T13:12+00:00",
-  "model": "2026-12-17T13:12+00:00"
+  "made_at": "2026-12-17T22:08+00:00",
+  "model": "2026-12-17T22:08+00:00"
+ },
+ "187605": {
+  "date": "2026-12-18T12:00Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Quarterfinal",
+  "surface": "hard",
+  "a": "Jessika Ponchet",
+  "b": "Joanna Garland",
+  "prob_a": 33.0,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.316,
+   "surface_elo": -0.304,
+   "form_last10": 0.032,
+   "best_of_3_skill": 0.101,
+   "this_tournament": 0.023,
+   "experience": 0.163,
+   "games_share": 0.097,
+   "games_share_vs_expected": -0.074,
+   "peak_elo": -0.169,
+   "age": -0.172,
+   "games_1d": -0.052,
+   "games_3d": -0.065,
+   "rest_days": 0.02
+  },
+  "made_at": "2026-12-17T22:08+00:00",
+  "model": "2026-12-17T22:08+00:00"
+ },
+ "187611": {
+  "date": "2026-12-18T13:00Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Quarterfinal",
+  "surface": "hard",
+  "a": "Jenny Lim",
+  "b": "Zhang Shuai",
+  "prob_a": 19.0,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.726,
+   "surface_elo": -0.367,
+   "form_last10": 0.097,
+   "best_of_3_skill": 0.105,
+   "this_tournament": 0.04,
+   "experience": -0.861,
+   "games_share": 0.18,
+   "games_share_vs_expected": -0.193,
+   "peak_elo": -0.34,
+   "age": 0.572,
+   "games_3d": 0.087,
+   "games_14d": -0.06
+  },
+  "made_at": "2026-12-17T22:08+00:00",
+  "model": "2026-12-17T22:08+00:00"
+ },
+ "187612": {
+  "date": "2026-12-18T14:30Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Quarterfinal",
+  "surface": "hard",
+  "a": "Alice Tubello",
+  "b": "Ekaterina Alexandrova",
+  "prob_a": 28.3,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.516,
+   "surface_elo": -0.229,
+   "form_last10": -0.032,
+   "best_of_3_skill": -0.098,
+   "experience": -0.556,
+   "games_share": -0.1,
+   "games_share_vs_expected": 0.476,
+   "peak_elo": -0.232,
+   "age": 0.222,
+   "games_3d": 0.095
+  },
+  "made_at": "2026-12-17T22:08+00:00",
+  "model": "2026-12-17T22:08+00:00"
  }
 }
