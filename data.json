@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T22:08+00:00",
- "today": "2026-12-17",
+ "updated": "2026-12-18T05:27+00:00",
+ "today": "2026-12-18",
  "backtest": {
   "high": {
    "threshold": 80,
@@ -1111,8 +1111,8 @@
    }
   ],
   "last100_correct": 62,
-  "from": "2025-12-17",
-  "to": "2026-12-17",
+  "from": "2025-12-18",
+  "to": "2026-12-18",
   "matches": 10090,
   "accuracy": 66.4,
   "elo_only_accuracy": 64.6,
@@ -1540,8 +1540,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 7.6,
-    "wind": 12.4,
+    "temp": 9.4,
+    "wind": 11.2,
     "rain": 0
    },
    "a": {
@@ -1855,8 +1855,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 7.6,
-    "wind": 12.4,
+    "temp": 9.4,
+    "wind": 11.2,
     "rain": 0
    },
    "a": {
@@ -2170,8 +2170,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 7.6,
-    "wind": 12.4,
+    "temp": 9.4,
+    "wind": 11.2,
     "rain": 0
    },
    "a": {
@@ -2413,8 +2413,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 7.6,
-    "wind": 12.4,
+    "temp": 9.4,
+    "wind": 11.2,
     "rain": 0
    },
    "a": {
@@ -5001,7 +5001,7 @@
     "clay": 1840,
     "grass": 1789,
     "trend": 4,
-    "age": 30.8,
+    "age": 30.9,
     "form": "WWWWLLWLWL",
     "last": "2026-11-21",
     "hist": [
@@ -5810,7 +5810,7 @@
     "hard": 1871,
     "clay": 1937,
     "grass": 1729,
-    "trend": 28,
+    "trend": 23,
     "age": 24.8,
     "form": "WWWLWWLWWL",
     "last": "2026-11-13",
@@ -6081,7 +6081,7 @@
     "clay": 1947,
     "grass": 1567,
     "trend": -55,
-    "age": 20.2,
+    "age": 20.3,
     "form": "WWLWLWLLLL",
     "last": "2026-11-19",
     "hist": [
@@ -7296,7 +7296,7 @@
     "clay": 1942,
     "grass": 1688,
     "trend": -2,
-    "age": 28.3,
+    "age": 28.4,
     "form": "WLWWWLWWWL",
     "last": "2026-10-24",
     "hist": [
@@ -8645,7 +8645,7 @@
     "hard": 1841,
     "clay": 1575,
     "grass": 1626,
-    "trend": 32,
+    "trend": 23,
     "age": 22.3,
     "form": "WWLWLWLWWL",
     "last": "2026-11-12",
@@ -10940,7 +10940,7 @@
     "hard": 1766,
     "clay": 1638,
     "grass": 1538,
-    "trend": -13,
+    "trend": -18,
     "age": 29.6,
     "form": "WWWWWLLWLL",
     "last": "2026-11-08",
@@ -11750,7 +11750,7 @@
     "hard": 1744,
     "clay": 1648,
     "grass": 1727,
-    "trend": -9,
+    "trend": 0,
     "age": 38.2,
     "form": "WWLLLWLLLL",
     "last": "2026-10-19",
@@ -15262,7 +15262,7 @@
     "hard": 1844,
     "clay": 1570,
     "grass": 1826,
-    "trend": 0,
+    "trend": -8,
     "age": 21.6,
     "form": "WLWWLWWWWL",
     "last": "2026-11-08",
@@ -15397,7 +15397,7 @@
     "hard": 1874,
     "clay": 1817,
     "grass": 1536,
-    "trend": -20,
+    "trend": -22,
     "age": 36.7,
     "form": "WWLLWLLWWL",
     "last": "2026-11-06",
@@ -15937,7 +15937,7 @@
     "hard": 1837,
     "clay": 1814,
     "grass": 1801,
-    "trend": -9,
+    "trend": -4,
     "age": 31.1,
     "form": "LWWWWLLLWL",
     "last": "2026-10-29",
@@ -16072,7 +16072,7 @@
     "hard": 1894,
     "clay": 1709,
     "grass": 1614,
-    "trend": 38,
+    "trend": 32,
     "age": 24.3,
     "form": "LWWWWLWWWL",
     "last": "2026-11-01",
@@ -16747,7 +16747,7 @@
     "hard": 1777,
     "clay": 1865,
     "grass": 1776,
-    "trend": 9,
+    "trend": 4,
     "age": 28.4,
     "form": "WWLWLLWWWL",
     "last": "2026-10-24",
@@ -17954,7 +17954,7 @@
     "hard": 1786,
     "clay": 1749,
     "grass": 1421,
-    "trend": 77,
+    "trend": 48,
     "age": 18.8,
     "form": "LLWWLWWWWL",
     "last": "2026-11-01",
@@ -18359,7 +18359,7 @@
     "hard": 1751,
     "clay": 1787,
     "grass": 1769,
-    "trend": -31,
+    "trend": -19,
     "age": 28.1,
     "form": "WWLWLWLLLL",
     "last": "2026-11-03",
@@ -18494,7 +18494,7 @@
     "hard": 1757,
     "clay": 1623,
     "grass": 1773,
-    "trend": 27,
+    "trend": 19,
     "age": 22.6,
     "form": "WLWWLWWWWL",
     "last": "2026-10-25",
@@ -20070,7 +20070,7 @@
     "hard": 1773,
     "clay": 1664,
     "grass": 1603,
-    "trend": 39,
+    "trend": 30,
     "age": 32.7,
     "form": "LWWWLWWWWL",
     "last": "2026-11-06",
@@ -20340,7 +20340,7 @@
     "hard": 1733,
     "clay": 1830,
     "grass": 1648,
-    "trend": -10,
+    "trend": -1,
     "age": 29.6,
     "form": "LLLWWLLWWL",
     "last": "2026-10-26",
@@ -21259,11 +21259,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-17T22:08+00:00",
+   "trained_at": "2026-12-18T05:27+00:00",
    "accuracy": 66.4,
    "brier": 0.2093
   },
-  "graded_now": 4
+  "graded_now": 0
  },
  "history_matches": 83777
 }
