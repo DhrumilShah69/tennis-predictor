@@ -3390,7 +3390,10 @@
    "rest_days": 0.02
   },
   "made_at": "2026-12-18T05:27+00:00",
-  "model": "2026-12-18T05:27+00:00"
+  "model": "2026-12-18T05:27+00:00",
+  "winner": "Joanna Garland",
+  "correct": true,
+  "score": "6.0-4.0 6.0-2.0"
  },
  "187611": {
   "date": "2026-12-18T14:00Z",
@@ -3417,7 +3420,10 @@
    "games_14d": -0.033
   },
   "made_at": "2026-12-18T12:52+00:00",
-  "model": "2026-12-18T12:52+00:00"
+  "model": "2026-12-18T12:52+00:00",
+  "winner": "Zhang Shuai",
+  "correct": true,
+  "score": "6.0-2.0 6.0-4.0"
  },
  "187612": {
   "date": "2026-12-18T15:30Z",
@@ -3442,6 +3448,60 @@
    "games_3d": 0.096
   },
   "made_at": "2026-12-18T12:52+00:00",
-  "model": "2026-12-18T12:52+00:00"
+  "model": "2026-12-18T12:52+00:00",
+  "winner": "Ekaterina Alexandrova",
+  "correct": true,
+  "score": "6.0-4.0 6.0-2.0"
+ },
+ "187617": {
+  "date": "2026-12-19T15:30Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Semifinal",
+  "surface": "hard",
+  "a": "Zhang Shuai",
+  "b": "Ekaterina Alexandrova",
+  "prob_a": 20.3,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.564,
+   "surface_elo": -0.284,
+   "form_last10": -0.032,
+   "this_tournament": -0.035,
+   "experience": 0.024,
+   "games_share": 0.067,
+   "games_share_vs_expected": -0.093,
+   "peak_elo": -0.271,
+   "age": -0.208,
+   "games_1d": 0.047
+  },
+  "made_at": "2026-12-18T22:01+00:00",
+  "model": "2026-12-18T22:01+00:00"
+ },
+ "187616": {
+  "date": "2026-12-19T17:30Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Semifinal",
+  "surface": "hard",
+  "a": "Greet Minnen",
+  "b": "Joanna Garland",
+  "prob_a": 56.1,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.057,
+   "surface_elo": -0.124,
+   "form_last10": 0.032,
+   "best_of_3_skill": 0.071,
+   "this_tournament": 0.042,
+   "experience": 0.299,
+   "games_share": -0.023,
+   "games_share_vs_expected": -0.044,
+   "peak_elo": 0.029,
+   "age": -0.14,
+   "back_to_back": 0.061
+  },
+  "made_at": "2026-12-18T22:01+00:00",
+  "model": "2026-12-18T22:01+00:00"
  }
 }
