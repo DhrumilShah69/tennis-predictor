@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T05:27+00:00",
+ "updated": "2026-12-18T12:52+00:00",
  "today": "2026-12-18",
  "backtest": {
   "high": {
@@ -9,6 +9,17 @@
    "accuracy": 86.7
   },
   "last100": [
+   {
+    "date": "2026-12-18T10:35Z",
+    "tour": "WTA",
+    "event": "Open BLS de Limoges",
+    "round": "Quarterfinal",
+    "pick": "Greet Minnen",
+    "other": "Lisa Pigato",
+    "prob": 65.2,
+    "winner": "Greet Minnen",
+    "correct": true
+   },
    {
     "date": "2026-12-17T16:55Z",
     "tour": "WTA",
@@ -1097,23 +1108,12 @@
     "prob": 51.6,
     "winner": "Zhibek Kulambayeva",
     "correct": false
-   },
-   {
-    "date": "2026-11-30T16:05Z",
-    "tour": "WTA",
-    "event": "Quito Open",
-    "round": "Round 1",
-    "pick": "Polona Hercog",
-    "other": "Lea Ma",
-    "prob": 69.1,
-    "winner": "Polona Hercog",
-    "correct": true
    }
   ],
   "last100_correct": 62,
   "from": "2025-12-18",
   "to": "2026-12-18",
-  "matches": 10090,
+  "matches": 10091,
   "accuracy": 66.4,
   "elo_only_accuracy": 64.6,
   "brier": 0.2093,
@@ -1127,7 +1127,7 @@
    },
    {
     "range": "60-70%",
-    "matches": 3000,
+    "matches": 3001,
     "predicted": 64.8,
     "actual": 65.0
    },
@@ -1232,10 +1232,10 @@
    },
    {
     "key": "2026-12",
-    "n": 92,
-    "acc": 60.9,
-    "elo": 62.0,
-    "ll": 0.6232
+    "n": 93,
+    "acc": 61.3,
+    "elo": 62.4,
+    "ll": 0.6211
    }
   ],
   "splits": [
@@ -1250,7 +1250,7 @@
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8227,
+    "n": 8228,
     "acc": 66.2,
     "elo": 64.0,
     "ll": 0.6095
@@ -1282,7 +1282,7 @@
    {
     "kind": "surface",
     "key": "hard",
-    "n": 5410,
+    "n": 5411,
     "acc": 66.5,
     "elo": 65.0,
     "ll": 0.5998
@@ -1306,7 +1306,7 @@
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6319,
+    "n": 6320,
     "acc": 66.9,
     "elo": 64.9,
     "ll": 0.5981
@@ -1423,19 +1423,19 @@
   "WTA": [
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.494
+    "weight": 0.487
    },
    {
     "factor": "Tour experience",
-    "weight": 0.365
+    "weight": 0.366
    },
    {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.279
+    "weight": 0.278
    },
    {
     "factor": "Strength on this surface",
-    "weight": 0.272
+    "weight": 0.274
    },
    {
     "factor": "Age (younger = still improving)",
@@ -1443,35 +1443,35 @@
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.206
+    "weight": 0.209
    },
    {
     "factor": "Rating gap after a layoff",
-    "weight": -0.118
+    "weight": -0.119
    },
    {
     "factor": "Share of games won, last 20",
-    "weight": -0.117
+    "weight": -0.118
    },
    {
     "factor": "Record in best-of-3",
-    "weight": -0.101
+    "weight": -0.098
    },
    {
     "factor": "Days since last match (rust)",
     "weight": -0.086
    },
    {
-    "factor": "Form, last 10 matches",
-    "weight": -0.069
-   },
-   {
     "factor": "Games played, last 14 days",
-    "weight": 0.069
+    "weight": 0.067
    },
    {
     "factor": "Rest since last match",
     "weight": -0.067
+   },
+   {
+    "factor": "Form, last 10 matches",
+    "weight": -0.066
    },
    {
     "factor": "Games played, last 3 days",
@@ -1479,7 +1479,7 @@
    },
    {
     "factor": "Came through qualifying",
-    "weight": -0.054
+    "weight": -0.053
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
@@ -1487,11 +1487,11 @@
    },
    {
     "factor": "Past results at this tournament",
-    "weight": 0.032
+    "weight": 0.031
    },
    {
     "factor": "Grand Slam record",
-    "weight": 0.031
+    "weight": 0.03
    },
    {
     "factor": "Played the day before",
@@ -1499,11 +1499,11 @@
    },
    {
     "factor": "Games played yesterday",
-    "weight": -0.023
+    "weight": -0.021
    },
    {
     "factor": "Lucky loser (lost in qualifying)",
-    "weight": 0.005
+    "weight": 0.004
    },
    {
     "factor": "Rising / falling, last 60 days",
@@ -1514,653 +1514,23 @@
     "weight": -0.002
    },
    {
-    "factor": "Deciding-set record",
-    "weight": 0.001
-   },
-   {
     "factor": "Indoor record",
     "weight": -0.001
    },
    {
     "factor": "Record in best-of-5",
     "weight": 0.0
+   },
+   {
+    "factor": "Deciding-set record",
+    "weight": 0.0
    }
   ]
  },
  "matches": [
   {
-   "id": "187604",
-   "date": "2026-12-18T10:30Z",
-   "tour": "WTA",
-   "event": "Open BLS de Limoges",
-   "round": "Quarterfinal",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Centre",
-   "court": "Centre",
-   "weather": {
-    "temp": 9.4,
-    "wind": 11.2,
-    "rain": 0
-   },
-   "a": {
-    "name": "Greet Minnen",
-    "country": "Belgium",
-    "elo": 1690,
-    "selo": 1611,
-    "matches": 250,
-    "form": "LWLWW",
-    "hist": [
-     [
-      "2026-01-14",
-      1707
-     ],
-     [
-      "2026-01-15",
-      1696
-     ],
-     [
-      "2026-02-02",
-      1689
-     ],
-     [
-      "2026-02-10",
-      1692
-     ],
-     [
-      "2026-02-12",
-      1681
-     ],
-     [
-      "2026-02-17",
-      1670
-     ],
-     [
-      "2026-04-14",
-      1677
-     ],
-     [
-      "2026-04-15",
-      1663
-     ],
-     [
-      "2026-05-18",
-      1670
-     ],
-     [
-      "2026-05-20",
-      1679
-     ],
-     [
-      "2026-05-21",
-      1665
-     ],
-     [
-      "2026-05-30",
-      1670
-     ],
-     [
-      "2026-05-31",
-      1676
-     ],
-     [
-      "2026-06-02",
-      1664
-     ],
-     [
-      "2026-06-06",
-      1675
-     ],
-     [
-      "2026-06-07",
-      1685
-     ],
-     [
-      "2026-06-09",
-      1696
-     ],
-     [
-      "2026-06-11",
-      1688
-     ],
-     [
-      "2026-06-23",
-      1699
-     ],
-     [
-      "2026-06-24",
-      1683
-     ],
-     [
-      "2026-07-09",
-      1688
-     ],
-     [
-      "2026-07-09",
-      1696
-     ],
-     [
-      "2026-07-10",
-      1703
-     ],
-     [
-      "2026-07-11",
-      1694
-     ],
-     [
-      "2026-07-29",
-      1676
-     ],
-     [
-      "2026-08-24",
-      1663
-     ],
-     [
-      "2026-12-01",
-      1672
-     ],
-     [
-      "2026-12-02",
-      1669
-     ],
-     [
-      "2026-12-15",
-      1678
-     ],
-     [
-      "2026-12-16",
-      1690
-     ]
-    ]
-   },
-   "b": {
-    "name": "Lisa Pigato",
-    "country": "Italy",
-    "elo": 1609,
-    "selo": 1600,
-    "matches": 47,
-    "form": "LWLWW",
-    "hist": [
-     [
-      "2026-03-10",
-      1382
-     ],
-     [
-      "2026-03-24",
-      1364
-     ],
-     [
-      "2026-04-07",
-      1409
-     ],
-     [
-      "2026-04-09",
-      1451
-     ],
-     [
-      "2026-04-10",
-      1486
-     ],
-     [
-      "2026-04-11",
-      1539
-     ],
-     [
-      "2026-04-12",
-      1581
-     ],
-     [
-      "2026-05-06",
-      1562
-     ],
-     [
-      "2026-05-11",
-      1536
-     ],
-     [
-      "2026-05-18",
-      1570
-     ],
-     [
-      "2026-05-20",
-      1545
-     ],
-     [
-      "2026-06-01",
-      1561
-     ],
-     [
-      "2026-06-03",
-      1537
-     ],
-     [
-      "2026-06-08",
-      1519
-     ],
-     [
-      "2026-06-23",
-      1495
-     ],
-     [
-      "2026-07-07",
-      1507
-     ],
-     [
-      "2026-08-24",
-      1478
-     ],
-     [
-      "2026-09-14",
-      1503
-     ],
-     [
-      "2026-09-16",
-      1514
-     ],
-     [
-      "2026-09-18",
-      1530
-     ],
-     [
-      "2026-09-19",
-      1565
-     ],
-     [
-      "2026-09-20",
-      1601
-     ],
-     [
-      "2026-10-12",
-      1610
-     ],
-     [
-      "2026-10-14",
-      1578
-     ],
-     [
-      "2026-10-28",
-      1617
-     ],
-     [
-      "2026-10-29",
-      1583
-     ],
-     [
-      "2026-11-30",
-      1596
-     ],
-     [
-      "2026-12-02",
-      1581
-     ],
-     [
-      "2026-12-14",
-      1589
-     ],
-     [
-      "2026-12-16",
-      1609
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 65.7,
-   "confidence": "Lean",
-   "why": [
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.39
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.23
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.21
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.14
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "a",
-     "weight": 0.11
-    },
-    {
-     "factor": "Games played, last 3 days",
-     "favours": "b",
-     "weight": 0.09
-    }
-   ]
-  },
-  {
-   "id": "187605",
-   "date": "2026-12-18T12:00Z",
-   "tour": "WTA",
-   "event": "Open BLS de Limoges",
-   "round": "Quarterfinal",
-   "slam": false,
-   "surface": "hard",
-   "best_of": 3,
-   "city": "Centre",
-   "court": "Centre",
-   "weather": {
-    "temp": 9.4,
-    "wind": 11.2,
-    "rain": 0
-   },
-   "a": {
-    "name": "Jessika Ponchet",
-    "country": "France",
-    "elo": 1551,
-    "selo": 1498,
-    "matches": 139,
-    "form": "LWLWW",
-    "hist": [
-     [
-      "2025-06-24",
-      1507
-     ],
-     [
-      "2025-07-19",
-      1518
-     ],
-     [
-      "2025-07-20",
-      1509
-     ],
-     [
-      "2025-07-22",
-      1527
-     ],
-     [
-      "2025-07-23",
-      1543
-     ],
-     [
-      "2025-07-24",
-      1539
-     ],
-     [
-      "2025-08-19",
-      1556
-     ],
-     [
-      "2025-08-21",
-      1538
-     ],
-     [
-      "2025-09-13",
-      1556
-     ],
-     [
-      "2025-09-14",
-      1564
-     ],
-     [
-      "2025-09-15",
-      1557
-     ],
-     [
-      "2025-09-22",
-      1548
-     ],
-     [
-      "2025-12-02",
-      1528
-     ],
-     [
-      "2025-12-10",
-      1512
-     ],
-     [
-      "2026-01-03",
-      1501
-     ],
-     [
-      "2026-01-12",
-      1493
-     ],
-     [
-      "2026-02-17",
-      1479
-     ],
-     [
-      "2026-04-06",
-      1497
-     ],
-     [
-      "2026-04-08",
-      1488
-     ],
-     [
-      "2026-04-14",
-      1485
-     ],
-     [
-      "2026-04-30",
-      1498
-     ],
-     [
-      "2026-05-01",
-      1515
-     ],
-     [
-      "2026-05-02",
-      1510
-     ],
-     [
-      "2026-05-19",
-      1527
-     ],
-     [
-      "2026-05-20",
-      1515
-     ],
-     [
-      "2026-06-23",
-      1510
-     ],
-     [
-      "2026-11-30",
-      1530
-     ],
-     [
-      "2026-12-02",
-      1524
-     ],
-     [
-      "2026-12-16",
-      1537
-     ],
-     [
-      "2026-12-17",
-      1551
-     ]
-    ]
-   },
-   "b": {
-    "name": "Joanna Garland",
-    "country": "Chinese Taipei",
-    "elo": 1662,
-    "selo": 1685,
-    "matches": 69,
-    "form": "LWLWW",
-    "hist": [
-     [
-      "2025-10-30",
-      1612
-     ],
-     [
-      "2025-10-31",
-      1626
-     ],
-     [
-      "2025-11-01",
-      1612
-     ],
-     [
-      "2026-01-05",
-      1632
-     ],
-     [
-      "2026-01-08",
-      1656
-     ],
-     [
-      "2026-01-08",
-      1675
-     ],
-     [
-      "2026-01-10",
-      1698
-     ],
-     [
-      "2026-01-12",
-      1676
-     ],
-     [
-      "2026-01-27",
-      1659
-     ],
-     [
-      "2026-02-21",
-      1669
-     ],
-     [
-      "2026-02-22",
-      1641
-     ],
-     [
-      "2026-03-02",
-      1631
-     ],
-     [
-      "2026-05-18",
-      1597
-     ],
-     [
-      "2026-06-02",
-      1577
-     ],
-     [
-      "2026-06-07",
-      1563
-     ],
-     [
-      "2026-06-23",
-      1576
-     ],
-     [
-      "2026-06-24",
-      1562
-     ],
-     [
-      "2026-08-25",
-      1578
-     ],
-     [
-      "2026-08-26",
-      1595
-     ],
-     [
-      "2026-08-28",
-      1581
-     ],
-     [
-      "2026-09-19",
-      1590
-     ],
-     [
-      "2026-09-20",
-      1605
-     ],
-     [
-      "2026-09-21",
-      1625
-     ],
-     [
-      "2026-09-24",
-      1615
-     ],
-     [
-      "2026-10-24",
-      1639
-     ],
-     [
-      "2026-10-25",
-      1630
-     ],
-     [
-      "2026-11-03",
-      1651
-     ],
-     [
-      "2026-11-04",
-      1635
-     ],
-     [
-      "2026-12-14",
-      1652
-     ],
-     [
-      "2026-12-17",
-      1662
-     ]
-    ]
-   },
-   "h2h": [
-    0,
-    0
-   ],
-   "prob_a": 33.0,
-   "confidence": "Lean",
-   "why": [
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "b",
-     "weight": 0.32
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "b",
-     "weight": 0.3
-    },
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.17
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "b",
-     "weight": 0.17
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.16
-    },
-    {
-     "factor": "Record in best-of-3",
-     "favours": "a",
-     "weight": 0.1
-    }
-   ]
-  },
-  {
    "id": "187611",
-   "date": "2026-12-18T13:00Z",
+   "date": "2026-12-18T14:00Z",
    "tour": "WTA",
    "event": "Open BLS de Limoges",
    "round": "Quarterfinal",
@@ -2170,8 +1540,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 9.4,
-    "wind": 11.2,
+    "temp": 9.5,
+    "wind": 10.2,
     "rain": 0
    },
    "a": {
@@ -2366,7 +1736,7 @@
     0,
     0
    ],
-   "prob_a": 19.0,
+   "prob_a": 19.3,
    "confidence": "Strong",
    "why": [
     {
@@ -2377,7 +1747,7 @@
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.73
+     "weight": 0.72
     },
     {
      "factor": "Age (younger = still improving)",
@@ -2403,7 +1773,7 @@
   },
   {
    "id": "187612",
-   "date": "2026-12-18T14:30Z",
+   "date": "2026-12-18T15:30Z",
    "tour": "WTA",
    "event": "Open BLS de Limoges",
    "round": "Quarterfinal",
@@ -2413,8 +1783,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 9.4,
-    "wind": 11.2,
+    "temp": 9.5,
+    "wind": 10.2,
     "rain": 0
    },
    "a": {
@@ -2692,12 +2062,12 @@
     {
      "factor": "Overall strength (Elo)",
      "favours": "b",
-     "weight": 0.52
+     "weight": 0.51
     },
     {
      "factor": "Games won vs expected, last 20",
      "favours": "a",
-     "weight": 0.48
+     "weight": 0.47
     },
     {
      "factor": "Peak rating, recent",
@@ -2726,7 +2096,7 @@
    "slam": false,
    "surface": "hard",
    "venue": "Centre, Limoges, France",
-   "predicted": 4,
+   "predicted": 2,
    "favourites": [
     {
      "name": "Elena Rybakina",
@@ -20478,11 +19848,11 @@
   "matched": 0
  },
  "learning": {
-  "graded": 110,
-  "waiting": 5,
-  "correct": 67,
-  "expected": 73.0,
-  "accuracy": 60.9,
+  "graded": 111,
+  "waiting": 4,
+  "correct": 68,
+  "expected": 73.6,
+  "accuracy": 61.3,
   "bands": [
    {
     "range": "50-60%",
@@ -20492,8 +19862,8 @@
    },
    {
     "range": "60-70%",
-    "n": 28,
-    "right": 71.4,
+    "n": 29,
+    "right": 72.4,
     "said": 65.1
    },
    {
@@ -20518,13 +19888,13 @@
   "reasons": [
    {
     "factor": "Tour experience",
-    "n": 104,
-    "held": 66.3
+    "n": 105,
+    "held": 66.7
    },
    {
     "factor": "Overall strength (Elo)",
-    "n": 100,
-    "held": 59.0
+    "n": 101,
+    "held": 59.4
    },
    {
     "factor": "Strength on this surface",
@@ -20533,18 +19903,18 @@
    },
    {
     "factor": "Games won vs expected, last 20",
-    "n": 91,
-    "held": 51.6
+    "n": 92,
+    "held": 52.2
    },
    {
     "factor": "Peak rating, recent",
-    "n": 89,
-    "held": 62.9
+    "n": 90,
+    "held": 63.3
    },
    {
     "factor": "Age (younger = still improving)",
-    "n": 77,
-    "held": 44.2
+    "n": 78,
+    "held": 43.6
    },
    {
     "factor": "Form, last 10 matches",
@@ -20558,8 +19928,8 @@
    },
    {
     "factor": "Record in best-of-3",
-    "n": 56,
-    "held": 44.6
+    "n": 57,
+    "held": 45.6
    },
    {
     "factor": "Days since last match (rust)",
@@ -20573,8 +19943,8 @@
    },
    {
     "factor": "Games played, last 3 days",
-    "n": 31,
-    "held": 54.8
+    "n": 32,
+    "held": 53.1
    },
    {
     "factor": "Rest since last match",
@@ -20635,8 +20005,8 @@
    },
    {
     "factor": "Tour experience",
-    "n": 34,
-    "right": 67.6
+    "n": 35,
+    "right": 68.6
    },
    {
     "factor": "Games won vs expected, last 20",
@@ -21259,11 +20629,11 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-18T05:27+00:00",
+   "trained_at": "2026-12-18T12:52+00:00",
    "accuracy": 66.4,
    "brier": 0.2093
   },
-  "graded_now": 0
+  "graded_now": 1
  },
- "history_matches": 83777
+ "history_matches": 83778
 }

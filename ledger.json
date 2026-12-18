@@ -3359,7 +3359,10 @@
    "games_3d": -0.091
   },
   "made_at": "2026-12-18T05:27+00:00",
-  "model": "2026-12-18T05:27+00:00"
+  "model": "2026-12-18T05:27+00:00",
+  "winner": "Greet Minnen",
+  "correct": true,
+  "score": "7.0-5.0 6.0-4.0"
  },
  "187605": {
   "date": "2026-12-18T12:00Z",
@@ -3390,34 +3393,34 @@
   "model": "2026-12-18T05:27+00:00"
  },
  "187611": {
-  "date": "2026-12-18T13:00Z",
+  "date": "2026-12-18T14:00Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Quarterfinal",
   "surface": "hard",
   "a": "Jenny Lim",
   "b": "Zhang Shuai",
-  "prob_a": 19.0,
+  "prob_a": 19.3,
   "market_a": null,
   "contrib": {
-   "elo": -0.726,
-   "surface_elo": -0.367,
-   "form_last10": 0.097,
-   "best_of_3_skill": 0.105,
-   "this_tournament": 0.04,
-   "experience": -0.861,
-   "games_share": 0.18,
-   "games_share_vs_expected": -0.193,
-   "peak_elo": -0.34,
+   "elo": -0.717,
+   "surface_elo": -0.37,
+   "form_last10": 0.094,
+   "best_of_3_skill": 0.102,
+   "this_tournament": 0.038,
+   "experience": -0.863,
+   "games_share": 0.182,
+   "games_share_vs_expected": -0.192,
+   "peak_elo": -0.345,
    "age": 0.572,
    "games_3d": 0.087,
-   "games_14d": -0.06
+   "games_14d": -0.033
   },
-  "made_at": "2026-12-18T05:27+00:00",
-  "model": "2026-12-18T05:27+00:00"
+  "made_at": "2026-12-18T12:52+00:00",
+  "model": "2026-12-18T12:52+00:00"
  },
  "187612": {
-  "date": "2026-12-18T14:30Z",
+  "date": "2026-12-18T15:30Z",
   "tour": "WTA",
   "event": "Open BLS de Limoges",
   "round": "Quarterfinal",
@@ -3427,18 +3430,18 @@
   "prob_a": 28.3,
   "market_a": null,
   "contrib": {
-   "elo": -0.516,
-   "surface_elo": -0.229,
-   "form_last10": -0.032,
-   "best_of_3_skill": -0.098,
-   "experience": -0.556,
-   "games_share": -0.1,
-   "games_share_vs_expected": 0.476,
-   "peak_elo": -0.232,
+   "elo": -0.509,
+   "surface_elo": -0.231,
+   "form_last10": -0.031,
+   "best_of_3_skill": -0.094,
+   "experience": -0.557,
+   "games_share": -0.101,
+   "games_share_vs_expected": 0.475,
+   "peak_elo": -0.235,
    "age": 0.222,
-   "games_3d": 0.095
+   "games_3d": 0.096
   },
-  "made_at": "2026-12-18T05:27+00:00",
-  "model": "2026-12-18T05:27+00:00"
+  "made_at": "2026-12-18T12:52+00:00",
+  "model": "2026-12-18T12:52+00:00"
  }
 }
