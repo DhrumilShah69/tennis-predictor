@@ -3505,6 +3505,34 @@
    "back_to_back": 0.063
   },
   "made_at": "2026-12-19T17:10+00:00",
-  "model": "2026-12-19T17:10+00:00"
+  "model": "2026-12-19T17:10+00:00",
+  "winner": "Joanna Garland",
+  "correct": false,
+  "score": "7.0-5.0 7.0-5.0"
+ },
+ "187618": {
+  "date": "2026-12-20T14:30Z",
+  "tour": "WTA",
+  "event": "Open BLS de Limoges",
+  "round": "Final",
+  "surface": "hard",
+  "a": "Joanna Garland",
+  "b": "Ekaterina Alexandrova",
+  "prob_a": 23.7,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.551,
+   "surface_elo": -0.225,
+   "form_last10": -0.032,
+   "best_of_3_skill": -0.078,
+   "this_tournament": -0.028,
+   "experience": -0.436,
+   "games_share_vs_expected": 0.116,
+   "peak_elo": -0.253,
+   "age": 0.239,
+   "games_3d": 0.073
+  },
+  "made_at": "2026-12-19T21:24+00:00",
+  "model": "2026-12-19T21:24+00:00"
  }
 }
