@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T05:08+00:00",
+ "updated": "2026-12-20T12:21+00:00",
  "today": "2026-12-20",
  "backtest": {
   "high": {
@@ -1540,8 +1540,8 @@
    "city": "Centre",
    "court": "Centre",
    "weather": {
-    "temp": 13.8,
-    "wind": 10.5,
+    "temp": 13.7,
+    "wind": 10.2,
     "rain": 0
    },
    "a": {
@@ -20386,7 +20386,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-20T05:08+00:00",
+   "trained_at": "2026-12-20T12:21+00:00",
    "accuracy": 66.4,
    "brier": 0.2092
   },
