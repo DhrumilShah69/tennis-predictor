@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T05:45+00:00",
+ "updated": "2026-12-21T15:31+00:00",
  "today": "2026-12-21",
  "backtest": {
   "high": {
@@ -1578,7 +1578,7 @@
    "end": "2027-01-11",
    "slam": false,
    "surface": "hard",
-   "venue": "Brisbane, New Zealand",
+   "venue": "Brisbane, Australia",
    "predicted": 0,
    "favourites": [
     {
@@ -1620,7 +1620,7 @@
    "end": "2027-01-11",
    "slam": false,
    "surface": "hard",
-   "venue": "Brisbane, New Zealand",
+   "venue": "Brisbane, Australia",
    "predicted": 0,
    "favourites": [
     {
@@ -2371,7 +2371,7 @@
   },
   {
    "tour": "WTA",
-   "name": "Qatar Ladies Open",
+   "name": "Qatar Doha Bank Open",
    "start": "2027-02-05",
    "end": "2027-02-14",
    "slam": false,
@@ -19290,7 +19290,7 @@
  },
  "learning": {
   "graded": 117,
-  "waiting": 1,
+  "waiting": 0,
   "correct": 73,
   "expected": 78.0,
   "accuracy": 62.4,
@@ -20070,7 +20070,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-21T05:45+00:00",
+   "trained_at": "2026-12-21T15:31+00:00",
    "accuracy": 66.4,
    "brier": 0.2092
   },
