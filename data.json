@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T00:41+00:00",
+ "updated": "2026-12-22T14:08+00:00",
  "today": "2026-12-22",
  "backtest": {
   "high": {
@@ -20028,7 +20028,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-22T00:41+00:00",
+   "trained_at": "2026-12-22T14:08+00:00",
    "accuracy": 66.4,
    "brier": 0.2092
   },
