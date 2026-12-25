@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T06:04+00:00",
+ "updated": "2026-12-25T13:52+00:00",
  "today": "2026-12-25",
  "backtest": {
   "high": {
@@ -1536,7 +1536,7 @@
    "end": "2027-01-11",
    "slam": false,
    "surface": "hard",
-   "venue": "Brisbane, New Zealand",
+   "venue": "Brisbane, Australia",
    "predicted": 0,
    "favourites": [
     {
@@ -1578,7 +1578,7 @@
    "end": "2027-01-11",
    "slam": false,
    "surface": "hard",
-   "venue": "Brisbane, New Zealand",
+   "venue": "Brisbane, Australia",
    "predicted": 0,
    "favourites": [
     {
@@ -2581,6 +2581,90 @@
   },
   {
    "tour": "ATP",
+   "name": "Dubai Duty Free Tennis Championships",
+   "start": "2027-02-12",
+   "end": "2027-02-21",
+   "slam": false,
+   "surface": "hard",
+   "venue": "",
+   "predicted": 0,
+   "favourites": [
+    {
+     "name": "Jannik Sinner",
+     "country": "Italy",
+     "rating": 2291,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Carlos Alcaraz",
+     "country": "Spain",
+     "rating": 2197,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Novak Djokovic",
+     "country": "Serbia",
+     "rating": 2120,
+     "form": "LWLWL"
+    },
+    {
+     "name": "Alexander Zverev",
+     "country": "Germany",
+     "rating": 2043,
+     "form": "WWWWL"
+    },
+    {
+     "name": "Daniil Medvedev",
+     "country": "Russia",
+     "rating": 1988,
+     "form": "LWLWL"
+    }
+   ]
+  },
+  {
+   "tour": "WTA",
+   "name": "Dubai Duty Free Tennis Championships",
+   "start": "2027-02-12",
+   "end": "2027-02-21",
+   "slam": false,
+   "surface": "hard",
+   "venue": "",
+   "predicted": 0,
+   "favourites": [
+    {
+     "name": "Elena Rybakina",
+     "country": "Kazakhstan",
+     "rating": 2176,
+     "form": "LWWWW"
+    },
+    {
+     "name": "Aryna Sabalenka",
+     "country": "Belarus",
+     "rating": 2145,
+     "form": "LLWLL"
+    },
+    {
+     "name": "Mirra Andreeva",
+     "country": "Russia",
+     "rating": 2091,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Iga Swiatek",
+     "country": "Poland",
+     "rating": 2089,
+     "form": "LWWWL"
+    },
+    {
+     "name": "Coco Gauff",
+     "country": "USA",
+     "rating": 2066,
+     "form": "WLWLW"
+    }
+   ]
+  },
+  {
+   "tour": "ATP",
    "name": "Qatar ExxonMobil Open",
    "start": "2027-02-13",
    "end": "2027-02-21",
@@ -2749,48 +2833,6 @@
   },
   {
    "tour": "ATP",
-   "name": "Dubai Duty Free Tennis Championships",
-   "start": "2027-02-20",
-   "end": "2027-02-28",
-   "slam": false,
-   "surface": "hard",
-   "venue": "",
-   "predicted": 0,
-   "favourites": [
-    {
-     "name": "Jannik Sinner",
-     "country": "Italy",
-     "rating": 2291,
-     "form": "WWWWW"
-    },
-    {
-     "name": "Carlos Alcaraz",
-     "country": "Spain",
-     "rating": 2197,
-     "form": "WWWWW"
-    },
-    {
-     "name": "Novak Djokovic",
-     "country": "Serbia",
-     "rating": 2120,
-     "form": "LWLWL"
-    },
-    {
-     "name": "Alexander Zverev",
-     "country": "Germany",
-     "rating": 2043,
-     "form": "WWWWL"
-    },
-    {
-     "name": "Daniil Medvedev",
-     "country": "Russia",
-     "rating": 1988,
-     "form": "LWLWL"
-    }
-   ]
-  },
-  {
-   "tour": "ATP",
    "name": "BCI Seguros Chile Open",
    "start": "2027-02-20",
    "end": "2027-03-01",
@@ -2870,48 +2912,6 @@
      "country": "Poland",
      "rating": 1874,
      "form": "WLWLL"
-    }
-   ]
-  },
-  {
-   "tour": "WTA",
-   "name": "Dubai Duty Free Tennis Championships",
-   "start": "2027-02-20",
-   "end": "2027-02-28",
-   "slam": false,
-   "surface": "hard",
-   "venue": "",
-   "predicted": 0,
-   "favourites": [
-    {
-     "name": "Elena Rybakina",
-     "country": "Kazakhstan",
-     "rating": 2176,
-     "form": "LWWWW"
-    },
-    {
-     "name": "Aryna Sabalenka",
-     "country": "Belarus",
-     "rating": 2145,
-     "form": "LLWLL"
-    },
-    {
-     "name": "Mirra Andreeva",
-     "country": "Russia",
-     "rating": 2091,
-     "form": "WWWWW"
-    },
-    {
-     "name": "Iga Swiatek",
-     "country": "Poland",
-     "rating": 2089,
-     "form": "LWWWL"
-    },
-    {
-     "name": "Coco Gauff",
-     "country": "USA",
-     "rating": 2066,
-     "form": "WLWLW"
     }
    ]
   },
@@ -20154,7 +20154,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-25T06:04+00:00",
+   "trained_at": "2026-12-25T13:52+00:00",
    "accuracy": 66.4,
    "brier": 0.2092
   },
