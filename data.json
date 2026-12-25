@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T23:16+00:00",
- "today": "2026-12-24",
+ "updated": "2026-12-25T06:04+00:00",
+ "today": "2026-12-25",
  "backtest": {
   "high": {
    "threshold": 80,
@@ -1111,8 +1111,8 @@
    }
   ],
   "last100_correct": 63,
-  "from": "2025-12-24",
-  "to": "2026-12-24",
+  "from": "2025-12-25",
+  "to": "2026-12-25",
   "matches": 10097,
   "accuracy": 66.4,
   "elo_only_accuracy": 64.6,
@@ -1536,7 +1536,7 @@
    "end": "2027-01-11",
    "slam": false,
    "surface": "hard",
-   "venue": "Brisbane, Australia",
+   "venue": "Brisbane, New Zealand",
    "predicted": 0,
    "favourites": [
     {
@@ -1578,7 +1578,7 @@
    "end": "2027-01-11",
    "slam": false,
    "surface": "hard",
-   "venue": "Brisbane, Australia",
+   "venue": "Brisbane, New Zealand",
    "predicted": 0,
    "favourites": [
     {
@@ -3082,6 +3082,132 @@
      "form": "LWWWL"
     }
    ]
+  },
+  {
+   "tour": "WTA",
+   "name": "Megasaray Hotels Open 2",
+   "start": "2027-02-28",
+   "end": "2027-03-08",
+   "slam": false,
+   "surface": "clay",
+   "venue": "",
+   "predicted": 0,
+   "favourites": [
+    {
+     "name": "Iga Swiatek",
+     "country": "Poland",
+     "rating": 2152,
+     "form": "LWWWL"
+    },
+    {
+     "name": "Coco Gauff",
+     "country": "USA",
+     "rating": 2088,
+     "form": "WLWLW"
+    },
+    {
+     "name": "Aryna Sabalenka",
+     "country": "Belarus",
+     "rating": 2084,
+     "form": "LLWLL"
+    },
+    {
+     "name": "Mirra Andreeva",
+     "country": "Russia",
+     "rating": 2070,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Elina Svitolina",
+     "country": "Ukraine",
+     "rating": 2013,
+     "form": "LWWWL"
+    }
+   ]
+  },
+  {
+   "tour": "ATP",
+   "name": "BNP Paribas Open",
+   "start": "2027-03-01",
+   "end": "2027-03-15",
+   "slam": false,
+   "surface": "hard",
+   "venue": "",
+   "predicted": 0,
+   "favourites": [
+    {
+     "name": "Jannik Sinner",
+     "country": "Italy",
+     "rating": 2291,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Carlos Alcaraz",
+     "country": "Spain",
+     "rating": 2197,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Novak Djokovic",
+     "country": "Serbia",
+     "rating": 2120,
+     "form": "LWLWL"
+    },
+    {
+     "name": "Alexander Zverev",
+     "country": "Germany",
+     "rating": 2043,
+     "form": "WWWWL"
+    },
+    {
+     "name": "Daniil Medvedev",
+     "country": "Russia",
+     "rating": 1988,
+     "form": "LWLWL"
+    }
+   ]
+  },
+  {
+   "tour": "WTA",
+   "name": "BNP Paribas Open",
+   "start": "2027-03-01",
+   "end": "2027-03-15",
+   "slam": false,
+   "surface": "hard",
+   "venue": "",
+   "predicted": 0,
+   "favourites": [
+    {
+     "name": "Elena Rybakina",
+     "country": "Kazakhstan",
+     "rating": 2176,
+     "form": "LWWWW"
+    },
+    {
+     "name": "Aryna Sabalenka",
+     "country": "Belarus",
+     "rating": 2145,
+     "form": "LLWLL"
+    },
+    {
+     "name": "Mirra Andreeva",
+     "country": "Russia",
+     "rating": 2091,
+     "form": "WWWWW"
+    },
+    {
+     "name": "Iga Swiatek",
+     "country": "Poland",
+     "rating": 2089,
+     "form": "LWWWL"
+    },
+    {
+     "name": "Coco Gauff",
+     "country": "USA",
+     "rating": 2066,
+     "form": "WLWLW"
+    }
+   ]
   }
  ],
  "rankings": {
@@ -4444,8 +4570,8 @@
     "hard": 1934,
     "clay": 1842,
     "grass": 1850,
-    "trend": 5,
-    "age": 27.8,
+    "trend": 2,
+    "age": 27.9,
     "form": "WWWLWWWWLL",
     "last": "2026-11-04",
     "hist": [
@@ -4714,7 +4840,7 @@
     "hard": 1833,
     "clay": 1975,
     "grass": 1618,
-    "trend": 5,
+    "trend": 4,
     "age": 28.0,
     "form": "WLWLWWWWLL",
     "last": "2026-11-11",
@@ -5524,7 +5650,7 @@
     "hard": 1846,
     "clay": 1928,
     "grass": 1737,
-    "trend": 4,
+    "trend": -1,
     "age": 23.7,
     "form": "WWLLWWLLWW",
     "last": "2026-11-11",
@@ -5929,7 +6055,7 @@
     "hard": 1861,
     "clay": 1860,
     "grass": 1529,
-    "trend": -13,
+    "trend": -17,
     "age": 21.3,
     "form": "WWLWLWWLWL",
     "last": "2026-10-28",
@@ -6334,7 +6460,7 @@
     "hard": 1821,
     "clay": 1683,
     "grass": 1542,
-    "trend": 67,
+    "trend": 55,
     "age": 28.1,
     "form": "LWLLWWWWWL",
     "last": "2026-11-03",
@@ -6469,7 +6595,7 @@
     "hard": 1844,
     "clay": 1741,
     "grass": 1591,
-    "trend": -17,
+    "trend": -24,
     "age": 21.1,
     "form": "WWLLWLWLWL",
     "last": "2026-11-04",
@@ -7549,7 +7675,7 @@
     "hard": 1776,
     "clay": 1835,
     "grass": 1859,
-    "trend": 13,
+    "trend": 7,
     "age": 30.7,
     "form": "LWLWLLWLWW",
     "last": "2026-11-04",
@@ -8359,7 +8485,7 @@
     "hard": 1755,
     "clay": 1739,
     "grass": 1577,
-    "trend": 16,
+    "trend": 14,
     "age": 29.8,
     "form": "LWWLWLWWWL",
     "last": "2026-11-06",
@@ -8899,7 +9025,7 @@
     "hard": 1750,
     "clay": 1761,
     "grass": 1704,
-    "trend": -2,
+    "trend": 2,
     "age": 26.2,
     "form": "LWLWLWWWLL",
     "last": "2026-11-09",
@@ -10114,7 +10240,7 @@
     "hard": 1722,
     "clay": 1753,
     "grass": 1560,
-    "trend": -4,
+    "trend": 1,
     "age": 30.2,
     "form": "WLWWLLWWLL",
     "last": "2026-11-10",
@@ -11059,7 +11185,7 @@
     "hard": 1597,
     "clay": 1864,
     "grass": 1445,
-    "trend": -17,
+    "trend": -26,
     "age": 24.9,
     "form": "WWLWLLLWLL",
     "last": "2026-11-02",
@@ -12682,7 +12808,7 @@
     "clay": 1918,
     "grass": 1874,
     "trend": 0,
-    "age": 31.8,
+    "age": 31.9,
     "form": "LWLWWWLWWL",
     "last": "2026-09-05",
     "hist": [
@@ -13357,7 +13483,7 @@
     "clay": 1797,
     "grass": 1828,
     "trend": 0,
-    "age": 19.0,
+    "age": 19.1,
     "form": "WWWWWLWLWL",
     "last": "2026-10-23",
     "hist": [
@@ -14031,7 +14157,7 @@
     "hard": 1844,
     "clay": 1570,
     "grass": 1826,
-    "trend": 1,
+    "trend": 0,
     "age": 21.6,
     "form": "WLWWLWWWWL",
     "last": "2026-11-08",
@@ -14571,7 +14697,7 @@
     "hard": 1851,
     "clay": 1922,
     "grass": 1724,
-    "trend": -1,
+    "trend": -5,
     "age": 29.1,
     "form": "WWWLWLLWWL",
     "last": "2026-10-30",
@@ -14706,7 +14832,7 @@
     "hard": 1837,
     "clay": 1814,
     "grass": 1801,
-    "trend": -4,
+    "trend": -7,
     "age": 31.1,
     "form": "LWWWWLLLWL",
     "last": "2026-10-29",
@@ -18029,7 +18155,7 @@
     "hard": 1747,
     "clay": 1621,
     "grass": 1688,
-    "trend": -20,
+    "trend": 0,
     "age": 24.7,
     "form": "LWWWLWLWLL",
     "last": "2026-10-26",
@@ -18704,7 +18830,7 @@
     "hard": 1733,
     "clay": 1737,
     "grass": 1568,
-    "trend": -21,
+    "trend": -32,
     "age": 23.1,
     "form": "WWWWLWLLWL",
     "last": "2026-12-16",
@@ -19109,7 +19235,7 @@
     "hard": 1733,
     "clay": 1830,
     "grass": 1648,
-    "trend": -10,
+    "trend": 0,
     "age": 29.6,
     "form": "LLLWWLLWWL",
     "last": "2026-10-26",
@@ -20028,7 +20154,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-24T23:16+00:00",
+   "trained_at": "2026-12-25T06:04+00:00",
    "accuracy": 66.4,
    "brier": 0.2092
   },
