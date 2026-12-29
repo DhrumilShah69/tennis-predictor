@@ -415,13 +415,14 @@
     <div class="panel prose"><h2>How it works</h2>
       <p><b>Data.</b> ATP and WTA tour-level and Grand Slam singles results from ESPN: since 2014 for both tours (about 84,000 matches), daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
       <p><b>Ratings.</b> Each player has an Elo rating overall and per surface. Beating a stronger player, or winning by a big score, moves it more. New players move faster.</p>
-      <p><b>Training.</b> Each tour starts with 26 inputs. Training tests up to eight more, including results over 30, 60 and 90 days, long breaks, major events and prior tour rankings from Tennis-Data.co.uk. Historical ranks must predate the match and be at most 45 days old. The live standings table is separate from these training records.</p>
+      <p><b>Training.</b> Each tour starts with 26 inputs. Tests cover form over 30, 60 and 90 days, longer layoffs, results against expectations, Grand Slam performance and, when available, prior rankings and serve and return statistics. Missing comparisons contribute zero. Elo itself stays unchanged between matches.</p>
+      <p><b>Data timing.</b> The official tables come from ESPN and refresh daily. Rankings used for predictions must predate the match by 1 to 45 days. We save dated weekly snapshots for both tours. Historical ATP rankings and point statistics come from <a href="https://stats.tennismylife.org/tennis-match-database" target="_blank" rel="noopener">TennisMyLife</a>. Serve and return rates use a 180-day window after a 21-day delay to avoid including later rounds of the same tournament. Both players need at least 200 serve points and 200 return points.</p>
       <p><b>Selection.</b> A candidate must lower log loss in both validation years, improve average Brier score and maintain average accuracy. The final year is held out for reporting. The selected model retrains on all eligible matches, with older matches carrying less weight. A safety check can retain the previous model.</p>
       <p id="oddsStatus"></p>
-      <p><b>Honest ceiling.</b> Published studies get about 66% to 70% from this kind of data; betting markets get about 72%. Going higher needs serve and return stats or odds history.</p>
+      <p><b>Limitations.</b> Time away can reflect missing results, a break or an injury. The model has no verified medical information. Predictions for exhibitions use tour history and are excluded from the live scorecard.</p>
     </div>
   </section>
-  <footer><span class="lab">Data: ESPN results, Open-Meteo weather</span><span class="lab">For fun and analysis, not betting</span></footer>
+  <footer><span class="lab">ESPN · TennisMyLife · Open-Meteo</span><span class="lab">For fun and analysis, not betting</span></footer>
 </div>
 <div class="tip" id="tip" role="tooltip"></div>
 
@@ -653,7 +654,7 @@ function matchCard(m, idx, pos = 0) {
         <div class="legend"><span><i style="background:var(--a)"></i>${esc(m.a.name)}</span><span><i style="background:var(--b)"></i>${esc(m.b.name)}</span></div>
         <div class="elochart" data-idx="${idx}"></div></div>
       <div><h3>Head to head and numbers</h3><table><tr><th></th><th class="n">${esc(last(m.a.name))}</th><th class="n">${esc(last(m.b.name))}</th></tr>
-        ${row("Wins vs each other", m.h2h[0], m.h2h[1])}${row("Overall Elo", m.a.elo, m.b.elo)}
+        ${row("Wins vs each other", m.h2h[0], m.h2h[1])}${row(esc(m.tour)+" singles rank",tourPosition(m.tour,m.a.name),tourPosition(m.tour,m.b.name))}${row("Overall Elo", m.a.elo, m.b.elo)}
         ${row("Elo on " + m.surface.split(" ")[0], m.a.selo, m.b.selo)}${row("Matches in data", m.a.matches, m.b.matches)}
         ${row("Last 5 (newest right)", form(m.a.form), form(m.b.form))}</table></div>
     </div>` : ""}
@@ -702,6 +703,8 @@ const rec = ([w, l]) => w + l ? `${w}-${l} <span class="sub">(${Math.round(100 *
 function insights(p) {
   const men = p.tour === "ATP", out = [];
   const surf = ["hard", "clay", "grass"].filter(s => p.surf[s][0] + p.surf[s][1] >= 5).sort((a, b) => p.selo[b] - p.selo[a]);
+  const officialPos=tourPosition(p.tour,p.name);
+  if(officialPos!=='—') out.push(esc(p.tour)+' singles <b>'+officialPos+'</b> in the latest published table.');
   out.push(p.rank ? `Rated <b>#${p.rank}</b> of active ${men ? "men" : "women"} by this model (rating ${p.elo}, best in recent matches ${p.peak}).`
     : `Not in the ratings list (needs 15+ matches and a match in the last 6 months). Rating ${p.elo}.`);
   const f = p.form.slice(-10), fw = [...f].filter(x => x === "W").length;
@@ -776,6 +779,10 @@ $("q2").addEventListener("input", renderEvents);
 
 /* ---------- rankings ---------- */
 
+function tourPosition(tour,name){
+  const item=DATA.standings?.[tour]?.rows?.find(o=>normalized(o.name)===normalized(name));
+  return item?'#'+item.rank:'—';
+}
 const SURF = [['elo','Overall'],['hard','Hard'],['clay','Clay'],['grass','Grass']];
 const normalized = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
 state.mode = DATA.standings?.ATP?.rows?.length ? 'official':'elo';
@@ -784,18 +791,18 @@ function renderRankings() {
   const tour=state.rkTour, list=DATA.standings?.[tour]||{}, official=list.rows||[];
   const isTour=state.mode==='official', isForm=state.mode==='form', key=state.rkSurf, span=state.span;
   $('rkSurf').hidden=state.mode!=='elo'; $('rkSpan').hidden=!isForm;
-  const byName=new Map(official.map(o=>[normalized(o.name),o]));
+  const byName=new Map(official.map(o=>[o.id||normalized(o.name),o]));
   const pool=(DATA.rankings?.[tour]||[]).map((r,i)=>{
     const [w,n]=r.windows?.[span]||[0,0];
-    return {...r, power:i+1, official:byName.get(normalized(r.name)), w,n, rate:n?w/n:0};
+    return {...r, power:i+1, official:byName.get(r.id||normalized(r.name)), w,n, rate:n?w/n:0};
   });
-  const index=new Map(pool.map(r=>[normalized(r.name),r]));
-  const rows=isTour?official.map(o=>({...index.get(normalized(o.name)),name:o.name,official:o})):
+  const index=new Map(pool.map(r=>[r.id||normalized(r.name),r]));
+  const rows=isTour?official.map(o=>({...index.get(o.id||normalized(o.name)),name:o.name,official:o})):
     isForm?pool.filter(r=>r.n>=5).sort((a,b)=>b.rate-a.rate||b.n-a.n||b.elo-a.elo):pool.sort((a,b)=>b[key]-a[key]);
   const q=normalized($('q3').value);
   const shown=rows.map((r,i)=>[r,isTour?r.official.rank:i+1]).filter(([r])=>normalized(r.name+' '+(r.country||'')).includes(q));
   $('rkcount').textContent=shown.length+' players';
-  const source=list.checked?`${tour} singles via ESPN · checked ${esc(list.checked)}${list.checked<DATA.today?' · saved snapshot':''}`:'Tour standings unavailable';
+  const source=list.checked?`${tour} singles via ESPN${list.published?" · feed dated "+esc(list.published):""} · checked ${esc(list.checked)}${list.checked<DATA.today?' · saved snapshot':''}`:'Tour standings unavailable';
   $('rankIntro').innerHTML=isTour?`<b>${tour} singles</b> · Players earn points by advancing in tournaments. Compare their official position with the model’s Elo rank.`:isForm?`<b>Last ${span} days</b> · Win percentage across surfaces, minimum 5 matches. Ties favour more matches, then higher Elo.`:`<b>${esc(SURF.find(x=>x[0]===key)[1])} Elo</b> · Ratings change after each result. A 100-point lead gives about a 64% chance under basic Elo.`;
   $('rankSource').innerHTML=source+' · '+(tour==='ATP'?'<a href="https://www.atptour.com/en/rankings/singles" target="_blank" rel="noopener">ATP rankings ↗</a>':'<a href="https://www.wtatennis.com/rankings/singles" target="_blank" rel="noopener">WTA rankings ↗</a>');
   const labels=isTour?['Points','Elo rank','Elo','90 days']:isForm?['Win %','W–L',tour+' rank','Elo']:['Rating',tour+' rank','60d Δ','90 days'];
@@ -828,7 +835,7 @@ const compare=$('modelCompare');
 if (DATA.trials) {
   compare.innerHTML=Object.entries(DATA.trials).filter(([tour,t])=>t.test).map(([tour,t])=>{
     const row=(name,x)=>`<tr><td>${name}</td><td class="n">${x.accuracy.toFixed(2)}%</td><td class="n">${x.loss.toFixed(5)}</td><td class="n">${x.brier.toFixed(5)}</td></tr>`;
-    return `<div class="panel"><h2>${tour} · ${t.test.n.toLocaleString()} test matches</h2><div class="sub">${t.n.toLocaleString()} earlier matches across two validation years. ${t.ranked.toLocaleString()} had distinct recent rankings for both players.</div><div class="scroll"><table><thead><tr><th>Last 365 days</th><th class="n">Accuracy</th><th class="n">Log loss</th><th class="n">Brier</th></tr></thead><tbody>${row('Original',t.original)}${row('Selected',t.test)}</tbody></table></div><div class="sub" style="margin-top:12px">Selected on earlier results · <b>${esc(t.selected)}</b><br>Extra inputs in production · ${esc(t.active?.join(', ')||'None')}</div><details><summary>Validation results</summary>${Object.entries(t.folds).map(([name,f])=>`<div class="sub">${esc(name)} · ${f.map(v=>v[0].toFixed(5)).join(' / ')}</div>`).join('')}<div class="sub">Log loss for each year, oldest first. Lower is better.</div></details></div>`;
+    return `<div class="panel"><h2>${tour} · ${t.test.n.toLocaleString()} test matches</h2><div class="sub">${t.n.toLocaleString()} earlier matches across two validation years. ${t.ranked.toLocaleString()} had distinct prior rankings for both players. ${t.test_points!=null? 'Test coverage · '+t.test_ranked.toLocaleString()+' rank comparisons and '+t.test_points.toLocaleString()+' serve comparisons.':''}</div><div class="scroll"><table><thead><tr><th>Last 365 days</th><th class="n">Accuracy</th><th class="n">Log loss</th><th class="n">Brier</th></tr></thead><tbody>${row('Original',t.original)}${row('Selected',t.test)}</tbody></table></div><div class="sub" style="margin-top:12px">Selected on earlier results · <b>${esc(t.selected)}</b><br>Extra inputs in production · ${esc(t.active?.join(', ')||'None')}</div><details><summary>Validation results</summary>${Object.entries(t.folds).map(([name,f])=>`<div class="sub">${esc(name)} · ${f.map(v=>v[0].toFixed(5)).join(' / ')}</div>`).join('')}<div class="sub">Log loss for each year, oldest first. Lower is better.</div></details></div>`;
   }).join('');
 }
 seg($("wTour"), [["ATP", "Men's model"], ["WTA", "Women's model"]], "ATP", v => { state.wTour = v; drawAll(); });
@@ -862,7 +869,7 @@ function drawAll() {
       tipf: r => `<b>${esc(r.label)}</b><br>Won ${r.v}% (model said ${r.p}%)<br>${r.n.toLocaleString()} matches`});
   }
   const W = Array.isArray(DATA.weights) ? DATA.weights : (DATA.weights[state.wTour] || []);
-  if (vis("model")) hBars($("cWeights"), W.map(w => ({label: w.factor, v: w.weight})), {diverge: true,
+  if (vis("model")) hBars($("cWeights"), W.filter(w=>w.weight!==0).map(w => ({label: w.factor, v: w.weight})), {diverge: true,
     color: r => r.v >= 0 ? css("--a") : css("--b"), fmt: v => (v > 0 ? "+" : "") + v,
     tipf: r => `<b>${esc(r.label)}</b><br>${r.v >= 0 ? "Being ahead on this raises the win chance" : "Model leans against this (corrects overlap with a bigger factor)"}<br>Strength ${Math.abs(r.v)}`});
 }
