@@ -310,6 +310,18 @@
   }
   @media (max-width:400px) { .wrap { padding:0 14px; } .hs { display:none; } .tile .s { display:none; } .tile { flex-basis:40%; } .pct { font-size:28px; } .seg button { font-size:9.5px; letter-spacing:.06em; } }
   @media (hover:none) { tbody tr:hover { background:none; } .match:hover, .ev:hover { transform:none; } }
+
+  #rkSurf[hidden],#rkSpan[hidden]{display:none}
+  #rankIntro,#rankSource,.rkDetail,.rkStats{line-height:1.65;white-space:normal}
+  #rankIntro{margin:0 0 15px} #rankIntro b,.rkStats b{color:var(--ink)}
+  #rankSource{margin:16px 0 4px} #rankSource a,.idleNote{color:var(--accent)}
+  .idleNote{font:11px var(--mono);white-space:nowrap}
+  .rkStats{display:flex;gap:8px 24px;flex-wrap:wrap;margin:10px 0}
+  #rk .rkDetail{background:var(--card2);white-space:normal}
+  #rk tr[aria-expanded=true]{background:var(--card2)}
+  #modelCompare details{margin-top:12px;font-size:13px} #modelCompare summary{cursor:pointer;color:var(--accent)}
+  #modelCompare .scroll{margin:12px 0} #modelCompare>*{min-width:0}
+  @media(max-width:640px){#rk td,#rk th{padding:10px 5px;font-size:11px}#rk td:nth-child(2){white-space:normal}#rk .idleNote{display:block}#modelCompare td,#modelCompare th{padding:9px 4px;font-size:11px}}
 </style>
 </head>
 <body>
@@ -364,14 +376,16 @@
 
   <section data-panel="rankings" hidden>
     <div class="filters">
-      <div class="seg" id="rkTour"></div><div class="seg" id="rkSurf"></div>
+      <div class="seg" id="rkTour"></div><div class="seg" id="rkMode"></div><div class="seg" id="rkSurf" hidden></div><div class="seg" id="rkSpan" hidden></div>
       <input type="search" id="q3" placeholder="Search player or country"><span class="count" id="rkcount"></span>
     </div>
-    <div class="panel"><div class="scroll"><table id="rk"></table></div>
-      <div class="sub" style="margin-top:12px">Elo rating: every 100 points ahead ≈ 64% chance to win. Click a player for their rating over time. Active players only (played in the last 6 months, 15+ matches).</div></div>
+    <div class="panel"><div class="sub" id="rankIntro"></div><div class="scroll"><table id="rk"></table></div>
+      <div class="sub" id="rankSource"></div><div class="sub">Select a player for details. Elo and form cover the top 200 by overall Elo with at least 15 recorded matches and activity within 180 days. An em dash indicates missing data. Days off are measured from the latest recorded match.</div></div>
   </section>
 
   <section data-panel="accuracy" hidden>
+    <div class="panel"><h2>Model comparison</h2><div class="sub">The model chooses inputs on two earlier years, then tests them on the latest 365 days. Higher accuracy means more correct picks. Lower log loss and Brier scores mean better probability estimates. The live record below tracks picks made before play.</div></div>
+    <div class="grid2" id="modelCompare"></div>
     <div class="panel" id="live"><h2>Live track record: predictions locked before each match</h2>
       <div class="sub">Every prediction is saved before the match starts and marked right or wrong when the result comes in. This is the honest scorecard; the charts below replay past seasons.</div>
       <div id="liveBody"></div></div>
@@ -401,7 +415,8 @@
     <div class="panel prose"><h2>How it works</h2>
       <p><b>Data.</b> ATP and WTA tour-level and Grand Slam singles results from ESPN: since 2014 for both tours (about 84,000 matches), daily weather from Open-Meteo and player birth dates from ESPN. Refreshed every 6 hours.</p>
       <p><b>Ratings.</b> Each player has an Elo rating overall and per surface. Beating a stronger player, or winning by a big score, moves it more. New players move faster.</p>
-      <p><b>Model.</b> 26 factors per match feed a logistic regression, one for men and one for women (each trained on 2015 onward; a match two years older counts half, so the Federer and Nadal era weighs less). It was tested against gradient-boosted trees and a small neural network; neither beat it on unseen matches. Height, left-handedness, tournament level and rating uncertainty were tested and dropped.</p>
+      <p><b>Training.</b> Each tour starts with 26 inputs. Training tests up to eight more, including results over 30, 60 and 90 days, long breaks, major events and prior tour rankings from Tennis-Data.co.uk. Historical ranks must predate the match and be at most 45 days old. The live standings table is separate from these training records.</p>
+      <p><b>Selection.</b> A candidate must lower log loss in both validation years, improve average Brier score and maintain average accuracy. The final year is held out for reporting. The selected model retrains on all eligible matches, with older matches carrying less weight. A safety check can retain the previous model.</p>
       <p id="oddsStatus"></p>
       <p><b>Honest ceiling.</b> Published studies get about 66% to 70% from this kind of data; betting markets get about 72%. Going higher needs serve and return stats or odds history.</p>
     </div>
@@ -760,27 +775,62 @@ seg($("tourSeg2"), TOUR_OPTS, "ATP", v => { state.tour2 = v; renderEvents(); });
 $("q2").addEventListener("input", renderEvents);
 
 /* ---------- rankings ---------- */
-const SURF = [["elo", "Overall"], ["hard", "Hard"], ["clay", "Clay"], ["grass", "Grass"]];
+
+const SURF = [['elo','Overall'],['hard','Hard'],['clay','Clay'],['grass','Grass']];
+const normalized = s => String(s||'').normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]/g,'');
+state.mode = DATA.standings?.ATP?.rows?.length ? 'official':'elo';
+state.span = '90';
 function renderRankings() {
-  const q = $("q3").value.toLowerCase().trim(), key = state.rkSurf;
-  const rows = [...(DATA.rankings?.[state.rkTour] || [])].sort((a, b) => b[key] - a[key]);
-  const shown = rows.map((r, i) => [r, i + 1]).filter(([r]) => !q || (r.name + " " + r.country).toLowerCase().includes(q));
-  $("rkcount").textContent = `${shown.length} players`;
-  $("rk").innerHTML = `<thead><tr><th class="n">#</th><th>Player</th><th class="n hm">Age</th><th class="n">${esc(SURF.find(s => s[0] === key)[1])} rating</th><th class="n">60 days</th><th class="hs">Last 10</th><th class="hm">Trend</th><th class="n hm">Matches</th></tr></thead><tbody>` +
-    shown.map(([r, rank]) => `<tr class="rankrow" data-name="${esc(r.name)}" tabindex="0" aria-expanded="${state.rkOpen === r.name}"><td class="n">${rank}</td><td><b>${esc(r.name)}</b> <span class="sub">${esc(r.country)}${r.age ? '<span class="sm"> · ' + r.age + ' yrs</span>' : ""}</span></td>
-      <td class="n hm">${r.age ?? "-"}</td><td class="n"><b>${r[key]}</b></td>
-      <td class="n ${r.trend > 0 ? "up" : r.trend < 0 ? "down" : ""}">${r.trend > 0 ? "▲ +" + r.trend : r.trend < 0 ? "▼ " + r.trend : "no matches"}</td>
-      <td class="hs">${form(r.form)}</td><td class="hm">${spark(r.hist)}</td><td class="n hm">${r.matches}</td></tr>` +
-      (state.rkOpen === r.name ? `<tr><td colspan="8" style="background:var(--card2)"><div class="sub">${esc(r.name)}: overall rating over the last ${r.hist.length} matches · last played ${esc(shortDay(r.last))}</div><div class="rkchart"></div></td></tr>` : "")).join("") + "</tbody>";
-  $("rk").querySelectorAll(".rankrow").forEach(tr => { const t = () => { state.rkOpen = state.rkOpen === tr.dataset.name ? null : tr.dataset.name; renderRankings(); };
-    tr.onclick = t; tr.onkeydown = e => { if (e.key === "Enter") t(); }; });
-  const box = $("rk").querySelector(".rkchart");
-  if (box) { const r = rows.find(x => x.name === state.rkOpen);
-    lineChart(box, [{name: r.name, color: css("--a"), pts: r.hist.map(h => h[1])}], {h: 190, yFmt: v => Math.round(v), xFmt: i => shortDay(r.hist[i][0])}); }
+  const tour=state.rkTour, list=DATA.standings?.[tour]||{}, official=list.rows||[];
+  const isTour=state.mode==='official', isForm=state.mode==='form', key=state.rkSurf, span=state.span;
+  $('rkSurf').hidden=state.mode!=='elo'; $('rkSpan').hidden=!isForm;
+  const byName=new Map(official.map(o=>[normalized(o.name),o]));
+  const pool=(DATA.rankings?.[tour]||[]).map((r,i)=>{
+    const [w,n]=r.windows?.[span]||[0,0];
+    return {...r, power:i+1, official:byName.get(normalized(r.name)), w,n, rate:n?w/n:0};
+  });
+  const index=new Map(pool.map(r=>[normalized(r.name),r]));
+  const rows=isTour?official.map(o=>({...index.get(normalized(o.name)),name:o.name,official:o})):
+    isForm?pool.filter(r=>r.n>=5).sort((a,b)=>b.rate-a.rate||b.n-a.n||b.elo-a.elo):pool.sort((a,b)=>b[key]-a[key]);
+  const q=normalized($('q3').value);
+  const shown=rows.map((r,i)=>[r,isTour?r.official.rank:i+1]).filter(([r])=>normalized(r.name+' '+(r.country||'')).includes(q));
+  $('rkcount').textContent=shown.length+' players';
+  const source=list.checked?`${tour} singles via ESPN · checked ${esc(list.checked)}${list.checked<DATA.today?' · saved snapshot':''}`:'Tour standings unavailable';
+  $('rankIntro').innerHTML=isTour?`<b>${tour} singles</b> · Players earn points by advancing in tournaments. Compare their official position with the model’s Elo rank.`:isForm?`<b>Last ${span} days</b> · Win percentage across surfaces, minimum 5 matches. Ties favour more matches, then higher Elo.`:`<b>${esc(SURF.find(x=>x[0]===key)[1])} Elo</b> · Ratings change after each result. A 100-point lead gives about a 64% chance under basic Elo.`;
+  $('rankSource').innerHTML=source+' · '+(tour==='ATP'?'<a href="https://www.atptour.com/en/rankings/singles" target="_blank" rel="noopener">ATP rankings ↗</a>':'<a href="https://www.wtatennis.com/rankings/singles" target="_blank" rel="noopener">WTA rankings ↗</a>');
+  const labels=isTour?['Points','Elo rank','Elo','90 days']:isForm?['Win %','W–L',tour+' rank','Elo']:['Rating',tour+' rank','60d Δ','90 days'];
+  const head=labels.map((label,i)=>`<th class="n ${i>1?'hm':''}">${label}</th>`).join('');
+  $('rk').innerHTML=`<thead><tr><th class="n">#</th><th>Player</th>${head}<th class="hm">Last 10</th><th class="n hm">Days off</th></tr></thead><tbody>`+
+    shown.map(([r,rank])=>{
+      const active=state.rkOpen===r.name, pos=r.official?'#'+r.official.rank:'—', idle=r.idle>=60;
+      const record=d=>{const [w,n]=r.windows?.[d]||[0,0];return n?w+'–'+(n-w):'—'};
+      const delta=r.idle>=60?'—':r.trend>0?'+'+r.trend:r.trend??'—';
+      const cells=isTour?[r.official.points.toLocaleString('en-US'),r.power?'#'+r.power:'—',r.elo??'—',record(90)]:isForm?[(100*r.rate).toFixed(1)+'%',record(span),pos,r.elo]:[r[key],pos,delta,record(90)];
+      return `<tr class="rankrow" data-name="${esc(r.name)}" tabindex="0" aria-expanded="${active}"><td class="n">${rank}</td><td><b>${esc(r.name)}</b> <span class="sub hm">${esc(r.country)}</span>${idle?` <span class="idleNote">${r.idle}d idle</span>`:''}</td>`+
+        cells.map((v,i)=>`<td class="n ${i>1?'hm':''}">${i===0?'<b>'+v+'</b>':v}</td>`).join('')+
+        `<td class="hm">${r.form?form(r.form):'—'}</td><td class="n hm">${r.idle??'—'}</td></tr>`+
+        (active?`<tr><td colspan="8" class="rkDetail"><div class="sub">${tour} ${pos} · ${r.official?r.official.points.toLocaleString('en-US')+' points':'No points on file'} · ${r.power?'Elo #'+r.power+' ('+r.elo+')':'Outside the displayed Elo pool'}</div>`+
+        (r.hist?.length?`<div class="rkStats">${[30,60,90].map(d=>`<span>${d} days <b>${record(d)}</b></span>`).join('')}<span>Last played <b>${esc(r.last)}</b></span></div><div class="sub">Overall Elo over ${r.hist.length} matches${idle?' · No recent matches. This rating may be stale.':''}</div><div class="rkchart"></div>`:'')+'</td></tr>':'');
+    }).join('')+'</tbody>';
+  if(!shown.length) $('rk').innerHTML='<tbody><tr><td style="padding:24px">'+(!rows.length&&isTour?'No verified standings available. Try Elo or use the tour link below.':!rows.length&&isForm?'No players have five matches in this window. Try a longer period.':'No matching players. Try a different name.')+'</td></tr></tbody>';
+  $('rk').querySelectorAll('.rankrow').forEach(tr=>{const toggle=()=>{state.rkOpen=state.rkOpen===tr.dataset.name?null:tr.dataset.name;renderRankings()};tr.onclick=toggle;tr.onkeydown=e=>{if(e.key==='Enter')toggle()}});
+  const box=$('rk').querySelector('.rkchart');
+  if(box){const r=rows.find(x=>x.name===state.rkOpen);lineChart(box,[{name:r.name,color:css('--a'),pts:r.hist.map(h=>h[1])}],{h:190,yFmt:v=>Math.round(v),xFmt:i=>shortDay(r.hist[i][0])})}
 }
-seg($("rkTour"), [["ATP", "ATP"], ["WTA", "WTA"]], "ATP", v => { state.rkTour = v; state.rkOpen = null; renderRankings(); });
-seg($("rkSurf"), SURF, "elo", v => { state.rkSurf = v; renderRankings(); });
-$("q3").addEventListener("input", renderRankings);
+function setRank(k,v){state[k]=v;state.rkOpen=null;$('rk').parentElement.scrollTop=0;renderRankings()}
+seg($('rkTour'),[['ATP','ATP'],['WTA','WTA']],'ATP',v=>setRank('rkTour',v));
+seg($('rkMode'),[['official','Official'],['elo','Elo'],['form','Form']],state.mode,v=>setRank('mode',v));
+seg($('rkSpan'),[['30','30 days'],['60','60 days'],['90','90 days']],'90',v=>setRank('span',v));
+seg($('rkSurf'),SURF,'elo',v=>setRank('rkSurf',v));
+$('q3').addEventListener('input',renderRankings);
+
+const compare=$('modelCompare');
+if (DATA.trials) {
+  compare.innerHTML=Object.entries(DATA.trials).filter(([tour,t])=>t.test).map(([tour,t])=>{
+    const row=(name,x)=>`<tr><td>${name}</td><td class="n">${x.accuracy.toFixed(2)}%</td><td class="n">${x.loss.toFixed(5)}</td><td class="n">${x.brier.toFixed(5)}</td></tr>`;
+    return `<div class="panel"><h2>${tour} · ${t.test.n.toLocaleString()} test matches</h2><div class="sub">${t.n.toLocaleString()} earlier matches across two validation years. ${t.ranked.toLocaleString()} had distinct recent rankings for both players.</div><div class="scroll"><table><thead><tr><th>Last 365 days</th><th class="n">Accuracy</th><th class="n">Log loss</th><th class="n">Brier</th></tr></thead><tbody>${row('Original',t.original)}${row('Selected',t.test)}</tbody></table></div><div class="sub" style="margin-top:12px">Selected on earlier results · <b>${esc(t.selected)}</b><br>Extra inputs in production · ${esc(t.active?.join(', ')||'None')}</div><details><summary>Validation results</summary>${Object.entries(t.folds).map(([name,f])=>`<div class="sub">${esc(name)} · ${f.map(v=>v[0].toFixed(5)).join(' / ')}</div>`).join('')}<div class="sub">Log loss for each year, oldest first. Lower is better.</div></details></div>`;
+  }).join('');
+}
 seg($("wTour"), [["ATP", "Men's model"], ["WTA", "Women's model"]], "ATP", v => { state.wTour = v; drawAll(); });
 
 /* ---------- accuracy ---------- */
@@ -858,7 +908,7 @@ const mk = DATA.matches.filter(m => m.market_a != null);
 if (mk.length) document.querySelector("#tiles .tile:last-child .s").textContent += ` · ${mk.length} with bookmaker odds`;
 
 /* ---------- tabs, deep-linkable (#rankings etc.) ---------- */
-const TITLES = {matches: "Upcoming matches", events: "Tournaments coming up", rankings: "Player ratings", accuracy: "How accurate is it?", model: "How the model decides"};
+const TITLES = {matches: "Upcoming matches", events: "Tournaments coming up", rankings: "Rankings & form", accuracy: "How accurate is it?", model: "How the model decides"};
 function show(tab) {
   if (!TITLES[tab]) tab = DATA.matches.length ? "matches" : "events";
   document.querySelectorAll("[data-panel]").forEach(s => s.hidden = s.dataset.panel !== tab);
