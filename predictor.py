@@ -27,6 +27,7 @@ ESPN = "https://site.api.espn.com/apis/site/v2/sports/tennis/{tour}/scoreboard?d
 # ---------------------------------------------------------------- tournaments
 # ESPN gives no surface, so map by name keyword. First match wins. Anything unknown = outdoor hard.
 SURFACES = [  # (keyword, surface, indoor, tour or None)
+    ("six kings", "hard", True, "atp"),
     ("porsche", "clay", True, None), ("stuttgart", "grass", False, "atp"), ("boss open", "grass", False, None),
     ("roland", "clay", False, None), ("french open", "clay", False, None), ("monte", "clay", False, None),
     ("madrid", "clay", False, None), ("internazionali", "clay", False, None), ("italian", "clay", False, None),
@@ -618,9 +619,47 @@ def confidence(p, n_a, n_b):
 
 
 # ---------------------------------------------------------------- main
+# Verified draw and UTC starts from Netflix Tudum, Dec 29, 2026:
+# https://www.netflix.com/tudum/articles/six-kings-slam-tennis-riyadh-season-2026
+KINGS = "Six Kings Slam (exhibition)"
+KINGS_DRAW = (
+    ("2026-12-30T16:30Z", "Third place", "Carlos Alcaraz", "Alexander Zverev"),
+    ("2026-12-30T18:00Z", "Final", "Novak Djokovic", "Lorenzo Musetti"),
+)
+
+
+def add_kings(events, upcoming, seen, now):
+    if not date(2026, 12, 29) <= now.date() <= date(2026, 12, 30):
+        return
+    players = {}
+    for (tour, pid), (name, country, last) in sorted(seen.items(), key=lambda item: item[1][2]):
+        if tour == "atp":
+            players[tuple(name_key(name))] = dict(id=pid, name=name, country=country)
+    entrants = set()
+    for start, rnd, a, b in KINGS_DRAW:
+        if datetime.fromisoformat(start.replace("Z", "+00:00")) <= now:
+            continue
+        pair = [players.get(tuple(name_key(n))) for n in (a, b)]
+        if not all(pair):
+            print("Missing Six Kings player history:", a, b)
+            continue
+        entrants.update(x["id"] for x in pair)
+        upcoming.append(dict(id="six-kings-2026-" + start[11:13], tour="atp", date=start,
+                             event=KINGS, event_id="six-kings-2026", round=rnd, surface="hard",
+                             indoor=True, slam=False, best_of=3, city="Riyadh", country="Saudi Arabia",
+                             court="The Venue", p=pair))
+    if entrants:
+        events.append(("atp", dict(name=KINGS, date="2026-12-27", endDate="2026-12-30",
+                                   entrants=entrants, venue={"displayName": "Riyadh, Saudi Arabia"})))
+        upcoming.sort(key=lambda m: m["date"])
+
+
 def build(today):
     print("1/5 fetching ESPN results + schedule ...")
-    events = fetch_events(today)
+    # Keep exhibitions out of tour training and avoid duplicating the supplemental draw.
+    events = [(t, e) for t, e in fetch_events(today)
+              if not ((e.get("date") or "").startswith("2026") and
+                      any(k in e["name"].lower() for k in ("six kings", "6 kings")))]
     done, upcoming = parse_matches(events)
     old, _ = parse_matches(load_old())
     ids = {(m["tour"], m["id"]) for m in done}
@@ -740,6 +779,7 @@ def build(today):
 
     print("5/5 predicting upcoming ...")
     preds = []
+    add_kings(events, upcoming, seen, datetime.now(timezone.utc))
     for m in upcoming:
         when, w = when_of(m), wx_of(m, wx)
         a, b = m["p"][0]["id"], m["p"][1]["id"]
@@ -769,7 +809,7 @@ def build(today):
     log_odds(odds, preds)
     odds_status["matched"] = sum(1 for p in preds if "market_a" in p)
     print("    odds:", odds_status)
-    led, graded = update_ledger(preds, done, model_status["trained_at"])
+    led, graded = update_ledger([p for p in preds if p["event"] != KINGS], done, model_status["trained_at"])
     learning = {**review(led), "model": model_status, "graded_now": graded}
     print(f"    ledger: {learning['graded']} graded ({graded} new), {learning['waiting']} waiting")
     for p in preds:
@@ -993,6 +1033,8 @@ def upcoming_events(events, eng, seen, preds, today, bios):
             return P.elo + (P.selo[surface] - P.elo) * min(1.0, P.sn[surface] / 15)
 
         def eligible(t, pid):  # Next Gen Finals = 20 and under that season
+            if "entrants" in ev:
+                return pid in ev["entrants"]
             if "next gen" not in ev["name"].lower():
                 return True
             dob = (bios.get((t, pid)) or {}).get("dob") or ""
