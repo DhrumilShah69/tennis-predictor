@@ -680,43 +680,27 @@ def add_kings(events, upcoming, seen, now):
 
 
 def tour_table(tour, today):
-    """Use published weekly standings, with a last-known-good snapshot."""
-    import re
+    """ESPN singles feed. Preserve the last validated snapshot if the feed is unavailable."""
     path = os.path.join(CACHE, 'athletes', tour + '_standings.json')
     old = load_json(path, {})
     if old.get('checked') == today.isoformat():
         return old
-    url = 'https://en.tennistemple.com/rankings/' + tour
-    def clean(cell):
-        return ' '.join(html.unescape(re.sub('<[^>]+>', ' ', cell)).split())
+    url = 'https://site.api.espn.com/apis/site/v2/sports/tennis/' + tour + '/rankings'
     try:
-        with urlopen(url, timeout=15) as res:
-            body = res.read(4000000).decode('utf8', 'replace')
-        rows = []
-        for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', body, re.I|re.S):
-            cells = [clean(c) for c in re.findall(r'<t[dh]\b[^>]*>(.*?)</t[dh]>', tr, re.I|re.S)]
-            name = next((v for v in cells if ',' in v and any(x.isalpha() for x in v)), '')
-            if not name:
-                continue
-            i = cells.index(name)
-            numbers = [v.replace(' ','').replace(',','') for v in cells[i+1:] if v.replace(' ','').replace(',','').isdigit()]
-            pos = re.match(r'^(\d+)', ' '.join(cells[:i]).strip())
-            if not pos or not numbers:
-                continue
-            n = int(pos[1])
-            if n == 1 and rows:
-                break
-            last,first = name.split(',',1)
-            rows.append(dict(rank=n, name=(first.strip()+' '+last.strip()), points=int(numbers[-1])))
-        if len(rows)<40 or rows[0]['rank']!=1 or len({x['name'] for x in rows})!=len(rows) or any(a['points'] < b['points'] or a['rank']>b['rank'] for a,b in zip(rows,rows[1:])):
+        payload = get_json(url) or {}
+        group = next(g for g in payload['rankings'] if g['name'].lower() == tour)
+        rows = [dict(rank=int(r['current']),name=r['athlete']['displayName'],
+                     id=str(r['athlete']['id']),points=int(r['points'])) for r in group['ranks']]
+        stamp = (group.get('update') or '')[:10]
+        if old.get('published','') > stamp or len(rows)<40 or rows[0]['rank']!=1 or len({x['id'] for x in rows})!=len(rows) or any(a['points'] < b['points'] or a['rank']>b['rank'] for a,b in zip(rows,rows[1:])):
             raise ValueError(f'Unverified {tour} table: {len(rows)} rows {rows[:2]}')
-        obj = dict(checked=today.isoformat(), source=url, rows=rows)
+        obj = dict(checked=today.isoformat(), published=stamp, source=url, rows=rows)
         os.makedirs(os.path.dirname(path), exist_ok=True)
         save_json(path, obj)
         print('Standings', tour, len(rows), rows[:2], flush=True)
         return obj
     except Exception as exc:
-        print('Standings unavailable', tour, exc, flush=True)
+        print('Standings unavailable', tour, repr(exc), flush=True)
         return old
 
 
@@ -731,13 +715,26 @@ def rank_history(today, standings):
     history = defaultdict(set)
     service = defaultdict(list)
     for year in range(today.year-5, today.year+1):
-        url = f'https://raw.githubusercontent.com/Tennismylife/TML-Database/master/{year}.csv'
+        # The GitHub archive stops early in 2026. Prefer the maintained season files.
+        urls = [f'https://raw.githubusercontent.com/Tennismylife/TML-Database/master/{year}.csv']
+        if year >= 2026:
+            urls.insert(0, f'https://stats.tennismylife.org/data/{year}.csv')
         try:
-            with urlopen(url, timeout=12) as res:
-                data = res.read(5000000).decode('utf-8-sig')
+            data = ''
+            for url in urls:
+                try:
+                    with urlopen(url, timeout=15) as res:
+                        data = res.read(5000000).decode('utf-8-sig')
+                    if 'winner_name' in data[:1000] and 'w_svpt' in data[:1000]:
+                        break
+                    data = ''
+                except Exception as err:
+                    print('Archive source unavailable', year, err, flush=True)
+            if not data:
+                continue
             dates = set()
             for row in csv.DictReader(io.StringIO(data)):
-                day = row.get('tourney_date','')
+                day = (row.get('tourney_date') or '').replace('-', '')
                 if len(day)!=8 or not day.isdigit():
                     continue
                 try:
@@ -773,7 +770,7 @@ def rank_history(today, standings):
                     opp,opp_total = stat[1-j]
                     if player:
                         service[player].append((available.toordinal(),won,total,opp_total-opp,opp_total))
-            print('ATP rank dates',year,len(dates),flush=True)
+            print('ATP rank dates',year,len(dates),max(dates,default='none'),flush=True)
         except Exception as exc:
             print('Rank history unavailable',year,exc,flush=True)
     path = os.path.join(CACHE,'athletes','observed_ranks.json')
@@ -961,7 +958,9 @@ def build(today):
                 return dict(n=len(z), accuracy=round(float(np.mean((z>0.5)==actual))*100,3),
                             brier=round(float(np.mean((z-actual)**2)),6),
                             loss=round(float(-np.log(np.clip(np.where(actual,z,1-z),1e-12,1)).mean()),6))
-            trials[t.upper()].update(original=report(original), test=report(p[sel]))
+            trials[t.upper()].update(original=report(original), test=report(p[sel]),
+                test_ranked=int(np.count_nonzero(X[te][sel,-1])),
+                test_points=int(np.count_nonzero(X[te][sel,BASE+7])))
     elo_only = 1 / (1 + 10 ** (-X[te][:, 0] / 4))
     yt = y[te]
 
@@ -1217,7 +1216,7 @@ def player_rankings(eng, seen, bios, today, top=200):
             for span in (30,60,90):
                 games = [win for d,win,_ in P.results if 0 <= (today-d.date()).days < span]
                 windows[str(span)] = [sum(games), len(games)]
-            rows.append({"windows": windows, "idle": (today-date.fromisoformat(last[:10])).days,
+            rows.append({"id": str(pid), "windows": windows, "idle": (today-date.fromisoformat(last[:10])).days,
                          "name": name, "country": country, "elo": round(P.elo), "matches": P.n,
                          "hard": round(P.selo["hard"]), "clay": round(P.selo["clay"]), "grass": round(P.selo["grass"]),
                          "trend": round(P.elo - old[-1]) if old else 0,
