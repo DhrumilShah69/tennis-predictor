@@ -1,0 +1,907 @@
+{
+ "checked": "2026-12-29",
+ "published": "2026-12-24",
+ "source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/rankings",
+ "rows": [
+  {
+   "rank": 1,
+   "name": "Elena Rybakina",
+   "id": "3126",
+   "points": 8099
+  },
+  {
+   "rank": 2,
+   "name": "Mirra Andreeva",
+   "id": "9820",
+   "points": 7806
+  },
+  {
+   "rank": 3,
+   "name": "Aryna Sabalenka",
+   "id": "3038",
+   "points": 6685
+  },
+  {
+   "rank": 4,
+   "name": "Coco Gauff",
+   "id": "3626",
+   "points": 6163
+  },
+  {
+   "rank": 5,
+   "name": "Jessica Pegula",
+   "id": "2113",
+   "points": 6160
+  },
+  {
+   "rank": 6,
+   "name": "Elina Svitolina",
+   "id": "1797",
+   "points": 5921
+  },
+  {
+   "rank": 7,
+   "name": "Linda Noskova",
+   "id": "6970",
+   "points": 4743
+  },
+  {
+   "rank": 8,
+   "name": "Karolina Muchova",
+   "id": "3039",
+   "points": 4665
+  },
+  {
+   "rank": 9,
+   "name": "Iga Swiatek",
+   "id": "3730",
+   "points": 4188
+  },
+  {
+   "rank": 10,
+   "name": "Marta Kostyuk",
+   "id": "3382",
+   "points": 3910
+  },
+  {
+   "rank": 11,
+   "name": "Diana Shnaider",
+   "id": "8017",
+   "points": 3238
+  },
+  {
+   "rank": 12,
+   "name": "Maja Chwalinska",
+   "id": "3417",
+   "points": 2987
+  },
+  {
+   "rank": 13,
+   "name": "Iva Jovic",
+   "id": "14311",
+   "points": 2941
+  },
+  {
+   "rank": 14,
+   "name": "Elise Mertens",
+   "id": "2221",
+   "points": 2540
+  },
+  {
+   "rank": 15,
+   "name": "Alexandra Eala",
+   "id": "7759",
+   "points": 2392
+  },
+  {
+   "rank": 16,
+   "name": "Sorana Cirstea",
+   "id": "1774",
+   "points": 2386
+  },
+  {
+   "rank": 17,
+   "name": "Naomi Osaka",
+   "id": "2789",
+   "points": 2315
+  },
+  {
+   "rank": 18,
+   "name": "Leylah Fernandez",
+   "id": "3641",
+   "points": 2201
+  },
+  {
+   "rank": 19,
+   "name": "Madison Keys",
+   "id": "1556",
+   "points": 2175
+  },
+  {
+   "rank": 20,
+   "name": "Belinda Bencic",
+   "id": "2183",
+   "points": 2168
+  },
+  {
+   "rank": 21,
+   "name": "Victoria Mboko",
+   "id": "11219",
+   "points": 2143
+  },
+  {
+   "rank": 22,
+   "name": "Zheng Qinwen",
+   "id": "6048",
+   "points": 2017
+  },
+  {
+   "rank": 23,
+   "name": "Amanda Anisimova",
+   "id": "3221",
+   "points": 1963
+  },
+  {
+   "rank": 24,
+   "name": "Marie Bouzkova",
+   "id": "2392",
+   "points": 1959
+  },
+  {
+   "rank": 25,
+   "name": "Jelena Ostapenko",
+   "id": "2195",
+   "points": 1916
+  },
+  {
+   "rank": 26,
+   "name": "Anna Kalinskaya",
+   "id": "2977",
+   "points": 1913
+  },
+  {
+   "rank": 27,
+   "name": "Emma Navarro",
+   "id": "3785",
+   "points": 1819
+  },
+  {
+   "rank": 28,
+   "name": "Anastasia Potapova",
+   "id": "2971",
+   "points": 1814
+  },
+  {
+   "rank": 29,
+   "name": "Maria Sakkari",
+   "id": "3018",
+   "points": 1779
+  },
+  {
+   "rank": 30,
+   "name": "Nikola Bartunkova",
+   "id": "7804",
+   "points": 1711
+  },
+  {
+   "rank": 31,
+   "name": "Ekaterina Alexandrova",
+   "id": "3182",
+   "points": 1706
+  },
+  {
+   "rank": 32,
+   "name": "Ann Li",
+   "id": "3380",
+   "points": 1681
+  },
+  {
+   "rank": 33,
+   "name": "Sara Bejlek",
+   "id": "7819",
+   "points": 1614
+  },
+  {
+   "rank": 34,
+   "name": "Diane Parry",
+   "id": "3332",
+   "points": 1521
+  },
+  {
+   "rank": 35,
+   "name": "Jasmine Paolini",
+   "id": "2615",
+   "points": 1512
+  },
+  {
+   "rank": 36,
+   "name": "Peyton Stearns",
+   "id": "5848",
+   "points": 1316
+  },
+  {
+   "rank": 37,
+   "name": "Talia Gibson",
+   "id": "6708",
+   "points": 1292
+  },
+  {
+   "rank": 38,
+   "name": "Wang Xinyu",
+   "id": "3387",
+   "points": 1288
+  },
+  {
+   "rank": 39,
+   "name": "Donna Vekic",
+   "id": "2040",
+   "points": 1281
+  },
+  {
+   "rank": 40,
+   "name": "Liudmila Samsonova",
+   "id": "3840",
+   "points": 1234
+  },
+  {
+   "rank": 41,
+   "name": "Ashlyn Krueger",
+   "id": "6724",
+   "points": 1233
+  },
+  {
+   "rank": 42,
+   "name": "Daria Snigur",
+   "id": "5941",
+   "points": 1207
+  },
+  {
+   "rank": 43,
+   "name": "Magda Linette",
+   "id": "1649",
+   "points": 1176
+  },
+  {
+   "rank": 44,
+   "name": "Hailey Baptiste",
+   "id": "3913",
+   "points": 1153
+  },
+  {
+   "rank": 45,
+   "name": "Katerina Siniakova",
+   "id": "2248",
+   "points": 1143
+  },
+  {
+   "rank": 46,
+   "name": "Kimberly Birrell",
+   "id": "2588",
+   "points": 1137
+  },
+  {
+   "rank": 47,
+   "name": "Cristina Bucsa",
+   "id": "3157",
+   "points": 1137
+  },
+  {
+   "rank": 48,
+   "name": "Barbora Krejcikova",
+   "id": "2042",
+   "points": 1133
+  },
+  {
+   "rank": 49,
+   "name": "Katie Boulter",
+   "id": "2054",
+   "points": 1125
+  },
+  {
+   "rank": 50,
+   "name": "Magdalena Frech",
+   "id": "2672",
+   "points": 1110
+  },
+  {
+   "rank": 51,
+   "name": "Sonay Kartal",
+   "id": "7209",
+   "points": 1109
+  },
+  {
+   "rank": 52,
+   "name": "Karolina Pliskova",
+   "id": "740",
+   "points": 1105
+  },
+  {
+   "rank": 53,
+   "name": "Lilli Tagger",
+   "id": "10830",
+   "points": 1091
+  },
+  {
+   "rank": 54,
+   "name": "Yuliia Starodubtseva",
+   "id": "13478",
+   "points": 1090
+  },
+  {
+   "rank": 55,
+   "name": "Paula Badosa",
+   "id": "2731",
+   "points": 1076
+  },
+  {
+   "rank": 56,
+   "name": "Clara Tauson",
+   "id": "3792",
+   "points": 1074
+  },
+  {
+   "rank": 57,
+   "name": "Alycia Parks",
+   "id": "5309",
+   "points": 1064
+  },
+  {
+   "rank": 58,
+   "name": "Kamilla Rakhimova",
+   "id": "3908",
+   "points": 1059
+  },
+  {
+   "rank": 59,
+   "name": "Janice Tjen",
+   "id": "6368",
+   "points": 1033
+  },
+  {
+   "rank": 60,
+   "name": "Zeynep Sonmez",
+   "id": "5604",
+   "points": 1011
+  },
+  {
+   "rank": 61,
+   "name": "Yulia Putintseva",
+   "id": "1802",
+   "points": 1000
+  },
+  {
+   "rank": 62,
+   "name": "Lanlana Tararudee",
+   "id": "6953",
+   "points": 1000
+  },
+  {
+   "rank": 63,
+   "name": "Catherine McNally",
+   "id": "3223",
+   "points": 999
+  },
+  {
+   "rank": 64,
+   "name": "Tatjana Maria",
+   "id": "2346",
+   "points": 996
+  },
+  {
+   "rank": 65,
+   "name": "Anhelina Kalinina",
+   "id": "2411",
+   "points": 992
+  },
+  {
+   "rank": 66,
+   "name": "Claire Liu",
+   "id": "2980",
+   "points": 972
+  },
+  {
+   "rank": 67,
+   "name": "Elena-Gabriela Ruse",
+   "id": "2748",
+   "points": 968
+  },
+  {
+   "rank": 68,
+   "name": "Camila Osorio",
+   "id": "3404",
+   "points": 953
+  },
+  {
+   "rank": 69,
+   "name": "Maria Timofeeva",
+   "id": "10501",
+   "points": 938
+  },
+  {
+   "rank": 70,
+   "name": "Kaitlin Quevedo",
+   "id": "14460",
+   "points": 937
+  },
+  {
+   "rank": 71,
+   "name": "Elisabetta Cocciaretto",
+   "id": "3831",
+   "points": 931
+  },
+  {
+   "rank": 72,
+   "name": "Tamara Korpatsch",
+   "id": "3040",
+   "points": 930
+  },
+  {
+   "rank": 73,
+   "name": "Daria Kasatkina",
+   "id": "2191",
+   "points": 928
+  },
+  {
+   "rank": 74,
+   "name": "Anna Bondar",
+   "id": "2734",
+   "points": 913
+  },
+  {
+   "rank": 75,
+   "name": "Mayar Sherif",
+   "id": "2179",
+   "points": 911
+  },
+  {
+   "rank": 76,
+   "name": "Bianca Andreescu",
+   "id": "2979",
+   "points": 900
+  },
+  {
+   "rank": 77,
+   "name": "Alina Korneeva",
+   "id": "9169",
+   "points": 895
+  },
+  {
+   "rank": 78,
+   "name": "Oleksandra Oliynykova",
+   "id": "5705",
+   "points": 886
+  },
+  {
+   "rank": 79,
+   "name": "Mananchaya Sawangkaew",
+   "id": "5613",
+   "points": 886
+  },
+  {
+   "rank": 80,
+   "name": "Katie Volynets",
+   "id": "3746",
+   "points": 874
+  },
+  {
+   "rank": 81,
+   "name": "Jaqueline Cristian",
+   "id": "2737",
+   "points": 869
+  },
+  {
+   "rank": 82,
+   "name": "Wang Xiyu",
+   "id": "3155",
+   "points": 868
+  },
+  {
+   "rank": 83,
+   "name": "Alina Charaeva",
+   "id": "6570",
+   "points": 859
+  },
+  {
+   "rank": 84,
+   "name": "Antonia Ruzic",
+   "id": "6816",
+   "points": 855
+  },
+  {
+   "rank": 85,
+   "name": "Tereza Valentova",
+   "id": "8419",
+   "points": 853
+  },
+  {
+   "rank": 86,
+   "name": "Harriet Dart",
+   "id": "2200",
+   "points": 853
+  },
+  {
+   "rank": 87,
+   "name": "Polina Kudermetova",
+   "id": "6413",
+   "points": 852
+  },
+  {
+   "rank": 88,
+   "name": "Aliaksandra Sasnovich",
+   "id": "1809",
+   "points": 839
+  },
+  {
+   "rank": 89,
+   "name": "Maya Joint",
+   "id": "14146",
+   "points": 832
+  },
+  {
+   "rank": 90,
+   "name": "Taylor Townsend",
+   "id": "2114",
+   "points": 831
+  },
+  {
+   "rank": 91,
+   "name": "Viktorija Golubic",
+   "id": "2458",
+   "points": 831
+  },
+  {
+   "rank": 92,
+   "name": "Zhang Shuai",
+   "id": "707",
+   "points": 815
+  },
+  {
+   "rank": 93,
+   "name": "Sinja Kraus",
+   "id": "7797",
+   "points": 814
+  },
+  {
+   "rank": 94,
+   "name": "Darja Vidmanova",
+   "id": "6488",
+   "points": 812
+  },
+  {
+   "rank": 95,
+   "name": "Taylah Preston",
+   "id": "7672",
+   "points": 808
+  },
+  {
+   "rank": 96,
+   "name": "Francesca Jones",
+   "id": "7815",
+   "points": 778
+  },
+  {
+   "rank": 97,
+   "name": "Anna Blinkova",
+   "id": "2902",
+   "points": 776
+  },
+  {
+   "rank": 98,
+   "name": "Anastasia Zakharova",
+   "id": "5775",
+   "points": 772
+  },
+  {
+   "rank": 99,
+   "name": "Dayana Yastremska",
+   "id": "3142",
+   "points": 770
+  },
+  {
+   "rank": 100,
+   "name": "Jessica Bouzas Maneiro",
+   "id": "6059",
+   "points": 769
+  },
+  {
+   "rank": 101,
+   "name": "Fiona Ferro",
+   "id": "2387",
+   "points": 768
+  },
+  {
+   "rank": 102,
+   "name": "Leyre Romero Gormaz",
+   "id": "10676",
+   "points": 761
+  },
+  {
+   "rank": 103,
+   "name": "Panna Udvardy",
+   "id": "3000",
+   "points": 753
+  },
+  {
+   "rank": 104,
+   "name": "Solana Sierra",
+   "id": "6500",
+   "points": 730
+  },
+  {
+   "rank": 105,
+   "name": "Kristina Liutova",
+   "id": "18772",
+   "points": 725
+  },
+  {
+   "rank": 106,
+   "name": "Leolia Jeanjean",
+   "id": "4453",
+   "points": 714
+  },
+  {
+   "rank": 107,
+   "name": "Emma Raducanu",
+   "id": "3398",
+   "points": 709
+  },
+  {
+   "rank": 108,
+   "name": "Lisa Pigato",
+   "id": "8411",
+   "points": 700
+  },
+  {
+   "rank": 109,
+   "name": "McCartney Kessler",
+   "id": "5528",
+   "points": 699
+  },
+  {
+   "rank": 110,
+   "name": "Petra Marcinko",
+   "id": "8404",
+   "points": 698
+  },
+  {
+   "rank": 111,
+   "name": "Lucrezia Stefanini",
+   "id": "8067",
+   "points": 696
+  },
+  {
+   "rank": 112,
+   "name": "Hanne Vandewinkel",
+   "id": "8808",
+   "points": 690
+  },
+  {
+   "rank": 113,
+   "name": "Julia Grabher",
+   "id": "2599",
+   "points": 685
+  },
+  {
+   "rank": 114,
+   "name": "Renata Zarazua",
+   "id": "2751",
+   "points": 685
+  },
+  {
+   "rank": 115,
+   "name": "Laura Samson",
+   "id": "15069",
+   "points": 684
+  },
+  {
+   "rank": 116,
+   "name": "Sloane Stephens",
+   "id": "1472",
+   "points": 675
+  },
+  {
+   "rank": 117,
+   "name": "Katarzyna Kawa",
+   "id": "3889",
+   "points": 672
+  },
+  {
+   "rank": 118,
+   "name": "Noma Noha Akugue",
+   "id": "7849",
+   "points": 670
+  },
+  {
+   "rank": 119,
+   "name": "Moyuka Uchijima",
+   "id": "5734",
+   "points": 660
+  },
+  {
+   "rank": 120,
+   "name": "Joanna Garland",
+   "id": "3705",
+   "points": 649
+  },
+  {
+   "rank": 121,
+   "name": "Tatiana Prozorova",
+   "id": "12846",
+   "points": 648
+  },
+  {
+   "rank": 122,
+   "name": "Veronika Podrez",
+   "id": "14080",
+   "points": 648
+  },
+  {
+   "rank": 123,
+   "name": "Oksana Selekhmeteva",
+   "id": "6571",
+   "points": 647
+  },
+  {
+   "rank": 124,
+   "name": "Mia Pohankova",
+   "id": "16296",
+   "points": 645
+  },
+  {
+   "rank": 125,
+   "name": "Clara Burel",
+   "id": "3508",
+   "points": 637
+  },
+  {
+   "rank": 126,
+   "name": "Kayla Day",
+   "id": "2974",
+   "points": 635
+  },
+  {
+   "rank": 127,
+   "name": "Alexandra Shubladze",
+   "id": "10858",
+   "points": 625
+  },
+  {
+   "rank": 128,
+   "name": "Elvina Kalieva",
+   "id": "5937",
+   "points": 624
+  },
+  {
+   "rank": 129,
+   "name": "Mary Stoiana",
+   "id": "13479",
+   "points": 616
+  },
+  {
+   "rank": 130,
+   "name": "Elizara Yaneva",
+   "id": "9442",
+   "points": 615
+  },
+  {
+   "rank": 131,
+   "name": "Julia Riera",
+   "id": "5749",
+   "points": 607
+  },
+  {
+   "rank": 132,
+   "name": "Lucia Bronzetti",
+   "id": "4666",
+   "points": 603
+  },
+  {
+   "rank": 133,
+   "name": "Marina Bassols Ribera",
+   "id": "8690",
+   "points": 599
+  },
+  {
+   "rank": 134,
+   "name": "Rebeka Masarova",
+   "id": "2984",
+   "points": 592
+  },
+  {
+   "rank": 135,
+   "name": "Guiomar Maristany Zuleta De Reales",
+   "id": "12957",
+   "points": 591
+  },
+  {
+   "rank": 136,
+   "name": "Robin Montgomery",
+   "id": "6723",
+   "points": 584
+  },
+  {
+   "rank": 137,
+   "name": "Dominika Salkova",
+   "id": "7436",
+   "points": 572
+  },
+  {
+   "rank": 138,
+   "name": "Alice Tubello",
+   "id": "5161",
+   "points": 567
+  },
+  {
+   "rank": 139,
+   "name": "Andrea Lazaro Garcia",
+   "id": "4291",
+   "points": 566
+  },
+  {
+   "rank": 140,
+   "name": "Katie Swan",
+   "id": "2752",
+   "points": 565
+  },
+  {
+   "rank": 141,
+   "name": "Teodora Kostovic",
+   "id": "16002",
+   "points": 562
+  },
+  {
+   "rank": 142,
+   "name": "Simona Waltert",
+   "id": "3388",
+   "points": 561
+  },
+  {
+   "rank": 143,
+   "name": "Jeline Vandromme",
+   "id": "15755",
+   "points": 555
+  },
+  {
+   "rank": 144,
+   "name": "Carol Young Suh Lee",
+   "id": "17105",
+   "points": 539
+  },
+  {
+   "rank": 145,
+   "name": "Darja Semenistaja",
+   "id": "6769",
+   "points": 533
+  },
+  {
+   "rank": 146,
+   "name": "Shi Han",
+   "id": "15426",
+   "points": 531
+  },
+  {
+   "rank": 147,
+   "name": "Emerson Jones",
+   "id": "12287",
+   "points": 531
+  },
+  {
+   "rank": 148,
+   "name": "Veronika Erjavec",
+   "id": "5878",
+   "points": 531
+  },
+  {
+   "rank": 149,
+   "name": "Tamara Zidansek",
+   "id": "3034",
+   "points": 527
+  },
+  {
+   "rank": 150,
+   "name": "Elsa Jacquemot",
+   "id": "6061",
+   "points": 525
+  }
+ ]
+}
