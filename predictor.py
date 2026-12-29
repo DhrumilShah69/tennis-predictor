@@ -440,7 +440,7 @@ class Engine:
 
     def __init__(self, bios=None):
         self.bios = bios or {}
-        self.ranks = {}
+        self.ranks, self.service = {}, {}
         self.identities = defaultdict(set)
         self.pl = defaultdict(Player)
         self.h2h = defaultdict(lambda: [0, 0])  # (a,b) -> [wins a, wins b] with a<b (shown on cards, not a factor)
@@ -531,7 +531,17 @@ class Engine:
 
         ar, br = rank(ra), rank(rb)
         extra = [x-y for x,y in zip(new_signals(A, when), new_signals(B, when))]
-        extra.extend([(A.elo-B.elo)/100 if m['slam'] else 0, math.log(br/ar) if ar and br else 0])
+        extra.append((A.elo-B.elo)/100 if m['slam'] else 0)
+        def rates(pid):
+            if m.get('tour') != 'atp':
+                return None
+            key = rank_key(next((x.get('name','') for x in m['p'] if x['id']==pid), ''))
+            if len(self.identities['atp',key] | {pid})>1:
+                return None
+            return point_rates(self.service.get(key,()),when)
+        u,v = rates(ra),rates(rb)
+        extra.extend([10*(x-y) for x,y in zip(u,v)] if u and v else [0,0])
+        extra.append(math.log(br/ar) if ar and br else 0)
         return [
             (A.elo - B.elo) / 100,
             (surf(A) - surf(B)) / 100,
@@ -670,107 +680,126 @@ def add_kings(events, upcoming, seen, now):
 
 
 def tour_table(tour, today):
-    """Refresh the singles table independently of our ratings. Retain dated data on failure."""
+    """Use published weekly standings, with a last-known-good snapshot."""
     import re
     path = os.path.join(CACHE, 'athletes', tour + '_standings.json')
     old = load_json(path, {})
     if old.get('checked') == today.isoformat():
         return old
-    for host in ('www.espn.com', 'www.espn.co.uk'):
-        url = 'https://' + host + '/tennis/rankings/_/type/' + tour
-        try:
-            with urlopen(Request(url, headers={'User-Agent': 'Mozilla/5.0'}), timeout=12) as res:
-                page = res.read(4000000).decode('utf8', 'replace')
-            def clean(s):
-                return ' '.join(html.unescape(re.sub('<[^>]+>', ' ', s)).split())
-            if tour.upper() not in clean(page).upper().split('SINGLES RANKINGS')[0] or 'Singles Rankings' not in page:
-                raise ValueError('unexpected rankings page')
-            rows = []
-            for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', page, re.I | re.S):
-                cells = [clean(x) for x in re.findall(r'<td\b[^>]*>(.*?)</td>', tr, re.I | re.S)]
-                if len(cells) < 4 or not cells[0].isdigit() or not cells[3].replace(',', '').isdigit():
-                    continue
-                n = int(cells[0])
-                if n == 1 and rows:
-                    break
-                if n and cells[2]:
-                    rows.append(dict(rank=n, name=cells[2], points=int(cells[3].replace(',', ''))))
-            if len(rows) < 40 or rows[0]['rank'] != 1 or any(a['points'] < b['points'] or a['rank'] > b['rank'] for a,b in zip(rows, rows[1:])):
-                raise ValueError('incomplete singles table: ' + str(len(rows)))
-            obj = dict(checked=today.isoformat(), source=url, rows=rows)
-            os.makedirs(os.path.dirname(path), exist_ok=True)
-            save_json(path, obj)
-            return obj
-        except Exception as exc:
-            print('Standings unavailable', tour, host, exc, flush=True)
-    return old
+    url = 'https://en.tennistemple.com/rankings/' + tour
+    def clean(cell):
+        return ' '.join(html.unescape(re.sub('<[^>]+>', ' ', cell)).split())
+    try:
+        with urlopen(url, timeout=15) as res:
+            body = res.read(4000000).decode('utf8', 'replace')
+        rows = []
+        for tr in re.findall(r'<tr\b[^>]*>(.*?)</tr>', body, re.I|re.S):
+            cells = [clean(c) for c in re.findall(r'<t[dh]\b[^>]*>(.*?)</t[dh]>', tr, re.I|re.S)]
+            name = next((v for v in cells if ',' in v and any(x.isalpha() for x in v)), '')
+            if not name:
+                continue
+            i = cells.index(name)
+            numbers = [v.replace(' ','').replace(',','') for v in cells[i+1:] if v.replace(' ','').replace(',','').isdigit()]
+            pos = re.match(r'^(\d+)', ' '.join(cells[:i]).strip())
+            if not pos or not numbers:
+                continue
+            n = int(pos[1])
+            if n == 1 and rows:
+                break
+            last,first = name.split(',',1)
+            rows.append(dict(rank=n, name=(first.strip()+' '+last.strip()), points=int(numbers[-1])))
+        if len(rows)<40 or rows[0]['rank']!=1 or len({x['name'] for x in rows})!=len(rows) or any(a['points'] < b['points'] or a['rank']>b['rank'] for a,b in zip(rows,rows[1:])):
+            raise ValueError(f'Unverified {tour} table: {len(rows)} rows {rows[:2]}')
+        obj = dict(checked=today.isoformat(), source=url, rows=rows)
+        os.makedirs(os.path.dirname(path), exist_ok=True)
+        save_json(path, obj)
+        print('Standings', tour, len(rows), rows[:2], flush=True)
+        return obj
+    except Exception as exc:
+        print('Standings unavailable', tour, exc, flush=True)
+        return old
 
 
 def rank_key(name):
-    words = name_key(name)
-    return ''.join(words[1:]) + ':' + words[0][:1] if len(words) > 1 else ''
+    return ''.join(name_key(name))
 
 
-def archive_year(tour, year, today):
-    """Tennis-Data match sheets. Read only dates, names and pre-event rankings."""
-    import io, re, zipfile, xml.etree.ElementTree as ET
-    path = os.path.join(CACHE, 'athletes', f'rank_{tour}_{year}.json')
-    saved = load_json(path, {})
-    if saved and (saved['checked'] >= f'{year+1}-01-08' or saved['checked'] >= (today - timedelta(days=6)).isoformat()):
-        return saved['rows']
-    url = f'https://www.tennis-data.co.uk/{year}' + ('w' if tour == 'wta' else '') + f'/{year}.xlsx'
-    try:
-        with urlopen(url, timeout=12) as res:
-            data = res.read(6000000)
-        with zipfile.ZipFile(io.BytesIO(data)) as book:
-            def xml(name):
-                if book.getinfo(name).file_size > 40000000:
-                    raise ValueError('oversize sheet')
-                return ET.fromstring(book.read(name))
-            strings = [''.join(x.itertext()) for x in xml('xl/sharedStrings.xml')] if 'xl/sharedStrings.xml' in book.namelist() else []
-            fields, rows = {}, []
-            for row in xml('xl/worksheets/sheet1.xml').iterfind('.//{*}row'):
-                values = {}
-                for c in row.findall('{*}c'):
-                    col = c.get('r').rstrip('0123456789')
-                    if fields and col not in fields:
-                        continue
-                    v = c.findtext('{*}v') or ''
-                    if c.get('t') == 's' and v:
-                        v = strings[int(v)]
-                    elif c.get('t') == 'inlineStr':
-                        v = ''.join(c.itertext())
-                    values[fields.get(col, col)] = v
-                if not fields:
-                    fields = {k:v for k,v in values.items() if v in ('Date','Winner','Loser','WRank','LRank')}
+def rank_history(today, standings):
+    """TennisMyLife ATP pre-event ranks for noncommercial research. No raw CSV is republished.
+    Accumulate dated snapshots for both tours using the date first observed, never backfill."""
+    import csv, io
+    history = defaultdict(set)
+    service = defaultdict(list)
+    for year in range(today.year-5, today.year+1):
+        url = f'https://raw.githubusercontent.com/Tennismylife/TML-Database/master/{year}.csv'
+        try:
+            with urlopen(url, timeout=12) as res:
+                data = res.read(5000000).decode('utf-8-sig')
+            dates = set()
+            for row in csv.DictReader(io.StringIO(data)):
+                day = row.get('tourney_date','')
+                if len(day)!=8 or not day.isdigit():
                     continue
                 try:
-                    d = date(1899,12,30) + timedelta(days=int(float(values['Date'])))
-                    for who, col in [('Winner','WRank'),('Loser','LRank')]:
-                        surname, first = values[who].strip().rsplit(' ', 1)
-                        key = rank_key(first[:1] + ' ' + surname)
-                        n = int(float(values[col]))
-                        if key and 0 < n <= 3000 and d <= today and abs(d.year - year) <= 1:
-                            rows.append((d.isoformat(), key, n))
-                except (KeyError, ValueError, OverflowError):
+                    d = datetime.strptime(day,'%Y%m%d').date()
+                except ValueError:
                     continue
-        if len(rows) < 20:
-            raise ValueError('insufficient rank history')
-        os.makedirs(os.path.dirname(path), exist_ok=True)
-        save_json(path, dict(checked=today.isoformat(), rows=sorted(set(rows))))
-        return rows
-    except Exception as exc:
-        print('Rank history unavailable', tour, year, exc, flush=True)
-        return saved.get('rows', [])
-
-
-def rank_history(today):
-    history = defaultdict(set)
+                if d>today:
+                    continue
+                for side in ('winner','loser'):
+                    player = rank_key(row.get(side+'_name'))
+                    rank = row.get(side+'_rank') or ''
+                    if player and rank.isdigit() and 0<int(rank)<3001:
+                        history['atp',player].add((d.isoformat(),int(rank)))
+                        dates.add(day)
+                # The source dates events by start, not match end. Embargo the full
+                # event plus a buffer so even finals cannot leak into earlier rounds.
+                available = d + timedelta(days=21)
+                if available > today:
+                    continue
+                try:
+                    stat = []
+                    for side in ('w','l'):
+                        n = int(row[side+'_svpt'])
+                        w = int(row[side+'_1stWon'])+int(row[side+'_2ndWon'])
+                        if not 0 < w < n <= 500:
+                            raise ValueError()
+                        stat.append((w,n))
+                except (KeyError,ValueError,TypeError):
+                    continue
+                for j,side in enumerate(('winner','loser')):
+                    player = rank_key(row.get(side+'_name'))
+                    won,total = stat[j]
+                    opp,opp_total = stat[1-j]
+                    if player:
+                        service[player].append((available.toordinal(),won,total,opp_total-opp,opp_total))
+            print('ATP rank dates',year,len(dates),flush=True)
+        except Exception as exc:
+            print('Rank history unavailable',year,exc,flush=True)
+    path = os.path.join(CACHE,'athletes','observed_ranks.json')
+    snapshots = load_json(path,{})
     for tour in TOURS:
-        for year in range(today.year-4, today.year+1):
-            for d, key, value in archive_year(tour, year, today):
-                history[tour, key].add((d, value))
-    return {k: sorted(v) for k, v in history.items()}
+        table = standings.get(tour.upper(),{})
+        if table.get('rows') and table.get('checked') == today.isoformat():
+            monday = (today - timedelta(days=today.weekday())).isoformat()
+            snapshots.setdefault(tour+':'+monday, [today.isoformat(),{rank_key(p['name']):p['rank'] for p in table['rows']}])
+    if snapshots:
+        save_json(path,snapshots)
+    for tag,(observed,values) in snapshots.items():
+        for key,n in values.items():
+            history[tag.split(':')[0],key].add((observed,n))
+    return {k: sorted(v) for k,v in history.items()}, {k: sorted(v) for k,v in service.items()}
+
+
+def point_rates(history, when):
+    from bisect import bisect_left
+    stop = when.date().toordinal()
+    lo,hi = bisect_left(history,(stop-180,)), bisect_left(history,(stop,))
+    sample = history[lo:hi]
+    if not sample:
+        return None
+    _, won, total, returns, faced = map(sum,zip(*sample))
+    return (won/total, returns/faced) if min(total,faced)>=200 else None
 
 
 def prior_rank(records, day):
@@ -786,6 +815,7 @@ def prior_rank(records, day):
 EXTRA = {'gap90':'Return after a long break', 'idle_strength':'Strength after inactivity',
          'form30':'30-day form', 'form60':'60-day form', 'form90':'90-day form',
          'above90':'90-day results vs expectation', 'major_gap':'Grand Slam rating gap',
+         'serve180':'Service points won', 'return180':'Return points won',
          'tour_rank':'Recent tour ranking'}
 LABELS.update(EXTRA)
 BASE = len(Engine.FEATURES)
@@ -804,6 +834,8 @@ def new_signals(P, when):
 
 
 def build(today):
+    standings = {t.upper():tour_table(t, today) for t in TOURS}
+    archives = rank_history(today, standings)
     print("1/5 fetching ESPN results + schedule ...")
     # Keep exhibitions out of tour training and avoid duplicating the supplemental draw.
     events = [(t, e) for t, e in fetch_events(today)
@@ -822,9 +854,8 @@ def build(today):
     print(f"    {sum(1 for v in bios.values() if v.get('dob'))}/{len(bios)} players with birth date")
 
     print("3/5 features (walking every match in date order) ...")
-    standings = {t.upper():tour_table(t, today) for t in TOURS}
     eng = Engine(bios)
-    eng.ranks = rank_history(today)
+    eng.ranks, eng.service = archives
     X, y, meta = [], [], []
     seen = {}  # (tour, id) -> (name, country, last match date)
     plog, since = defaultdict(list), (today - timedelta(days=730)).isoformat()  # last 2 years per player, for search
@@ -881,9 +912,15 @@ def build(today):
             continue
         options = {'Original':base, 'Form and layoffs':list(range(BASE+6)),
                    'Form, layoffs and majors':list(range(BASE+7))}
+        points_ok = all(np.count_nonzero(X[tr,BASE+7])>=500 and np.count_nonzero(X[va,BASE+7])>=300 for tr,_,va in folds)
+        if points_ok:
+            options['Original plus serve and return'] = base + [BASE+7,BASE+8]
+            options['Form, layoffs, majors, serve and return'] = list(range(BASE+9))
         if all(np.count_nonzero(X[tr,-1]) >= 500 and np.count_nonzero(X[va,-1]) >= 300 for tr,_,va in folds):
-            options['Form, layoffs, majors and rank'] = list(range(BASE+8))
-            options['Original plus rank'] = base + [BASE+7]
+            options['Form, layoffs, majors and rank'] = list(range(BASE+7))+[BASE+9]
+            options['Original plus rank'] = base + [BASE+9]
+            if points_ok:
+                options['All inputs'] = list(range(BASE+10))
         scores = {}
         for title, cols in options.items():
             scores[title] = []
@@ -900,6 +937,7 @@ def build(today):
         winner = min((k for k in options if improves(k)), key=lambda k: np.mean(scores[k],axis=0)[0], default='Original')
         enabled[t] = options[winner]
         trials[t.upper()] = dict(selected=winner, folds=scores, n=int(sum(v.sum() for _,_,v in folds)),
+                                 points=int(sum(np.count_nonzero(X[v,BASE+7]) for _,_,v in folds)),
                                  ranked=int(sum(np.count_nonzero(X[v,-1]) for _,_,v in folds)))
         print('Selection', t, trials[t.upper()], flush=True)
 
@@ -1068,6 +1106,10 @@ def choose_model(candidates, backtest, n_train, path=MODEL):
            "trained_at": datetime.now(timezone.utc).isoformat(timespec="minutes"),
            "accuracy": backtest["accuracy"], "brier": backtest["brier"], "train_matches": n_train}
     # A 26-input production model is equivalent to zero weights on the new columns.
+    if champ and champ.get('features') == Engine.FEATURES[:BASE+7] + ['tour_rank']:
+        for previous in champ['models'].values():
+            previous['coef'][-1:-1] = [0.0,0.0]
+        champ['features'] = Engine.FEATURES
     if champ and champ.get('features') == Engine.FEATURES[:BASE]:
         for previous in champ['models'].values():
             previous['coef'] += [0.0] * len(EXTRA)
@@ -1365,6 +1407,9 @@ def selftest():
     assert prior_rank(sample, date(2024,1,2)) == 12
     assert prior_rank(sample, date(2024,4,1)) is None
     assert new_signals(eng.pl[pk(None,'A')], t0+timedelta(days=200))[0] == 1
+    day = t0.date().toordinal()
+    points = [(day,150,250,100,250)]
+    assert point_rates(points,t0) is None and point_rates(points,t0+timedelta(days=1)) == (0.6,0.4)
     print("selftest ok")
 
 
