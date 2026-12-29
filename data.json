@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T07:18+00:00",
+ "updated": "2026-12-29T07:21+00:00",
  "today": "2026-12-29",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1295,
-   "share": 12.8,
-   "accuracy": 86.7
+   "matches": 1195,
+   "share": 11.8,
+   "accuracy": 87.0
   },
   "last100": [
    {
@@ -346,7 +346,7 @@
     "round": "Final",
     "pick": "Martin Landaluce",
     "other": "Darwin Blanch",
-    "prob": 62.3,
+    "prob": 60.9,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -401,7 +401,7 @@
     "round": "Semifinal",
     "pick": "Jan Kumstat",
     "other": "Darwin Blanch",
-    "prob": 66.5,
+    "prob": 64.0,
     "winner": "Darwin Blanch",
     "correct": false
    },
@@ -412,7 +412,7 @@
     "round": "Semifinal",
     "pick": "Rei Sakamoto",
     "other": "Martin Landaluce",
-    "prob": 55.9,
+    "prob": 53.9,
     "winner": "Martin Landaluce",
     "correct": false
    },
@@ -423,7 +423,7 @@
     "round": "Group Stage",
     "pick": "Darwin Blanch",
     "other": "Joel Josef Schwaerzler",
-    "prob": 65.1,
+    "prob": 62.3,
     "winner": "Darwin Blanch",
     "correct": true
    },
@@ -434,7 +434,7 @@
     "round": "Group Stage",
     "pick": "Martin Landaluce",
     "other": "Federico Cina",
-    "prob": 67.5,
+    "prob": 67.1,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -445,7 +445,7 @@
     "round": "Group Stage",
     "pick": "Rei Sakamoto",
     "other": "Moise Kouame",
-    "prob": 71.5,
+    "prob": 67.1,
     "winner": "Rei Sakamoto",
     "correct": true
    },
@@ -456,7 +456,7 @@
     "round": "Group Stage",
     "pick": "Jan Kumstat",
     "other": "Pierluigi Basile",
-    "prob": 83.4,
+    "prob": 79.9,
     "winner": "Jan Kumstat",
     "correct": true
    },
@@ -467,7 +467,7 @@
     "round": "Group Stage",
     "pick": "Martin Landaluce",
     "other": "Darwin Blanch",
-    "prob": 53.0,
+    "prob": 52.6,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -478,7 +478,7 @@
     "round": "Group Stage",
     "pick": "Federico Cina",
     "other": "Joel Josef Schwaerzler",
-    "prob": 73.8,
+    "prob": 69.4,
     "winner": "Joel Josef Schwaerzler",
     "correct": false
    },
@@ -487,11 +487,11 @@
     "tour": "ATP",
     "event": "Next Gen ATP Finals",
     "round": "Group Stage",
-    "pick": "Jan Kumstat",
-    "other": "Moise Kouame",
-    "prob": 51.2,
+    "pick": "Moise Kouame",
+    "other": "Jan Kumstat",
+    "prob": 51.7,
     "winner": "Jan Kumstat",
-    "correct": true
+    "correct": false
    },
    {
     "date": "2026-12-10T13:05Z",
@@ -500,7 +500,7 @@
     "round": "Group Stage",
     "pick": "Rei Sakamoto",
     "other": "Pierluigi Basile",
-    "prob": 85.0,
+    "prob": 82.2,
     "winner": "Rei Sakamoto",
     "correct": true
    },
@@ -511,7 +511,7 @@
     "round": "Group Stage",
     "pick": "Martin Landaluce",
     "other": "Joel Josef Schwaerzler",
-    "prob": 72.0,
+    "prob": 70.4,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -522,7 +522,7 @@
     "round": "Group Stage",
     "pick": "Federico Cina",
     "other": "Darwin Blanch",
-    "prob": 57.7,
+    "prob": 57.0,
     "winner": "Darwin Blanch",
     "correct": false
    },
@@ -533,7 +533,7 @@
     "round": "Group Stage",
     "pick": "Rei Sakamoto",
     "other": "Jan Kumstat",
-    "prob": 83.0,
+    "prob": 80.8,
     "winner": "Jan Kumstat",
     "correct": false
    },
@@ -544,7 +544,7 @@
     "round": "Group Stage",
     "pick": "Moise Kouame",
     "other": "Pierluigi Basile",
-    "prob": 68.9,
+    "prob": 69.3,
     "winner": "Moise Kouame",
     "correct": true
    },
@@ -1110,132 +1110,132 @@
     "correct": true
    }
   ],
-  "last100_correct": 63,
+  "last100_correct": 62,
   "from": "2025-12-29",
   "to": "2026-12-29",
   "matches": 10097,
-  "accuracy": 66.5,
+  "accuracy": 66.3,
   "elo_only_accuracy": 64.6,
   "brier": 0.2093,
   "coin_flip_brier": 0.25,
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3603,
+    "matches": 3726,
     "predicted": 54.9,
-    "actual": 54.7
+    "actual": 54.5
    },
    {
     "range": "60-70%",
-    "matches": 2999,
+    "matches": 3100,
     "predicted": 64.8,
-    "actual": 64.4
+    "actual": 65.4
    },
    {
     "range": "70-80%",
-    "matches": 2200,
+    "matches": 2076,
     "predicted": 74.5,
-    "actual": 76.8
+    "actual": 77.1
    },
    {
     "range": "80-90%",
-    "matches": 1106,
+    "matches": 1022,
     "predicted": 84.3,
-    "actual": 85.0
+    "actual": 85.2
    },
    {
     "range": "90-100%",
-    "matches": 189,
-    "predicted": 92.6,
-    "actual": 96.8
+    "matches": 173,
+    "predicted": 92.4,
+    "actual": 97.7
    }
   ],
-  "logloss": 0.6045,
+  "logloss": 0.6047,
   "train_matches": 68755,
   "monthly": [
    {
     "key": "2026-01",
     "n": 945,
-    "acc": 66.2,
+    "acc": 65.7,
     "elo": 66.1,
-    "ll": 0.5921
+    "ll": 0.5898
    },
    {
     "key": "2026-02",
     "n": 965,
-    "acc": 67.3,
+    "acc": 66.8,
     "elo": 66.4,
-    "ll": 0.6037
+    "ll": 0.6027
    },
    {
     "key": "2026-03",
     "n": 812,
-    "acc": 66.5,
+    "acc": 66.1,
     "elo": 63.9,
-    "ll": 0.5987
+    "ll": 0.5997
    },
    {
     "key": "2026-04",
     "n": 842,
-    "acc": 66.6,
+    "acc": 66.7,
     "elo": 63.8,
-    "ll": 0.6125
+    "ll": 0.6135
    },
    {
     "key": "2026-05",
     "n": 1043,
-    "acc": 66.0,
+    "acc": 65.8,
     "elo": 63.7,
-    "ll": 0.6138
+    "ll": 0.6141
    },
    {
     "key": "2026-06",
     "n": 1121,
-    "acc": 62.9,
+    "acc": 63.1,
     "elo": 60.7,
-    "ll": 0.6342
+    "ll": 0.6341
    },
    {
     "key": "2026-07",
     "n": 980,
-    "acc": 69.4,
+    "acc": 69.3,
     "elo": 66.0,
     "ll": 0.5895
    },
    {
     "key": "2026-08",
     "n": 944,
-    "acc": 64.1,
+    "acc": 63.6,
     "elo": 65.1,
-    "ll": 0.6186
+    "ll": 0.6194
    },
    {
     "key": "2026-09",
     "n": 908,
-    "acc": 70.3,
+    "acc": 70.0,
     "elo": 65.7,
-    "ll": 0.5729
+    "ll": 0.5745
    },
    {
     "key": "2026-10",
     "n": 1049,
     "acc": 65.4,
     "elo": 65.1,
-    "ll": 0.6141
+    "ll": 0.6146
    },
    {
     "key": "2026-11",
     "n": 389,
-    "acc": 70.7,
+    "acc": 71.5,
     "elo": 65.3,
-    "ll": 0.5727
+    "ll": 0.5733
    },
    {
     "key": "2026-12",
     "n": 99,
-    "acc": 62.6,
+    "acc": 61.6,
     "elo": 63.6,
-    "ll": 0.6083
+    "ll": 0.6072
    }
   ],
   "splits": [
@@ -1243,25 +1243,25 @@
     "kind": "level",
     "key": "Grand Slam",
     "n": 1863,
-    "acc": 67.7,
+    "acc": 67.9,
     "elo": 67.3,
-    "ll": 0.583
+    "ll": 0.5825
    },
    {
     "kind": "level",
     "key": "Other events",
     "n": 8234,
-    "acc": 66.2,
+    "acc": 66.0,
     "elo": 64.0,
-    "ll": 0.6094
+    "ll": 0.6097
    },
    {
     "kind": "surface",
     "key": "clay",
     "n": 2822,
-    "acc": 66.9,
+    "acc": 66.8,
     "elo": 63.3,
-    "ll": 0.6122
+    "ll": 0.6125
    },
    {
     "kind": "surface",
@@ -1275,7 +1275,7 @@
     "kind": "surface",
     "key": "grass",
     "n": 1173,
-    "acc": 64.9,
+    "acc": 64.7,
     "elo": 63.5,
     "ll": 0.6155
    },
@@ -1283,25 +1283,25 @@
     "kind": "surface",
     "key": "hard",
     "n": 5417,
-    "acc": 66.6,
+    "acc": 66.4,
     "elo": 65.1,
-    "ll": 0.5994
+    "ll": 0.5996
    },
    {
     "kind": "surface",
     "key": "hard indoor",
     "n": 599,
-    "acc": 66.1,
+    "acc": 66.3,
     "elo": 68.3,
-    "ll": 0.603
+    "ll": 0.6023
    },
    {
     "kind": "tour",
     "key": "ATP",
     "n": 3771,
-    "acc": 65.9,
+    "acc": 65.4,
     "elo": 64.2,
-    "ll": 0.6157
+    "ll": 0.6161
    },
    {
     "kind": "tour",
@@ -1316,48 +1316,56 @@
  "weights": {
   "ATP": [
    {
-    "factor": "Tour experience",
+    "factor": "Strength on this surface",
     "weight": 0.327
    },
    {
-    "factor": "Strength on this surface",
-    "weight": 0.322
+    "factor": "Tour experience",
+    "weight": 0.324
    },
    {
     "factor": "Age (younger = still improving)",
-    "weight": -0.322
+    "weight": -0.31
    },
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.312
+    "weight": 0.221
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.135
+    "weight": 0.13
    },
    {
     "factor": "Days since last match (rust)",
     "weight": -0.124
    },
    {
-    "factor": "Rating gap after a layoff",
-    "weight": -0.119
+    "factor": "Grand Slam rating gap",
+    "weight": 0.102
    },
    {
-    "factor": "Grand Slam rating gap",
-    "weight": 0.101
+    "factor": "Rating gap after a layoff",
+    "weight": -0.098
    },
    {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.097
+    "weight": 0.087
    },
    {
     "factor": "Games played, last 3 days",
-    "weight": -0.08
+    "weight": -0.082
+   },
+   {
+    "factor": "Recent tour ranking",
+    "weight": 0.079
+   },
+   {
+    "factor": "Service points won",
+    "weight": 0.066
    },
    {
     "factor": "Record in best-of-3",
-    "weight": -0.073
+    "weight": -0.063
    },
    {
     "factor": "Past results at this tournament",
@@ -1365,91 +1373,91 @@
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
-    "weight": 0.041
-   },
-   {
-    "factor": "Games played, last 14 days",
-    "weight": 0.031
+    "weight": 0.045
    },
    {
     "factor": "Rest since last match",
-    "weight": -0.029
+    "weight": -0.043
    },
    {
-    "factor": "Came through qualifying",
-    "weight": -0.029
+    "factor": "Games played, last 14 days",
+    "weight": 0.035
    },
    {
     "factor": "Games played yesterday",
-    "weight": -0.028
+    "weight": -0.031
+   },
+   {
+    "factor": "Return points won",
+    "weight": 0.028
    },
    {
     "factor": "30-day form",
-    "weight": 0.024
+    "weight": 0.027
    },
    {
-    "factor": "90-day results vs expectation",
-    "weight": -0.02
+    "factor": "Came through qualifying",
+    "weight": -0.025
+   },
+   {
+    "factor": "Rising / falling, last 60 days",
+    "weight": 0.018
    },
    {
     "factor": "Share of games won, last 20",
-    "weight": 0.019
+    "weight": 0.018
    },
    {
     "factor": "Record in best-of-5",
     "weight": 0.017
    },
    {
-    "factor": "Indoor record",
-    "weight": 0.016
-   },
-   {
-    "factor": "60-day form",
-    "weight": 0.016
-   },
-   {
     "factor": "Deciding-set record",
+    "weight": 0.016
+   },
+   {
+    "factor": "Indoor record",
     "weight": 0.014
    },
    {
-    "factor": "Tiebreak record",
-    "weight": -0.011
+    "factor": "Form, last 10 matches",
+    "weight": 0.012
    },
    {
     "factor": "Grand Slam record",
-    "weight": 0.011
+    "weight": 0.012
    },
    {
-    "factor": "Return after a long break",
-    "weight": -0.01
-   },
-   {
-    "factor": "Strength after inactivity",
-    "weight": -0.009
-   },
-   {
-    "factor": "Rising / falling, last 60 days",
-    "weight": 0.008
-   },
-   {
-    "factor": "90-day form",
-    "weight": 0.008
-   },
-   {
-    "factor": "Form, last 10 matches",
-    "weight": 0.005
+    "factor": "90-day results vs expectation",
+    "weight": -0.012
    },
    {
     "factor": "Played the day before",
-    "weight": -0.004
+    "weight": -0.011
+   },
+   {
+    "factor": "Tiebreak record",
+    "weight": -0.009
+   },
+   {
+    "factor": "Return after a long break",
+    "weight": -0.008
+   },
+   {
+    "factor": "90-day form",
+    "weight": -0.008
+   },
+   {
+    "factor": "60-day form",
+    "weight": 0.005
    },
    {
     "factor": "Lucky loser (lost in qualifying)",
-    "weight": -0.003
+    "weight": -0.004
    },
    {
-    "factor": "Recent tour ranking",
-    "weight": 0.0
+    "factor": "Strength after inactivity",
+    "weight": -0.004
    }
   ],
   "WTA": [
@@ -1583,6 +1591,14 @@
    },
    {
     "factor": "Grand Slam rating gap",
+    "weight": 0.0
+   },
+   {
+    "factor": "Service points won",
+    "weight": 0.0
+   },
+   {
+    "factor": "Return points won",
     "weight": 0.0
    },
    {
@@ -1868,18 +1884,13 @@
     8,
     6
    ],
-   "prob_a": 67.2,
+   "prob_a": 65.2,
    "confidence": "Lean",
    "why": [
     {
      "factor": "Age (younger = still improving)",
      "favours": "a",
-     "weight": 0.31
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.29
+     "weight": 0.3
     },
     {
      "factor": "Strength on this surface",
@@ -1887,14 +1898,19 @@
      "weight": 0.27
     },
     {
-     "factor": "Rating gap after a layoff",
-     "favours": "b",
-     "weight": 0.16
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.21
     },
     {
      "factor": "Tour experience",
      "favours": "b",
      "weight": 0.15
+    },
+    {
+     "factor": "Rating gap after a layoff",
+     "favours": "b",
+     "weight": 0.13
     },
     {
      "factor": "Peak rating, recent",
@@ -2179,33 +2195,33 @@
     8,
     1
    ],
-   "prob_a": 47.2,
+   "prob_a": 47.0,
    "confidence": "Toss-up",
    "why": [
     {
      "factor": "Age (younger = still improving)",
      "favours": "b",
-     "weight": 0.75
+     "weight": 0.72
     },
     {
      "factor": "Strength on this surface",
      "favours": "a",
-     "weight": 0.43
+     "weight": 0.44
     },
     {
      "factor": "Overall strength (Elo)",
      "favours": "a",
-     "weight": 0.32
+     "weight": 0.22
     },
     {
      "factor": "Rating gap after a layoff",
      "favours": "b",
-     "weight": 0.26
+     "weight": 0.22
     },
     {
      "factor": "Games won vs expected, last 20",
      "favours": "b",
-     "weight": 0.19
+     "weight": 0.17
     },
     {
      "factor": "Peak rating, recent",
@@ -64205,8 +64221,8 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-29T07:18+00:00",
-   "accuracy": 66.5,
+   "trained_at": "2026-12-29T07:21+00:00",
+   "accuracy": 66.3,
    "brier": 0.2093
   },
   "graded_now": 0
@@ -64218,7 +64234,7 @@
  },
  "trials": {
   "ATP": {
-   "selected": "Form, layoffs and majors",
+   "selected": "All inputs",
    "folds": {
     "Original": [
      [
@@ -64255,10 +64271,71 @@
       0.21740849891928657,
       0.6440906637884511
      ]
+    ],
+    "Original plus serve and return": [
+     [
+      0.6131350368405775,
+      0.21285837684750328,
+      0.6556109725685786
+     ],
+     [
+      0.6233770559910327,
+      0.21760010135806696,
+      0.6435509983810038
+     ]
+    ],
+    "Form, layoffs, majors, serve and return": [
+     [
+      0.6126169050082633,
+      0.21277429373095014,
+      0.6566084788029926
+     ],
+     [
+      0.6229759724295221,
+      0.21743759525882284,
+      0.6416621694549379
+     ]
+    ],
+    "Form, layoffs, majors and rank": [
+     [
+      0.6130875696883892,
+      0.21293776963793729,
+      0.65785536159601
+     ],
+     [
+      0.6223086671661587,
+      0.21710150829836466,
+      0.6457096600107933
+     ]
+    ],
+    "Original plus rank": [
+     [
+      0.6135932444664874,
+      0.2130299598357545,
+      0.656359102244389
+     ],
+     [
+      0.622754498282677,
+      0.21727681765806653,
+      0.6411225040474906
+     ]
+    ],
+    "All inputs": [
+     [
+      0.6117790834736737,
+      0.21240608939249755,
+      0.656359102244389
+     ],
+     [
+      0.6225948766976686,
+      0.21724037643669838,
+      0.6427415002698327
+     ]
     ]
    },
    "n": 7716,
-   "ranked": 0,
+   "points": 4781,
+   "ranked": 5309,
    "original": {
     "n": 3771,
     "accuracy": 65.685,
@@ -64267,9 +64344,9 @@
    },
    "test": {
     "n": 3771,
-    "accuracy": 65.871,
-    "brier": 0.214006,
-    "loss": 0.615664
+    "accuracy": 65.42,
+    "brier": 0.214166,
+    "loss": 0.616118
    },
    "active": [
     "Return after a long break",
@@ -64278,7 +64355,10 @@
     "60-day form",
     "90-day form",
     "90-day results vs expectation",
-    "Grand Slam rating gap"
+    "Grand Slam rating gap",
+    "Service points won",
+    "Return points won",
+    "Recent tour ranking"
    ]
   },
   "WTA": {
@@ -64322,6 +64402,7 @@
     ]
    },
    "n": 10761,
+   "points": 0,
    "ranked": 0,
    "original": {
     "n": 6326,
