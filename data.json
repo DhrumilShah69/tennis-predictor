@@ -1,11 +1,11 @@
 {
- "updated": "2026-12-30T06:37+00:00",
+ "updated": "2026-12-30T23:52+00:00",
  "today": "2026-12-30",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1318,
-   "share": 13.1,
+   "matches": 1317,
+   "share": 13.0,
    "accuracy": 86.8
   },
   "last100": [
@@ -1121,13 +1121,13 @@
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3600,
+    "matches": 3607,
     "predicted": 54.9,
     "actual": 54.1
    },
    {
     "range": "60-70%",
-    "matches": 3011,
+    "matches": 3005,
     "predicted": 64.8,
     "actual": 65.0
    },
@@ -1139,7 +1139,7 @@
    },
    {
     "range": "80-90%",
-    "matches": 1121,
+    "matches": 1120,
     "predicted": 84.3,
     "actual": 85.1
    },
@@ -1150,7 +1150,7 @@
     "actual": 96.4
    }
   ],
-  "logloss": 0.604,
+  "logloss": 0.6039,
   "train_matches": 68755,
   "monthly": [
    {
@@ -1198,16 +1198,16 @@
    {
     "key": "2026-07",
     "n": 980,
-    "acc": 69.3,
+    "acc": 69.4,
     "elo": 66.0,
-    "ll": 0.5896
+    "ll": 0.5894
    },
    {
     "key": "2026-08",
     "n": 944,
-    "acc": 63.9,
+    "acc": 63.8,
     "elo": 65.1,
-    "ll": 0.6186
+    "ll": 0.6177
    },
    {
     "key": "2026-09",
@@ -1243,9 +1243,9 @@
     "kind": "level",
     "key": "Grand Slam",
     "n": 1863,
-    "acc": 67.7,
+    "acc": 67.8,
     "elo": 67.3,
-    "ll": 0.5827
+    "ll": 0.5826
    },
    {
     "kind": "level",
@@ -1253,7 +1253,7 @@
     "n": 8231,
     "acc": 66.1,
     "elo": 64.1,
-    "ll": 0.6088
+    "ll": 0.6087
    },
    {
     "kind": "surface",
@@ -1275,9 +1275,9 @@
     "kind": "surface",
     "key": "grass",
     "n": 1173,
-    "acc": 64.2,
+    "acc": 64.3,
     "elo": 63.5,
-    "ll": 0.6148
+    "ll": 0.6146
    },
    {
     "kind": "surface",
@@ -1285,7 +1285,7 @@
     "n": 5417,
     "acc": 66.5,
     "elo": 65.1,
-    "ll": 0.5989
+    "ll": 0.5987
    },
    {
     "kind": "surface",
@@ -1301,7 +1301,7 @@
     "n": 3771,
     "acc": 65.6,
     "elo": 64.2,
-    "ll": 0.6143
+    "ll": 0.614
    },
    {
     "kind": "tour",
@@ -1317,27 +1317,27 @@
   "ATP": [
    {
     "factor": "Strength on this surface",
-    "weight": 0.325
+    "weight": 0.328
    },
    {
     "factor": "Tour experience",
-    "weight": 0.314
+    "weight": 0.313
    },
    {
     "factor": "Age (younger = still improving)",
-    "weight": -0.298
+    "weight": -0.296
    },
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.174
+    "weight": 0.165
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.141
+    "weight": 0.14
    },
    {
     "factor": "Recent tour ranking",
-    "weight": 0.132
+    "weight": 0.139
    },
    {
     "factor": "Days since last match (rust)",
@@ -1349,26 +1349,30 @@
    },
    {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.085
+    "weight": 0.083
    },
    {
     "factor": "Rating gap after a layoff",
-    "weight": -0.085
+    "weight": -0.083
    },
    {
     "factor": "Games played, last 3 days",
-    "weight": -0.079
+    "weight": -0.08
    },
    {
     "factor": "Record in best-of-3",
-    "weight": -0.059
-   },
-   {
-    "factor": "Past results at this tournament",
-    "weight": 0.05
+    "weight": -0.056
    },
    {
     "factor": "Share of games won, last 20",
+    "weight": 0.049
+   },
+   {
+    "factor": "Past results at this tournament",
+    "weight": 0.047
+   },
+   {
+    "factor": "Sets played last 7 days (tiredness)",
     "weight": 0.047
    },
    {
@@ -1376,32 +1380,24 @@
     "weight": -0.047
    },
    {
-    "factor": "Sets played last 7 days (tiredness)",
-    "weight": 0.046
-   },
-   {
     "factor": "Games played, last 14 days",
-    "weight": 0.032
+    "weight": 0.033
    },
    {
     "factor": "Games played yesterday",
     "weight": -0.031
    },
    {
-    "factor": "30-day form",
+    "factor": "Rising / falling, last 60 days",
     "weight": 0.027
    },
    {
-    "factor": "Rising / falling, last 60 days",
+    "factor": "30-day form",
     "weight": 0.026
    },
    {
     "factor": "Came through qualifying",
-    "weight": -0.018
-   },
-   {
-    "factor": "Form, last 10 matches",
-    "weight": 0.015
+    "weight": -0.017
    },
    {
     "factor": "Record in best-of-5",
@@ -1412,27 +1408,27 @@
     "weight": 0.015
    },
    {
+    "factor": "Form, last 10 matches",
+    "weight": 0.013
+   },
+   {
     "factor": "Played the day before",
     "weight": -0.013
    },
    {
     "factor": "Grand Slam record",
-    "weight": 0.012
-   },
-   {
-    "factor": "Deciding-set record",
     "weight": 0.011
    },
    {
-    "factor": "Return after a long break",
-    "weight": -0.008
+    "factor": "Deciding-set record",
+    "weight": 0.009
    },
    {
     "factor": "90-day form",
     "weight": -0.008
    },
    {
-    "factor": "90-day results vs expectation",
+    "factor": "Lucky loser (lost in qualifying)",
     "weight": -0.007
    },
    {
@@ -1440,7 +1436,7 @@
     "weight": -0.006
    },
    {
-    "factor": "Lucky loser (lost in qualifying)",
+    "factor": "Return after a long break",
     "weight": -0.006
    },
    {
@@ -1448,8 +1444,12 @@
     "weight": -0.006
    },
    {
+    "factor": "90-day results vs expectation",
+    "weight": -0.006
+   },
+   {
     "factor": "Strength after inactivity",
-    "weight": -0.005
+    "weight": -0.004
    },
    {
     "factor": "Service points won",
@@ -1607,667 +1607,8 @@
    }
   ]
  },
- "matches": [
-  {
-   "id": "six-kings-2026-16",
-   "date": "2026-12-30T16:30Z",
-   "tour": "ATP",
-   "event": "Six Kings Slam (exhibition)",
-   "round": "Third place",
-   "slam": false,
-   "surface": "hard (indoor)",
-   "best_of": 3,
-   "city": "Riyadh",
-   "court": "The Venue",
-   "weather": null,
-   "a": {
-    "name": "Carlos Alcaraz",
-    "country": "Spain",
-    "elo": 2254,
-    "selo": 2197,
-    "matches": 369,
-    "form": "WWWWW",
-    "hist": [
-     [
-      "2026-04-09",
-      2234
-     ],
-     [
-      "2026-04-10",
-      2236
-     ],
-     [
-      "2026-04-11",
-      2238
-     ],
-     [
-      "2026-04-12",
-      2232
-     ],
-     [
-      "2026-04-14",
-      2233
-     ],
-     [
-      "2026-08-31",
-      2234
-     ],
-     [
-      "2026-09-03",
-      2235
-     ],
-     [
-      "2026-09-04",
-      2236
-     ],
-     [
-      "2026-09-06",
-      2238
-     ],
-     [
-      "2026-09-09",
-      2229
-     ],
-     [
-      "2026-10-01",
-      2230
-     ],
-     [
-      "2026-10-03",
-      2231
-     ],
-     [
-      "2026-10-05",
-      2232
-     ],
-     [
-      "2026-10-06",
-      2234
-     ],
-     [
-      "2026-10-10",
-      2235
-     ],
-     [
-      "2026-10-12",
-      2223
-     ],
-     [
-      "2026-10-27",
-      2224
-     ],
-     [
-      "2026-10-29",
-      2225
-     ],
-     [
-      "2026-10-30",
-      2227
-     ],
-     [
-      "2026-10-31",
-      2229
-     ],
-     [
-      "2026-11-01",
-      2233
-     ],
-     [
-      "2026-11-04",
-      2234
-     ],
-     [
-      "2026-11-06",
-      2236
-     ],
-     [
-      "2026-11-07",
-      2239
-     ],
-     [
-      "2026-11-08",
-      2241
-     ],
-     [
-      "2026-11-16",
-      2243
-     ],
-     [
-      "2026-11-18",
-      2247
-     ],
-     [
-      "2026-11-20",
-      2248
-     ],
-     [
-      "2026-11-21",
-      2250
-     ],
-     [
-      "2026-11-22",
-      2254
-     ]
-    ]
-   },
-   "b": {
-    "name": "Alexander Zverev",
-    "country": "Germany",
-    "elo": 2074,
-    "selo": 2043,
-    "matches": 764,
-    "form": "WWWWL",
-    "hist": [
-     [
-      "2026-07-12",
-      2065
-     ],
-     [
-      "2026-08-05",
-      2057
-     ],
-     [
-      "2026-08-16",
-      2059
-     ],
-     [
-      "2026-08-17",
-      2060
-     ],
-     [
-      "2026-08-19",
-      2055
-     ],
-     [
-      "2026-09-02",
-      2056
-     ],
-     [
-      "2026-09-04",
-      2057
-     ],
-     [
-      "2026-09-06",
-      2059
-     ],
-     [
-      "2026-09-08",
-      2061
-     ],
-     [
-      "2026-09-10",
-      2063
-     ],
-     [
-      "2026-09-11",
-      2065
-     ],
-     [
-      "2026-09-13",
-      2068
-     ],
-     [
-      "2026-10-01",
-      2070
-     ],
-     [
-      "2026-10-03",
-      2072
-     ],
-     [
-      "2026-10-04",
-      2068
-     ],
-     [
-      "2026-10-09",
-      2069
-     ],
-     [
-      "2026-10-11",
-      2071
-     ],
-     [
-      "2026-10-13",
-      2072
-     ],
-     [
-      "2026-10-15",
-      2076
-     ],
-     [
-      "2026-10-17",
-      2069
-     ],
-     [
-      "2026-10-27",
-      2070
-     ],
-     [
-      "2026-10-29",
-      2071
-     ],
-     [
-      "2026-10-30",
-      2073
-     ],
-     [
-      "2026-10-31",
-      2070
-     ],
-     [
-      "2026-11-04",
-      2062
-     ],
-     [
-      "2026-11-15",
-      2066
-     ],
-     [
-      "2026-11-17",
-      2070
-     ],
-     [
-      "2026-11-19",
-      2073
-     ],
-     [
-      "2026-11-21",
-      2077
-     ],
-     [
-      "2026-11-22",
-      2074
-     ]
-    ]
-   },
-   "h2h": [
-    8,
-    6
-   ],
-   "prob_a": 61.2,
-   "confidence": "Lean",
-   "why": [
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "a",
-     "weight": 0.28
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "a",
-     "weight": 0.27
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.16
-    },
-    {
-     "factor": "Recent tour ranking",
-     "favours": "b",
-     "weight": 0.16
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.14
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.14
-    }
-   ]
-  },
-  {
-   "id": "six-kings-2026-18",
-   "date": "2026-12-30T18:00Z",
-   "tour": "ATP",
-   "event": "Six Kings Slam (exhibition)",
-   "round": "Final",
-   "slam": false,
-   "surface": "hard (indoor)",
-   "best_of": 3,
-   "city": "Riyadh",
-   "court": "The Venue",
-   "weather": null,
-   "a": {
-    "name": "Novak Djokovic",
-    "country": "Serbia",
-    "elo": 2124,
-    "selo": 2120,
-    "matches": 700,
-    "form": "LWLWL",
-    "hist": [
-     [
-      "2025-11-08",
-      2163
-     ],
-     [
-      "2026-01-19",
-      2164
-     ],
-     [
-      "2026-01-22",
-      2164
-     ],
-     [
-      "2026-01-24",
-      2165
-     ],
-     [
-      "2026-01-30",
-      2170
-     ],
-     [
-      "2026-02-01",
-      2166
-     ],
-     [
-      "2026-03-07",
-      2167
-     ],
-     [
-      "2026-03-09",
-      2167
-     ],
-     [
-      "2026-03-12",
-      2162
-     ],
-     [
-      "2026-05-08",
-      2155
-     ],
-     [
-      "2026-05-24",
-      2156
-     ],
-     [
-      "2026-05-27",
-      2156
-     ],
-     [
-      "2026-05-29",
-      2150
-     ],
-     [
-      "2026-06-29",
-      2150
-     ],
-     [
-      "2026-07-01",
-      2152
-     ],
-     [
-      "2026-07-03",
-      2153
-     ],
-     [
-      "2026-07-05",
-      2153
-     ],
-     [
-      "2026-07-07",
-      2155
-     ],
-     [
-      "2026-07-10",
-      2152
-     ],
-     [
-      "2026-08-15",
-      2146
-     ],
-     [
-      "2026-08-30",
-      2138
-     ],
-     [
-      "2026-09-30",
-      2139
-     ],
-     [
-      "2026-10-02",
-      2139
-     ],
-     [
-      "2026-10-04",
-      2143
-     ],
-     [
-      "2026-10-05",
-      2145
-     ],
-     [
-      "2026-10-09",
-      2136
-     ],
-     [
-      "2026-10-28",
-      2137
-     ],
-     [
-      "2026-10-29",
-      2130
-     ],
-     [
-      "2026-11-03",
-      2132
-     ],
-     [
-      "2026-11-04",
-      2124
-     ]
-    ]
-   },
-   "b": {
-    "name": "Lorenzo Musetti",
-    "country": "Italy",
-    "elo": 1930,
-    "selo": 1871,
-    "matches": 332,
-    "form": "WLWWL",
-    "hist": [
-     [
-      "2026-04-24",
-      1930
-     ],
-     [
-      "2026-04-26",
-      1934
-     ],
-     [
-      "2026-04-28",
-      1924
-     ],
-     [
-      "2026-05-08",
-      1927
-     ],
-     [
-      "2026-05-10",
-      1933
-     ],
-     [
-      "2026-05-12",
-      1921
-     ],
-     [
-      "2026-07-29",
-      1923
-     ],
-     [
-      "2026-07-31",
-      1918
-     ],
-     [
-      "2026-08-05",
-      1920
-     ],
-     [
-      "2026-08-06",
-      1913
-     ],
-     [
-      "2026-08-16",
-      1917
-     ],
-     [
-      "2026-08-18",
-      1925
-     ],
-     [
-      "2026-08-20",
-      1931
-     ],
-     [
-      "2026-08-21",
-      1923
-     ],
-     [
-      "2026-09-01",
-      1928
-     ],
-     [
-      "2026-09-03",
-      1911
-     ],
-     [
-      "2026-10-09",
-      1902
-     ],
-     [
-      "2026-10-19",
-      1907
-     ],
-     [
-      "2026-10-21",
-      1908
-     ],
-     [
-      "2026-10-23",
-      1910
-     ],
-     [
-      "2026-10-24",
-      1915
-     ],
-     [
-      "2026-10-25",
-      1925
-     ],
-     [
-      "2026-10-28",
-      1931
-     ],
-     [
-      "2026-10-29",
-      1922
-     ],
-     [
-      "2026-11-02",
-      1927
-     ],
-     [
-      "2026-11-04",
-      1939
-     ],
-     [
-      "2026-11-05",
-      1930
-     ],
-     [
-      "2026-11-10",
-      1936
-     ],
-     [
-      "2026-11-12",
-      1939
-     ],
-     [
-      "2026-11-13",
-      1930
-     ]
-    ]
-   },
-   "h2h": [
-    8,
-    1
-   ],
-   "prob_a": 49.7,
-   "confidence": "Toss-up",
-   "why": [
-    {
-     "factor": "Age (younger = still improving)",
-     "favours": "b",
-     "weight": 0.69
-    },
-    {
-     "factor": "Strength on this surface",
-     "favours": "a",
-     "weight": 0.44
-    },
-    {
-     "factor": "Rating gap after a layoff",
-     "favours": "b",
-     "weight": 0.19
-    },
-    {
-     "factor": "Overall strength (Elo)",
-     "favours": "a",
-     "weight": 0.18
-    },
-    {
-     "factor": "Peak rating, recent",
-     "favours": "a",
-     "weight": 0.17
-    },
-    {
-     "factor": "Games won vs expected, last 20",
-     "favours": "b",
-     "weight": 0.16
-    }
-   ]
-  }
- ],
+ "matches": [],
  "events": [
-  {
-   "tour": "ATP",
-   "name": "Six Kings Slam (exhibition)",
-   "start": "2026-12-27",
-   "end": "2026-12-30",
-   "slam": false,
-   "surface": "hard (indoor)",
-   "venue": "Riyadh, Saudi Arabia",
-   "predicted": 2,
-   "favourites": [
-    {
-     "name": "Carlos Alcaraz",
-     "country": "Spain",
-     "rating": 2197,
-     "form": "WWWWW"
-    },
-    {
-     "name": "Novak Djokovic",
-     "country": "Serbia",
-     "rating": 2120,
-     "form": "LWLWL"
-    },
-    {
-     "name": "Alexander Zverev",
-     "country": "Germany",
-     "rating": 2043,
-     "form": "WWWWL"
-    },
-    {
-     "name": "Lorenzo Musetti",
-     "country": "Italy",
-     "rating": 1871,
-     "form": "WLWWL"
-    }
-   ]
-  },
   {
    "tour": "ATP",
    "name": "Brisbane International presented by ANZ",
@@ -64621,7 +63962,7 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-30T06:37+00:00",
+   "trained_at": "2026-12-30T23:52+00:00",
    "accuracy": 66.4,
    "brier": 0.209
   },
@@ -66557,10 +65898,10 @@
    "test": {
     "n": 3771,
     "accuracy": 65.553,
-    "brier": 0.213416,
-    "loss": 0.614257
+    "brier": 0.213286,
+    "loss": 0.61397
    },
-   "test_ranked": 2365,
+   "test_ranked": 2366,
    "test_points": 2329,
    "active": [
     "Return after a long break",
