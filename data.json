@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-29T20:02+00:00",
- "today": "2026-12-29",
+ "updated": "2026-12-30T06:37+00:00",
+ "today": "2026-12-30",
  "backtest": {
   "high": {
    "threshold": 80,
-   "matches": 1323,
+   "matches": 1318,
    "share": 13.1,
-   "accuracy": 86.6
+   "accuracy": 86.8
   },
   "last100": [
    {
@@ -346,7 +346,7 @@
     "round": "Final",
     "pick": "Martin Landaluce",
     "other": "Darwin Blanch",
-    "prob": 62.6,
+    "prob": 63.6,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -401,7 +401,7 @@
     "round": "Semifinal",
     "pick": "Jan Kumstat",
     "other": "Darwin Blanch",
-    "prob": 63.8,
+    "prob": 65.8,
     "winner": "Darwin Blanch",
     "correct": false
    },
@@ -412,7 +412,7 @@
     "round": "Semifinal",
     "pick": "Rei Sakamoto",
     "other": "Martin Landaluce",
-    "prob": 55.0,
+    "prob": 52.8,
     "winner": "Martin Landaluce",
     "correct": false
    },
@@ -423,7 +423,7 @@
     "round": "Group Stage",
     "pick": "Darwin Blanch",
     "other": "Joel Josef Schwaerzler",
-    "prob": 62.3,
+    "prob": 63.4,
     "winner": "Darwin Blanch",
     "correct": true
    },
@@ -434,7 +434,7 @@
     "round": "Group Stage",
     "pick": "Martin Landaluce",
     "other": "Federico Cina",
-    "prob": 69.7,
+    "prob": 68.5,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -445,7 +445,7 @@
     "round": "Group Stage",
     "pick": "Rei Sakamoto",
     "other": "Moise Kouame",
-    "prob": 71.0,
+    "prob": 69.2,
     "winner": "Rei Sakamoto",
     "correct": true
    },
@@ -456,7 +456,7 @@
     "round": "Group Stage",
     "pick": "Jan Kumstat",
     "other": "Pierluigi Basile",
-    "prob": 81.4,
+    "prob": 83.3,
     "winner": "Jan Kumstat",
     "correct": true
    },
@@ -467,7 +467,7 @@
     "round": "Group Stage",
     "pick": "Martin Landaluce",
     "other": "Darwin Blanch",
-    "prob": 54.5,
+    "prob": 54.6,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -478,7 +478,7 @@
     "round": "Group Stage",
     "pick": "Federico Cina",
     "other": "Joel Josef Schwaerzler",
-    "prob": 69.4,
+    "prob": 71.5,
     "winner": "Joel Josef Schwaerzler",
     "correct": false
    },
@@ -489,7 +489,7 @@
     "round": "Group Stage",
     "pick": "Moise Kouame",
     "other": "Jan Kumstat",
-    "prob": 52.2,
+    "prob": 50.2,
     "winner": "Jan Kumstat",
     "correct": false
    },
@@ -500,7 +500,7 @@
     "round": "Group Stage",
     "pick": "Rei Sakamoto",
     "other": "Pierluigi Basile",
-    "prob": 83.8,
+    "prob": 84.9,
     "winner": "Rei Sakamoto",
     "correct": true
    },
@@ -511,7 +511,7 @@
     "round": "Group Stage",
     "pick": "Martin Landaluce",
     "other": "Joel Josef Schwaerzler",
-    "prob": 70.4,
+    "prob": 70.9,
     "winner": "Martin Landaluce",
     "correct": true
    },
@@ -522,7 +522,7 @@
     "round": "Group Stage",
     "pick": "Federico Cina",
     "other": "Darwin Blanch",
-    "prob": 57.0,
+    "prob": 57.7,
     "winner": "Darwin Blanch",
     "correct": false
    },
@@ -533,7 +533,7 @@
     "round": "Group Stage",
     "pick": "Rei Sakamoto",
     "other": "Jan Kumstat",
-    "prob": 80.8,
+    "prob": 81.3,
     "winner": "Jan Kumstat",
     "correct": false
    },
@@ -544,7 +544,7 @@
     "round": "Group Stage",
     "pick": "Moise Kouame",
     "other": "Pierluigi Basile",
-    "prob": 69.3,
+    "prob": 68.0,
     "winner": "Moise Kouame",
     "correct": true
    },
@@ -555,7 +555,7 @@
     "round": "Final",
     "pick": "Ipek Oz",
     "other": "Darja Semenistaja",
-    "prob": 50.5,
+    "prob": 50.6,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -599,7 +599,7 @@
     "round": "Semifinal",
     "pick": "Ipek Oz",
     "other": "Laura Pigossi",
-    "prob": 66.2,
+    "prob": 66.3,
     "winner": "Ipek Oz",
     "correct": true
    },
@@ -643,7 +643,7 @@
     "round": "Quarterfinal",
     "pick": "Julia Riera",
     "other": "Ipek Oz",
-    "prob": 67.4,
+    "prob": 67.5,
     "winner": "Ipek Oz",
     "correct": false
    },
@@ -753,7 +753,7 @@
     "round": "Round 2",
     "pick": "Abigail Rencheli",
     "other": "Diletta Cherubini",
-    "prob": 52.9,
+    "prob": 53.1,
     "winner": "Diletta Cherubini",
     "correct": false
    },
@@ -830,7 +830,7 @@
     "round": "Round 2",
     "pick": "Julia Riera",
     "other": "Carolina Alves",
-    "prob": 79.3,
+    "prob": 80.2,
     "winner": "Julia Riera",
     "correct": true
    },
@@ -962,7 +962,7 @@
     "round": "Round 1",
     "pick": "Varvara Lepchenko",
     "other": "Abigail Rencheli",
-    "prob": 66.6,
+    "prob": 65.9,
     "winner": "Abigail Rencheli",
     "correct": false
    },
@@ -1111,131 +1111,131 @@
    }
   ],
   "last100_correct": 62,
-  "from": "2025-12-29",
-  "to": "2026-12-29",
-  "matches": 10097,
-  "accuracy": 66.5,
+  "from": "2025-12-30",
+  "to": "2026-12-30",
+  "matches": 10094,
+  "accuracy": 66.4,
   "elo_only_accuracy": 64.6,
   "brier": 0.209,
   "coin_flip_brier": 0.25,
   "buckets": [
    {
     "range": "50-60%",
-    "matches": 3567,
+    "matches": 3600,
     "predicted": 54.9,
-    "actual": 54.3
+    "actual": 54.1
    },
    {
     "range": "60-70%",
-    "matches": 3033,
+    "matches": 3011,
     "predicted": 64.8,
-    "actual": 65.1
+    "actual": 65.0
    },
    {
     "range": "70-80%",
-    "matches": 2174,
+    "matches": 2165,
     "predicted": 74.5,
-    "actual": 76.1
+    "actual": 76.3
    },
    {
     "range": "80-90%",
     "matches": 1121,
     "predicted": 84.3,
-    "actual": 84.7
+    "actual": 85.1
    },
    {
     "range": "90-100%",
-    "matches": 202,
+    "matches": 197,
     "predicted": 92.7,
-    "actual": 97.0
+    "actual": 96.4
    }
   ],
-  "logloss": 0.6041,
+  "logloss": 0.604,
   "train_matches": 68755,
   "monthly": [
    {
     "key": "2026-01",
     "n": 945,
-    "acc": 65.7,
+    "acc": 66.0,
     "elo": 66.1,
-    "ll": 0.5893
+    "ll": 0.5895
    },
    {
     "key": "2026-02",
     "n": 965,
-    "acc": 67.3,
+    "acc": 67.8,
     "elo": 66.4,
-    "ll": 0.6025
+    "ll": 0.6022
    },
    {
     "key": "2026-03",
     "n": 812,
-    "acc": 65.6,
+    "acc": 66.1,
     "elo": 63.9,
-    "ll": 0.5987
+    "ll": 0.5985
    },
    {
     "key": "2026-04",
     "n": 842,
-    "acc": 67.0,
+    "acc": 66.9,
     "elo": 63.8,
-    "ll": 0.6117
+    "ll": 0.6119
    },
    {
     "key": "2026-05",
     "n": 1043,
-    "acc": 66.1,
+    "acc": 65.9,
     "elo": 63.7,
-    "ll": 0.6158
+    "ll": 0.6144
    },
    {
     "key": "2026-06",
     "n": 1121,
-    "acc": 62.7,
+    "acc": 62.4,
     "elo": 60.7,
-    "ll": 0.6346
+    "ll": 0.6336
    },
    {
     "key": "2026-07",
     "n": 980,
-    "acc": 70.2,
+    "acc": 69.3,
     "elo": 66.0,
-    "ll": 0.5885
+    "ll": 0.5896
    },
    {
     "key": "2026-08",
     "n": 944,
-    "acc": 64.7,
+    "acc": 63.9,
     "elo": 65.1,
-    "ll": 0.6183
+    "ll": 0.6186
    },
    {
     "key": "2026-09",
     "n": 908,
-    "acc": 70.0,
+    "acc": 70.4,
     "elo": 65.7,
-    "ll": 0.5726
+    "ll": 0.5727
    },
    {
     "key": "2026-10",
     "n": 1049,
-    "acc": 65.1,
+    "acc": 64.9,
     "elo": 65.1,
-    "ll": 0.6135
+    "ll": 0.6137
    },
    {
     "key": "2026-11",
-    "n": 389,
-    "acc": 70.4,
-    "elo": 65.3,
-    "ll": 0.5718
+    "n": 386,
+    "acc": 71.0,
+    "elo": 65.5,
+    "ll": 0.5716
    },
    {
     "key": "2026-12",
     "n": 99,
     "acc": 61.6,
     "elo": 63.6,
-    "ll": 0.6055
+    "ll": 0.6059
    }
   ],
   "splits": [
@@ -1243,25 +1243,25 @@
     "kind": "level",
     "key": "Grand Slam",
     "n": 1863,
-    "acc": 67.8,
+    "acc": 67.7,
     "elo": 67.3,
-    "ll": 0.583
+    "ll": 0.5827
    },
    {
     "kind": "level",
     "key": "Other events",
-    "n": 8234,
-    "acc": 66.2,
-    "elo": 64.0,
-    "ll": 0.6089
+    "n": 8231,
+    "acc": 66.1,
+    "elo": 64.1,
+    "ll": 0.6088
    },
    {
     "kind": "surface",
     "key": "clay",
-    "n": 2822,
-    "acc": 67.2,
+    "n": 2819,
+    "acc": 67.0,
     "elo": 63.3,
-    "ll": 0.6123
+    "ll": 0.612
    },
    {
     "kind": "surface",
@@ -1275,9 +1275,9 @@
     "kind": "surface",
     "key": "grass",
     "n": 1173,
-    "acc": 64.6,
+    "acc": 64.2,
     "elo": 63.5,
-    "ll": 0.6159
+    "ll": 0.6148
    },
    {
     "kind": "surface",
@@ -1285,28 +1285,28 @@
     "n": 5417,
     "acc": 66.5,
     "elo": 65.1,
-    "ll": 0.5987
+    "ll": 0.5989
    },
    {
     "kind": "surface",
     "key": "hard indoor",
     "n": 599,
-    "acc": 65.6,
+    "acc": 66.1,
     "elo": 68.3,
-    "ll": 0.6008
+    "ll": 0.6011
    },
    {
     "kind": "tour",
     "key": "ATP",
     "n": 3771,
-    "acc": 65.8,
+    "acc": 65.6,
     "elo": 64.2,
-    "ll": 0.6144
+    "ll": 0.6143
    },
    {
     "kind": "tour",
     "key": "WTA",
-    "n": 6326,
+    "n": 6323,
     "acc": 66.9,
     "elo": 64.9,
     "ll": 0.5979
@@ -1317,67 +1317,63 @@
   "ATP": [
    {
     "factor": "Strength on this surface",
-    "weight": 0.332
+    "weight": 0.325
    },
    {
     "factor": "Tour experience",
-    "weight": 0.318
+    "weight": 0.314
    },
    {
     "factor": "Age (younger = still improving)",
-    "weight": -0.299
+    "weight": -0.298
    },
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.147
+    "weight": 0.174
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.139
+    "weight": 0.141
+   },
+   {
+    "factor": "Recent tour ranking",
+    "weight": 0.132
    },
    {
     "factor": "Days since last match (rust)",
     "weight": -0.123
    },
    {
-    "factor": "Recent tour ranking",
-    "weight": 0.108
-   },
-   {
     "factor": "Grand Slam rating gap",
-    "weight": 0.103
-   },
-   {
-    "factor": "Games played, last 3 days",
-    "weight": -0.083
+    "weight": 0.102
    },
    {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.082
+    "weight": 0.085
    },
    {
     "factor": "Rating gap after a layoff",
-    "weight": -0.077
+    "weight": -0.085
    },
    {
-    "factor": "Service points won",
-    "weight": 0.069
+    "factor": "Games played, last 3 days",
+    "weight": -0.079
    },
    {
     "factor": "Record in best-of-3",
-    "weight": -0.052
-   },
-   {
-    "factor": "Rest since last match",
-    "weight": -0.051
-   },
-   {
-    "factor": "Return points won",
-    "weight": 0.049
+    "weight": -0.059
    },
    {
     "factor": "Past results at this tournament",
-    "weight": 0.048
+    "weight": 0.05
+   },
+   {
+    "factor": "Share of games won, last 20",
+    "weight": 0.047
+   },
+   {
+    "factor": "Rest since last match",
+    "weight": -0.047
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
@@ -1385,10 +1381,6 @@
    },
    {
     "factor": "Games played, last 14 days",
-    "weight": 0.037
-   },
-   {
-    "factor": "30-day form",
     "weight": 0.032
    },
    {
@@ -1396,16 +1388,12 @@
     "weight": -0.031
    },
    {
+    "factor": "30-day form",
+    "weight": 0.027
+   },
+   {
     "factor": "Rising / falling, last 60 days",
     "weight": 0.026
-   },
-   {
-    "factor": "Share of games won, last 20",
-    "weight": 0.023
-   },
-   {
-    "factor": "90-day form",
-    "weight": -0.023
    },
    {
     "factor": "Came through qualifying",
@@ -1413,23 +1401,23 @@
    },
    {
     "factor": "Form, last 10 matches",
-    "weight": 0.016
+    "weight": 0.015
    },
    {
     "factor": "Record in best-of-5",
-    "weight": 0.016
+    "weight": 0.015
    },
    {
     "factor": "Indoor record",
-    "weight": 0.016
+    "weight": 0.015
    },
    {
     "factor": "Played the day before",
-    "weight": -0.015
+    "weight": -0.013
    },
    {
     "factor": "Grand Slam record",
-    "weight": 0.013
+    "weight": 0.012
    },
    {
     "factor": "Deciding-set record",
@@ -1437,10 +1425,14 @@
    },
    {
     "factor": "Return after a long break",
-    "weight": -0.007
+    "weight": -0.008
    },
    {
-    "factor": "60-day form",
+    "factor": "90-day form",
+    "weight": -0.008
+   },
+   {
+    "factor": "90-day results vs expectation",
     "weight": -0.007
    },
    {
@@ -1452,30 +1444,38 @@
     "weight": -0.006
    },
    {
+    "factor": "60-day form",
+    "weight": -0.006
+   },
+   {
     "factor": "Strength after inactivity",
     "weight": -0.005
    },
    {
-    "factor": "90-day results vs expectation",
-    "weight": -0.004
+    "factor": "Service points won",
+    "weight": 0.0
+   },
+   {
+    "factor": "Return points won",
+    "weight": 0.0
    }
   ],
   "WTA": [
    {
     "factor": "Overall strength (Elo)",
-    "weight": 0.495
+    "weight": 0.492
    },
    {
     "factor": "Tour experience",
-    "weight": 0.365
+    "weight": 0.366
    },
    {
     "factor": "Games won vs expected, last 20",
-    "weight": 0.279
+    "weight": 0.281
    },
    {
     "factor": "Strength on this surface",
-    "weight": 0.273
+    "weight": 0.275
    },
    {
     "factor": "Age (younger = still improving)",
@@ -1483,11 +1483,11 @@
    },
    {
     "factor": "Peak rating, recent",
-    "weight": 0.205
+    "weight": 0.207
    },
    {
     "factor": "Share of games won, last 20",
-    "weight": -0.119
+    "weight": -0.121
    },
    {
     "factor": "Rating gap after a layoff",
@@ -1499,43 +1499,43 @@
    },
    {
     "factor": "Days since last match (rust)",
-    "weight": -0.086
-   },
-   {
-    "factor": "Form, last 10 matches",
-    "weight": -0.068
-   },
-   {
-    "factor": "Games played, last 14 days",
-    "weight": 0.068
+    "weight": -0.085
    },
    {
     "factor": "Rest since last match",
+    "weight": -0.066
+   },
+   {
+    "factor": "Form, last 10 matches",
     "weight": -0.065
    },
    {
-    "factor": "Games played, last 3 days",
-    "weight": -0.063
+    "factor": "Games played, last 14 days",
+    "weight": 0.065
    },
    {
-    "factor": "Came through qualifying",
-    "weight": -0.053
+    "factor": "Games played, last 3 days",
+    "weight": -0.062
    },
    {
     "factor": "Sets played last 7 days (tiredness)",
-    "weight": 0.052
+    "weight": 0.055
    },
    {
-    "factor": "Past results at this tournament",
-    "weight": 0.032
+    "factor": "Came through qualifying",
+    "weight": -0.054
    },
    {
     "factor": "Grand Slam record",
     "weight": 0.031
    },
    {
+    "factor": "Past results at this tournament",
+    "weight": 0.03
+   },
+   {
     "factor": "Games played yesterday",
-    "weight": -0.022
+    "weight": -0.023
    },
    {
     "factor": "Played the day before",
@@ -1554,15 +1554,15 @@
     "weight": -0.002
    },
    {
-    "factor": "Deciding-set record",
-    "weight": 0.001
-   },
-   {
     "factor": "Indoor record",
     "weight": -0.001
    },
    {
     "factor": "Record in best-of-5",
+    "weight": 0.0
+   },
+   {
+    "factor": "Deciding-set record",
     "weight": 0.0
    },
    {
@@ -1884,38 +1884,38 @@
     8,
     6
    ],
-   "prob_a": 61.3,
+   "prob_a": 61.2,
    "confidence": "Lean",
    "why": [
     {
      "factor": "Age (younger = still improving)",
      "favours": "a",
-     "weight": 0.29
+     "weight": 0.28
     },
     {
      "factor": "Strength on this surface",
      "favours": "a",
-     "weight": 0.28
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "b",
-     "weight": 0.15
+     "weight": 0.27
     },
     {
      "factor": "Overall strength (Elo)",
      "favours": "a",
-     "weight": 0.14
+     "weight": 0.16
     },
     {
-     "factor": "Return points won",
-     "favours": "a",
+     "factor": "Recent tour ranking",
+     "favours": "b",
+     "weight": 0.16
+    },
+    {
+     "factor": "Tour experience",
+     "favours": "b",
      "weight": 0.14
     },
     {
      "factor": "Peak rating, recent",
      "favours": "a",
-     "weight": 0.13
+     "weight": 0.14
     }
    ]
   },
@@ -2195,23 +2195,28 @@
     8,
     1
    ],
-   "prob_a": 47.6,
+   "prob_a": 49.7,
    "confidence": "Toss-up",
    "why": [
     {
      "factor": "Age (younger = still improving)",
      "favours": "b",
-     "weight": 0.7
+     "weight": 0.69
     },
     {
      "factor": "Strength on this surface",
      "favours": "a",
-     "weight": 0.45
+     "weight": 0.44
     },
     {
      "factor": "Rating gap after a layoff",
      "favours": "b",
-     "weight": 0.17
+     "weight": 0.19
+    },
+    {
+     "factor": "Overall strength (Elo)",
+     "favours": "a",
+     "weight": 0.18
     },
     {
      "factor": "Peak rating, recent",
@@ -2222,11 +2227,6 @@
      "factor": "Games won vs expected, last 20",
      "favours": "b",
      "weight": 0.16
-    },
-    {
-     "factor": "Tour experience",
-     "favours": "a",
-     "weight": 0.15
     }
    ]
   }
@@ -3967,7 +3967,7 @@
       0
      ]
     },
-    "idle": 170,
+    "idle": 171,
     "name": "Jannik Sinner",
     "country": "Italy",
     "elo": 2325,
@@ -4110,15 +4110,15 @@
       0
      ],
      "60": [
-      11,
-      11
+      10,
+      10
      ],
      "90": [
-      19,
-      20
+      18,
+      19
      ]
     },
-    "idle": 37,
+    "idle": 38,
     "name": "Carlos Alcaraz",
     "country": "Spain",
     "elo": 2254,
@@ -4126,7 +4126,7 @@
     "hard": 2197,
     "clay": 2172,
     "grass": 2054,
-    "trend": 27,
+    "trend": 25,
     "age": 23.7,
     "form": "WWWWWWWWWW",
     "last": "2026-11-22",
@@ -4269,7 +4269,7 @@
       8
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Novak Djokovic",
     "country": "Serbia",
     "elo": 2124,
@@ -4413,14 +4413,14 @@
      ],
      "60": [
       4,
-      7
+      6
      ],
      "90": [
-      13,
-      18
+      12,
+      17
      ]
     },
-    "idle": 37,
+    "idle": 38,
     "name": "Alexander Zverev",
     "country": "Germany",
     "elo": 2074,
@@ -4428,7 +4428,7 @@
     "hard": 2043,
     "clay": 2029,
     "grass": 1839,
-    "trend": 0,
+    "trend": 4,
     "age": 29.7,
     "form": "WWWLLWWWWL",
     "last": "2026-11-22",
@@ -4571,7 +4571,7 @@
       13
      ]
     },
-    "idle": 40,
+    "idle": 41,
     "name": "Arthur Fils",
     "country": "France",
     "elo": 1982,
@@ -4715,14 +4715,14 @@
      ],
      "60": [
       2,
-      6
+      5
      ],
      "90": [
       15,
       21
      ]
     },
-    "idle": 38,
+    "idle": 39,
     "name": "Daniil Medvedev",
     "country": "Russia",
     "elo": 1980,
@@ -4730,7 +4730,7 @@
     "hard": 1988,
     "clay": 1840,
     "grass": 1789,
-    "trend": -10,
+    "trend": -8,
     "age": 30.9,
     "form": "WWWWLLWLWL",
     "last": "2026-11-21",
@@ -4873,7 +4873,7 @@
       13
      ]
     },
-    "idle": 38,
+    "idle": 39,
     "name": "Ben Shelton",
     "country": "USA",
     "elo": 1978,
@@ -5017,14 +5017,14 @@
      ],
      "60": [
       6,
-      8
+      7
      ],
      "90": [
       12,
-      17
+      16
      ]
     },
-    "idle": 45,
+    "idle": 46,
     "name": "Taylor Fritz",
     "country": "USA",
     "elo": 1973,
@@ -5032,7 +5032,7 @@
     "hard": 1941,
     "clay": 1757,
     "grass": 1881,
-    "trend": 14,
+    "trend": 22,
     "age": 29.2,
     "form": "WWLWWWLWWW",
     "last": "2026-11-14",
@@ -5175,7 +5175,7 @@
       0
      ]
     },
-    "idle": 138,
+    "idle": 139,
     "name": "Jack Draper",
     "country": "Great Britain",
     "elo": 1968,
@@ -5326,7 +5326,7 @@
       14
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Tommy Paul",
     "country": "USA",
     "elo": 1952,
@@ -5469,15 +5469,15 @@
       0
      ],
      "60": [
-      1,
-      3
+      0,
+      2
      ],
      "90": [
-      9,
-      12
+      8,
+      11
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Alex de Minaur",
     "country": "Australia",
     "elo": 1949,
@@ -5485,7 +5485,7 @@
     "hard": 1934,
     "clay": 1842,
     "grass": 1850,
-    "trend": -9,
+    "trend": -13,
     "age": 27.9,
     "form": "WWWLWWWWLL",
     "last": "2026-11-04",
@@ -5628,7 +5628,7 @@
       14
      ]
     },
-    "idle": 46,
+    "idle": 47,
     "name": "Lorenzo Musetti",
     "country": "Italy",
     "elo": 1930,
@@ -5776,10 +5776,10 @@
      ],
      "90": [
       7,
-      12
+      11
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Casper Ruud",
     "country": "Norway",
     "elo": 1927,
@@ -5927,10 +5927,10 @@
      ],
      "90": [
       7,
-      14
+      13
      ]
     },
-    "idle": 40,
+    "idle": 41,
     "name": "Rafael Jodar",
     "country": "Spain",
     "elo": 1923,
@@ -6081,7 +6081,7 @@
       2
      ]
     },
-    "idle": 78,
+    "idle": 79,
     "name": "Felix Auger-Aliassime",
     "country": "Canada",
     "elo": 1922,
@@ -6224,15 +6224,15 @@
       0
      ],
      "60": [
-      1,
-      3
+      0,
+      2
      ],
      "90": [
-      10,
-      15
+      9,
+      14
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Jiri Lehecka",
     "country": "Czechia",
     "elo": 1903,
@@ -6240,7 +6240,7 @@
     "hard": 1861,
     "clay": 1776,
     "grass": 1779,
-    "trend": -15,
+    "trend": -18,
     "age": 25.1,
     "form": "WLWLWWWWLL",
     "last": "2026-11-03",
@@ -6380,10 +6380,10 @@
      ],
      "90": [
       5,
-      6
+      5
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Alejandro Davidovich Fokina",
     "country": "Spain",
     "elo": 1900,
@@ -6530,11 +6530,11 @@
       1
      ],
      "90": [
-      7,
-      10
+      6,
+      9
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Hubert Hurkacz",
     "country": "Poland",
     "elo": 1899,
@@ -6682,10 +6682,10 @@
      ],
      "90": [
       4,
-      8
+      7
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Holger Rune",
     "country": "Denmark",
     "elo": 1892,
@@ -6832,11 +6832,11 @@
       4
      ],
      "90": [
-      3,
-      9
+      2,
+      8
      ]
     },
-    "idle": 39,
+    "idle": 40,
     "name": "Frances Tiafoe",
     "country": "USA",
     "elo": 1884,
@@ -6987,7 +6987,7 @@
       0
      ]
     },
-    "idle": 135,
+    "idle": 136,
     "name": "Joao Fonseca",
     "country": "Brazil",
     "elo": 1884,
@@ -7134,11 +7134,11 @@
       0
      ],
      "90": [
-      4,
-      7
+      3,
+      6
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Jakub Mensik",
     "country": "Czechia",
     "elo": 1876,
@@ -7285,11 +7285,11 @@
       0
      ],
      "90": [
-      7,
-      10
+      6,
+      9
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Stefanos Tsitsipas",
     "country": "Greece",
     "elo": 1873,
@@ -7437,10 +7437,10 @@
      ],
      "90": [
       3,
-      5
+      4
      ]
     },
-    "idle": 67,
+    "idle": 68,
     "name": "Alexander Bublik",
     "country": "Kazakhstan",
     "elo": 1864,
@@ -7583,15 +7583,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
       8,
       12
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Valentin Vacherot",
     "country": "Monaco",
     "elo": 1863,
@@ -7599,7 +7599,7 @@
     "hard": 1821,
     "clay": 1683,
     "grass": 1542,
-    "trend": 28,
+    "trend": 8,
     "age": 28.1,
     "form": "LWLLWWWWWL",
     "last": "2026-11-03",
@@ -7739,10 +7739,10 @@
      ],
      "90": [
       3,
-      7
+      6
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Learner Tien",
     "country": "USA",
     "elo": 1861,
@@ -7886,14 +7886,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       0,
       2
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Grigor Dimitrov",
     "country": "Bulgaria",
     "elo": 1860,
@@ -7901,7 +7901,7 @@
     "hard": 1865,
     "clay": 1747,
     "grass": 1769,
-    "trend": -6,
+    "trend": 0,
     "age": 35.6,
     "form": "WLWLLWWLLL",
     "last": "2026-10-31",
@@ -8040,11 +8040,11 @@
       0
      ],
      "90": [
-      5,
-      9
+      4,
+      8
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Francisco Cerundolo",
     "country": "Argentina",
     "elo": 1848,
@@ -8192,10 +8192,10 @@
      ],
      "90": [
       3,
-      8
+      7
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Brandon Nakashima",
     "country": "USA",
     "elo": 1844,
@@ -8346,7 +8346,7 @@
       6
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Arthur Gea",
     "country": "France",
     "elo": 1842,
@@ -8493,11 +8493,11 @@
       1
      ],
      "90": [
-      2,
-      7
+      1,
+      6
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Andrey Rublev",
     "country": "Russia",
     "elo": 1840,
@@ -8645,10 +8645,10 @@
      ],
      "90": [
       6,
-      12
+      11
      ]
     },
-    "idle": 47,
+    "idle": 48,
     "name": "Alex Michelsen",
     "country": "USA",
     "elo": 1840,
@@ -8799,7 +8799,7 @@
       10
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Karen Khachanov",
     "country": "Russia",
     "elo": 1834,
@@ -8946,11 +8946,11 @@
       2
      ],
      "90": [
-      5,
-      9
+      4,
+      8
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Matteo Berrettini",
     "country": "Italy",
     "elo": 1824,
@@ -9101,7 +9101,7 @@
       4
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Daniel Merida",
     "country": "Spain",
     "elo": 1819,
@@ -9248,11 +9248,11 @@
       5
      ],
      "90": [
-      4,
-      10
+      3,
+      9
      ]
     },
-    "idle": 47,
+    "idle": 48,
     "name": "Ugo Humbert",
     "country": "France",
     "elo": 1815,
@@ -9403,7 +9403,7 @@
       1
      ]
     },
-    "idle": 81,
+    "idle": 82,
     "name": "Alexander Blockx",
     "country": "Belgium",
     "elo": 1811,
@@ -9550,11 +9550,11 @@
       0
      ],
      "90": [
-      3,
-      4
+      2,
+      3
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Denis Shapovalov",
     "country": "Canada",
     "elo": 1798,
@@ -9702,10 +9702,10 @@
      ],
      "90": [
       3,
-      9
+      8
      ]
     },
-    "idle": 39,
+    "idle": 40,
     "name": "Flavio Cobolli",
     "country": "Italy",
     "elo": 1798,
@@ -9714,7 +9714,7 @@
     "clay": 1823,
     "grass": 1721,
     "trend": -16,
-    "age": 24.6,
+    "age": 24.7,
     "form": "LLLWWLWLLL",
     "last": "2026-11-20",
     "hist": [
@@ -9848,15 +9848,15 @@
       0
      ],
      "60": [
-      4,
-      6
+      3,
+      5
      ],
      "90": [
       7,
       11
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Nuno Borges",
     "country": "Portugal",
     "elo": 1795,
@@ -9864,7 +9864,7 @@
     "hard": 1755,
     "clay": 1739,
     "grass": 1577,
-    "trend": 19,
+    "trend": 13,
     "age": 29.9,
     "form": "LWWLWLWWWL",
     "last": "2026-11-06",
@@ -10007,7 +10007,7 @@
       0
      ]
     },
-    "idle": 137,
+    "idle": 138,
     "name": "Thanasi Kokkinakis",
     "country": "Australia",
     "elo": 1794,
@@ -10158,7 +10158,7 @@
       1
      ]
     },
-    "idle": 69,
+    "idle": 70,
     "name": "Dino Prizmic",
     "country": "Croatia",
     "elo": 1794,
@@ -10306,10 +10306,10 @@
      ],
      "90": [
       3,
-      9
+      8
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Cameron Norrie",
     "country": "Great Britain",
     "elo": 1787,
@@ -10452,15 +10452,15 @@
       0
      ],
      "60": [
-      3,
-      5
+      2,
+      4
      ],
      "90": [
       6,
-      12
+      11
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Tomas Machac",
     "country": "Czechia",
     "elo": 1783,
@@ -10468,7 +10468,7 @@
     "hard": 1750,
     "clay": 1761,
     "grass": 1704,
-    "trend": 2,
+    "trend": -4,
     "age": 26.2,
     "form": "LWLWLWWWLL",
     "last": "2026-11-09",
@@ -10611,7 +10611,7 @@
       0
      ]
     },
-    "idle": 117,
+    "idle": 118,
     "name": "Gael Monfils",
     "country": "France",
     "elo": 1778,
@@ -10759,10 +10759,10 @@
      ],
      "90": [
       0,
-      1
+      0
      ]
     },
-    "idle": 89,
+    "idle": 90,
     "name": "Kei Nishikori",
     "country": "Japan",
     "elo": 1778,
@@ -10906,14 +10906,14 @@
      ],
      "60": [
       2,
-      4
+      3
      ],
      "90": [
       10,
       15
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Jan-Lennard Struff",
     "country": "Germany",
     "elo": 1773,
@@ -10921,7 +10921,7 @@
     "hard": 1717,
     "clay": 1703,
     "grass": 1665,
-    "trend": 5,
+    "trend": 7,
     "age": 36.7,
     "form": "WWLWWWLWWL",
     "last": "2026-11-05",
@@ -11056,15 +11056,15 @@
       0
      ],
      "60": [
-      3,
-      4
+      2,
+      3
      ],
      "90": [
-      6,
-      9
+      5,
+      8
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Alex Molcan",
     "country": "Slovakia",
     "elo": 1768,
@@ -11072,7 +11072,7 @@
     "hard": 1673,
     "clay": 1739,
     "grass": 1571,
-    "trend": 23,
+    "trend": 16,
     "age": 29.1,
     "form": "WWLWWLWWWL",
     "last": "2026-11-04",
@@ -11208,14 +11208,14 @@
      ],
      "60": [
       0,
-      2
+      1
      ],
      "90": [
-      4,
-      8
+      3,
+      7
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Jaume Munar",
     "country": "Spain",
     "elo": 1763,
@@ -11223,7 +11223,7 @@
     "hard": 1766,
     "clay": 1638,
     "grass": 1538,
-    "trend": -18,
+    "trend": -9,
     "age": 29.7,
     "form": "WWWWWLLWLL",
     "last": "2026-11-08",
@@ -11362,11 +11362,11 @@
       0
      ],
      "90": [
-      6,
-      9
+      5,
+      8
      ]
     },
-    "idle": 70,
+    "idle": 71,
     "name": "Roman Safiullin",
     "country": "Russia",
     "elo": 1762,
@@ -11514,10 +11514,10 @@
      ],
      "90": [
       3,
-      8
+      7
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Botic Van De Zandschulp",
     "country": "Netherlands",
     "elo": 1759,
@@ -11661,14 +11661,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       6,
-      10
+      9
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Tallon Griekspoor",
     "country": "Netherlands",
     "elo": 1758,
@@ -11676,7 +11676,7 @@
     "hard": 1761,
     "clay": 1651,
     "grass": 1659,
-    "trend": -9,
+    "trend": 0,
     "age": 30.5,
     "form": "LLWWWWWWLL",
     "last": "2026-10-31",
@@ -11815,11 +11815,11 @@
       4
      ],
      "90": [
-      5,
-      10
+      4,
+      9
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Quentin Halys",
     "country": "France",
     "elo": 1757,
@@ -11970,7 +11970,7 @@
       7
      ]
     },
-    "idle": 46,
+    "idle": 47,
     "name": "Alejandro Tabilo",
     "country": "Chile",
     "elo": 1757,
@@ -12121,7 +12121,7 @@
       2
      ]
     },
-    "idle": 71,
+    "idle": 72,
     "name": "Marin Cilic",
     "country": "Croatia",
     "elo": 1748,
@@ -12264,15 +12264,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
       3,
       5
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Benjamin Bonzi",
     "country": "France",
     "elo": 1745,
@@ -12280,7 +12280,7 @@
     "hard": 1730,
     "clay": 1514,
     "grass": 1612,
-    "trend": 14,
+    "trend": 3,
     "age": 30.6,
     "form": "WLWWLWLWWL",
     "last": "2026-11-03",
@@ -12423,7 +12423,7 @@
       4
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Arthur Rinderknech",
     "country": "France",
     "elo": 1743,
@@ -12574,7 +12574,7 @@
       1
      ]
     },
-    "idle": 83,
+    "idle": 84,
     "name": "Kamil Majchrzak",
     "country": "Poland",
     "elo": 1741,
@@ -12722,10 +12722,10 @@
      ],
      "90": [
       5,
-      11
+      10
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Zizou Bergs",
     "country": "Belgium",
     "elo": 1741,
@@ -12872,11 +12872,11 @@
       1
      ],
      "90": [
-      2,
-      7
+      1,
+      6
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Luciano Darderi",
     "country": "Italy",
     "elo": 1741,
@@ -13027,7 +13027,7 @@
       5
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Toby Samuel",
     "country": "Great Britain",
     "elo": 1741,
@@ -13143,10 +13143,10 @@
      ],
      "90": [
       2,
-      6
+      5
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Ignacio Buse",
     "country": "Peru",
     "elo": 1736,
@@ -13289,15 +13289,15 @@
       0
      ],
      "60": [
-      4,
-      7
+      3,
+      6
      ],
      "90": [
       5,
       11
      ]
     },
-    "idle": 45,
+    "idle": 46,
     "name": "Thiago Agustin Tirante",
     "country": "Argentina",
     "elo": 1735,
@@ -13305,7 +13305,7 @@
     "hard": 1674,
     "clay": 1736,
     "grass": 1412,
-    "trend": 15,
+    "trend": 7,
     "age": 25.7,
     "form": "LLLWLLWWWL",
     "last": "2026-11-14",
@@ -13448,7 +13448,7 @@
       3
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Fabian Marozsan",
     "country": "Hungary",
     "elo": 1729,
@@ -13596,10 +13596,10 @@
      ],
      "90": [
       2,
-      7
+      6
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Arthur Fery",
     "country": "Great Britain",
     "elo": 1727,
@@ -13750,7 +13750,7 @@
       0
      ]
     },
-    "idle": 121,
+    "idle": 122,
     "name": "Marton Fucsovics",
     "country": "Hungary",
     "elo": 1726,
@@ -13894,14 +13894,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       2,
       6
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Pablo Carreno Busta",
     "country": "Spain",
     "elo": 1725,
@@ -13909,7 +13909,7 @@
     "hard": 1710,
     "clay": 1714,
     "grass": 1414,
-    "trend": -9,
+    "trend": 0,
     "age": 35.5,
     "form": "LLWWLWWLLL",
     "last": "2026-10-31",
@@ -14044,15 +14044,15 @@
       0
      ],
      "60": [
-      1,
-      3
+      0,
+      2
      ],
      "90": [
       4,
       9
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Yannick Hanfmann",
     "country": "Germany",
     "elo": 1721,
@@ -14060,7 +14060,7 @@
     "hard": 1661,
     "clay": 1720,
     "grass": 1598,
-    "trend": -9,
+    "trend": -13,
     "age": 35.1,
     "form": "LWLLWWLWLL",
     "last": "2026-11-09",
@@ -14203,7 +14203,7 @@
       2
      ]
     },
-    "idle": 84,
+    "idle": 85,
     "name": "Lloyd Harris",
     "country": "South Africa",
     "elo": 1721,
@@ -14346,15 +14346,15 @@
       0
      ],
      "60": [
-      5,
-      6
+      4,
+      5
      ],
      "90": [
       6,
       11
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Rinky Hijikata",
     "country": "Australia",
     "elo": 1717,
@@ -14362,7 +14362,7 @@
     "hard": 1698,
     "clay": 1380,
     "grass": 1552,
-    "trend": 50,
+    "trend": 38,
     "age": 25.8,
     "form": "LWLLWWWWWL",
     "last": "2026-11-06",
@@ -14502,10 +14502,10 @@
      ],
      "90": [
       3,
-      8
+      7
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Tomas Martin Etcheverry",
     "country": "Argentina",
     "elo": 1714,
@@ -14514,7 +14514,7 @@
     "clay": 1738,
     "grass": 1448,
     "trend": 19,
-    "age": 27.4,
+    "age": 27.5,
     "form": "LLLLLLWWLW",
     "last": "2026-11-09",
     "hist": [
@@ -14656,7 +14656,7 @@
       3
      ]
     },
-    "idle": 83,
+    "idle": 84,
     "name": "Michael Zheng",
     "country": "USA",
     "elo": 1714,
@@ -14804,10 +14804,10 @@
      ],
      "90": [
       1,
-      6
+      5
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Mariano Navone",
     "country": "Argentina",
     "elo": 1713,
@@ -14958,7 +14958,7 @@
       3
      ]
     },
-    "idle": 67,
+    "idle": 68,
     "name": "Terence Atmane",
     "country": "France",
     "elo": 1712,
@@ -15109,7 +15109,7 @@
       0
      ]
     },
-    "idle": 117,
+    "idle": 118,
     "name": "Alexei Popyrin",
     "country": "Australia",
     "elo": 1711,
@@ -15260,7 +15260,7 @@
       4
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Corentin Moutet",
     "country": "France",
     "elo": 1706,
@@ -15411,7 +15411,7 @@
       2
      ]
     },
-    "idle": 81,
+    "idle": 82,
     "name": "Wu Yibing",
     "country": "China",
     "elo": 1705,
@@ -15562,7 +15562,7 @@
       2
      ]
     },
-    "idle": 81,
+    "idle": 82,
     "name": "Jenson Brooksby",
     "country": "USA",
     "elo": 1705,
@@ -15709,11 +15709,11 @@
       0
      ],
      "90": [
-      1,
-      2
+      0,
+      1
      ]
     },
-    "idle": 87,
+    "idle": 88,
     "name": "Shang Juncheng",
     "country": "China",
     "elo": 1703,
@@ -15864,7 +15864,7 @@
       3
      ]
     },
-    "idle": 83,
+    "idle": 84,
     "name": "Chak Lam Coleman Wong",
     "country": "Hong Kong",
     "elo": 1702,
@@ -16007,15 +16007,15 @@
       0
      ],
      "60": [
-      3,
-      5
+      2,
+      4
      ],
      "90": [
       6,
       10
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Juan Manuel Cerundolo",
     "country": "Argentina",
     "elo": 1701,
@@ -16023,7 +16023,7 @@
     "hard": 1612,
     "clay": 1726,
     "grass": 1413,
-    "trend": 5,
+    "trend": -3,
     "age": 25.1,
     "form": "WLLWWWWLWL",
     "last": "2026-11-10",
@@ -16162,11 +16162,11 @@
       1
      ],
      "90": [
-      5,
-      9
+      4,
+      8
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Kyrian Jacquet",
     "country": "France",
     "elo": 1701,
@@ -16309,15 +16309,15 @@
       0
      ],
      "60": [
-      1,
-      4
+      0,
+      3
      ],
      "90": [
-      4,
-      10
+      3,
+      9
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Adolfo Daniel Vallejo",
     "country": "Paraguay",
     "elo": 1697,
@@ -16325,7 +16325,7 @@
     "hard": 1674,
     "clay": 1627,
     "grass": 1437,
-    "trend": -22,
+    "trend": -44,
     "age": 22.7,
     "form": "WWLWLLWLLL",
     "last": "2026-11-09",
@@ -16460,15 +16460,15 @@
       0
      ],
      "60": [
-      3,
-      4
+      2,
+      3
      ],
      "90": [
       6,
       9
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Mattia Bellucci",
     "country": "Italy",
     "elo": 1696,
@@ -16476,7 +16476,7 @@
     "hard": 1639,
     "clay": 1486,
     "grass": 1718,
-    "trend": 28,
+    "trend": 11,
     "age": 25.6,
     "form": "LWWLWLWWWL",
     "last": "2026-11-04",
@@ -16619,7 +16619,7 @@
       13
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Nikoloz Basilashvili",
     "country": "Georgia",
     "elo": 1695,
@@ -16628,7 +16628,7 @@
     "clay": 1590,
     "grass": 1533,
     "trend": -2,
-    "age": 34.8,
+    "age": 34.9,
     "form": "WWWWWLWLWL",
     "last": "2026-11-08",
     "hist": [
@@ -16770,7 +16770,7 @@
       2
      ]
     },
-    "idle": 68,
+    "idle": 69,
     "name": "Raphael Collignon",
     "country": "Belgium",
     "elo": 1694,
@@ -16921,7 +16921,7 @@
       2
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Gabriel Diallo",
     "country": "Canada",
     "elo": 1693,
@@ -17072,7 +17072,7 @@
       1
      ]
     },
-    "idle": 85,
+    "idle": 86,
     "name": "Yoshihito Nishioka",
     "country": "Japan",
     "elo": 1688,
@@ -17223,7 +17223,7 @@
       5
      ]
     },
-    "idle": 69,
+    "idle": 70,
     "name": "Martin Damm",
     "country": "USA",
     "elo": 1687,
@@ -17374,7 +17374,7 @@
       3
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Hamad Medjedovic",
     "country": "Serbia",
     "elo": 1686,
@@ -17383,7 +17383,7 @@
     "clay": 1767,
     "grass": 1579,
     "trend": 0,
-    "age": 23.4,
+    "age": 23.5,
     "form": "LWLLLLLLLL",
     "last": "2026-10-24",
     "hist": [
@@ -17517,15 +17517,15 @@
       0
      ],
      "60": [
-      5,
-      7
+      4,
+      6
      ],
      "90": [
       6,
       11
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Lorenzo Sonego",
     "country": "Italy",
     "elo": 1685,
@@ -17533,7 +17533,7 @@
     "hard": 1690,
     "clay": 1545,
     "grass": 1625,
-    "trend": 17,
+    "trend": 9,
     "age": 31.6,
     "form": "LWLWWLWWWL",
     "last": "2026-11-11",
@@ -17669,14 +17669,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
-      1,
-      6
+      0,
+      5
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Jaime Faria",
     "country": "Portugal",
     "elo": 1685,
@@ -17684,7 +17684,7 @@
     "hard": 1603,
     "clay": 1726,
     "grass": 1670,
-    "trend": -18,
+    "trend": 0,
     "age": 23.4,
     "form": "WLWLWLLLLL",
     "last": "2026-10-31",
@@ -17827,7 +17827,7 @@
       3
      ]
     },
-    "idle": 80,
+    "idle": 81,
     "name": "Bu Yunchaokete",
     "country": "China",
     "elo": 1684,
@@ -17978,7 +17978,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Laslo Djere",
     "country": "Serbia",
     "elo": 1680,
@@ -18129,7 +18129,7 @@
       3
      ]
     },
-    "idle": 60,
+    "idle": 61,
     "name": "Jerome Kym",
     "country": "Switzerland",
     "elo": 1675,
@@ -18280,7 +18280,7 @@
       6
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Jacob Fearnley",
     "country": "Great Britain",
     "elo": 1674,
@@ -18431,7 +18431,7 @@
       4
      ]
     },
-    "idle": 70,
+    "idle": 71,
     "name": "Nishesh Basavareddy",
     "country": "USA",
     "elo": 1673,
@@ -18582,7 +18582,7 @@
       4
      ]
     },
-    "idle": 78,
+    "idle": 79,
     "name": "Dalibor Svrcina",
     "country": "Czechia",
     "elo": 1670,
@@ -18733,7 +18733,7 @@
       10
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Luca Van Assche",
     "country": "France",
     "elo": 1669,
@@ -18884,7 +18884,7 @@
       12
      ]
     },
-    "idle": 17,
+    "idle": 18,
     "name": "Rei Sakamoto",
     "country": "Japan",
     "elo": 1669,
@@ -19035,7 +19035,7 @@
       0
      ]
     },
-    "idle": 123,
+    "idle": 124,
     "name": "Pablo Llamas Ruiz",
     "country": "Spain",
     "elo": 1668,
@@ -19179,14 +19179,14 @@
      ],
      "60": [
       1,
-      4
+      3
      ],
      "90": [
       8,
       14
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Adrian Mannarino",
     "country": "France",
     "elo": 1665,
@@ -19194,7 +19194,7 @@
     "hard": 1680,
     "clay": 1247,
     "grass": 1631,
-    "trend": -13,
+    "trend": -9,
     "age": 38.5,
     "form": "LWWWWLLWLL",
     "last": "2026-11-10",
@@ -19337,7 +19337,7 @@
       4
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Titouan Droguet",
     "country": "France",
     "elo": 1661,
@@ -19488,7 +19488,7 @@
       1
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Michael Mmoh",
     "country": "USA",
     "elo": 1660,
@@ -19632,14 +19632,14 @@
      ],
      "60": [
       5,
-      6
+      5
      ],
      "90": [
       5,
       9
      ]
     },
-    "idle": 16,
+    "idle": 17,
     "name": "Martin Landaluce",
     "country": "Spain",
     "elo": 1658,
@@ -19647,7 +19647,7 @@
     "hard": 1654,
     "clay": 1513,
     "grass": 1485,
-    "trend": 67,
+    "trend": 76,
     "age": 21.0,
     "form": "LLLLLWWWWW",
     "last": "2026-12-13",
@@ -19782,15 +19782,15 @@
       0
      ],
      "60": [
-      2,
-      4
+      1,
+      3
      ],
      "90": [
       3,
       8
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Miomir Kecmanovic",
     "country": "Serbia",
     "elo": 1656,
@@ -19798,7 +19798,7 @@
     "hard": 1620,
     "clay": 1627,
     "grass": 1577,
-    "trend": 4,
+    "trend": -1,
     "age": 27.3,
     "form": "LLWLLLWLWL",
     "last": "2026-11-11",
@@ -19941,7 +19941,7 @@
       3
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Stan Wawrinka",
     "country": "Switzerland",
     "elo": 1654,
@@ -20092,7 +20092,7 @@
       6
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Matteo Arnaldi",
     "country": "Italy",
     "elo": 1654,
@@ -20101,7 +20101,7 @@
     "clay": 1722,
     "grass": 1449,
     "trend": -4,
-    "age": 25.8,
+    "age": 25.9,
     "form": "LLLWLWLLLL",
     "last": "2026-11-02",
     "hist": [
@@ -20243,7 +20243,7 @@
       2
      ]
     },
-    "idle": 68,
+    "idle": 69,
     "name": "David Goffin",
     "country": "Belgium",
     "elo": 1649,
@@ -20387,14 +20387,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       4,
       9
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Daniel Altmaier",
     "country": "Germany",
     "elo": 1649,
@@ -20402,7 +20402,7 @@
     "hard": 1555,
     "clay": 1662,
     "grass": 1516,
-    "trend": -6,
+    "trend": 0,
     "age": 28.3,
     "form": "LWLWWLWLLL",
     "last": "2026-10-31",
@@ -20545,7 +20545,7 @@
       0
      ]
     },
-    "idle": 140,
+    "idle": 141,
     "name": "SoonWoo Kwon",
     "country": "Korea",
     "elo": 1649,
@@ -20696,7 +20696,7 @@
       8
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Borna Gojo",
     "country": "Croatia",
     "elo": 1649,
@@ -20847,7 +20847,7 @@
       0
      ]
     },
-    "idle": 119,
+    "idle": 120,
     "name": "Francisco Comesana",
     "country": "Argentina",
     "elo": 1649,
@@ -20998,7 +20998,7 @@
       3
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Marcos Giron",
     "country": "USA",
     "elo": 1648,
@@ -21149,7 +21149,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Christopher O'Connell",
     "country": "Australia",
     "elo": 1648,
@@ -21292,15 +21292,15 @@
       0
      ],
      "60": [
-      1,
-      3
+      0,
+      2
      ],
      "90": [
       2,
-      8
+      7
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Sebastian Baez",
     "country": "Argentina",
     "elo": 1646,
@@ -21308,7 +21308,7 @@
     "hard": 1578,
     "clay": 1698,
     "grass": 1404,
-    "trend": -6,
+    "trend": -13,
     "age": 26.0,
     "form": "LLLWLLLWLL",
     "last": "2026-11-02",
@@ -21451,7 +21451,7 @@
       0
      ]
     },
-    "idle": 120,
+    "idle": 121,
     "name": "Roman Andres Burruchaga",
     "country": "Argentina",
     "elo": 1640,
@@ -21602,7 +21602,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Cristian Garin",
     "country": "Chile",
     "elo": 1637,
@@ -21753,7 +21753,7 @@
       8
      ]
     },
-    "idle": 47,
+    "idle": 48,
     "name": "Aleksandr Shevchenko",
     "country": "Kazakhstan",
     "elo": 1635,
@@ -21897,14 +21897,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       1,
       4
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Zachary Svajda",
     "country": "USA",
     "elo": 1633,
@@ -21912,7 +21912,7 @@
     "hard": 1636,
     "clay": 1429,
     "grass": 1595,
-    "trend": -9,
+    "trend": 0,
     "age": 24.1,
     "form": "LLLWLLWLLL",
     "last": "2026-10-31",
@@ -22055,7 +22055,7 @@
       4
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Giovanni Mpetshi Perricard",
     "country": "France",
     "elo": 1633,
@@ -22206,7 +22206,7 @@
       1
      ]
     },
-    "idle": 64,
+    "idle": 65,
     "name": "Dominic Stricker",
     "country": "Switzerland",
     "elo": 1629,
@@ -22357,7 +22357,7 @@
       1
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Francesco Passaro",
     "country": "Italy",
     "elo": 1628,
@@ -22508,7 +22508,7 @@
       2
      ]
     },
-    "idle": 84,
+    "idle": 85,
     "name": "Alexandre Muller",
     "country": "France",
     "elo": 1626,
@@ -22659,7 +22659,7 @@
       0
      ]
     },
-    "idle": 117,
+    "idle": 118,
     "name": "Jesper de Jong",
     "country": "Netherlands",
     "elo": 1626,
@@ -22803,14 +22803,14 @@
      ],
      "60": [
       0,
-      2
+      1
      ],
      "90": [
       2,
       7
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "James Duckworth",
     "country": "Australia",
     "elo": 1619,
@@ -22818,7 +22818,7 @@
     "hard": 1623,
     "clay": 1287,
     "grass": 1520,
-    "trend": -12,
+    "trend": -7,
     "age": 34.9,
     "form": "WLLLWWLLLL",
     "last": "2026-11-09",
@@ -22961,7 +22961,7 @@
       0
      ]
     },
-    "idle": 123,
+    "idle": 124,
     "name": "Vilius Gaubas",
     "country": "Lithuania",
     "elo": 1616,
@@ -23112,7 +23112,7 @@
       5
      ]
     },
-    "idle": 67,
+    "idle": 68,
     "name": "Clement Chidekh",
     "country": "France",
     "elo": 1615,
@@ -23239,7 +23239,7 @@
       3
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Adam Walton",
     "country": "Australia",
     "elo": 1614,
@@ -23390,7 +23390,7 @@
       0
      ]
     },
-    "idle": 123,
+    "idle": 124,
     "name": "Mackenzie McDonald",
     "country": "USA",
     "elo": 1613,
@@ -23541,7 +23541,7 @@
       1
      ]
     },
-    "idle": 83,
+    "idle": 84,
     "name": "Marco Trungelliti",
     "country": "Argentina",
     "elo": 1612,
@@ -23692,7 +23692,7 @@
       1
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Otto Virtanen",
     "country": "Finland",
     "elo": 1611,
@@ -23843,7 +23843,7 @@
       1
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Dusan Lajovic",
     "country": "Serbia",
     "elo": 1607,
@@ -23994,7 +23994,7 @@
       0
      ]
     },
-    "idle": 126,
+    "idle": 127,
     "name": "Andrea Pellegrino",
     "country": "Italy",
     "elo": 1606,
@@ -24145,7 +24145,7 @@
       0
      ]
     },
-    "idle": 126,
+    "idle": 127,
     "name": "Tristan Boyer",
     "country": "USA",
     "elo": 1606,
@@ -24296,7 +24296,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Roberto Carballes Baena",
     "country": "Spain",
     "elo": 1605,
@@ -24439,15 +24439,15 @@
       0
      ],
      "60": [
-      1,
-      2
+      0,
+      1
      ],
      "90": [
       1,
       4
      ]
     },
-    "idle": 58,
+    "idle": 59,
     "name": "Vit Kopriva",
     "country": "Czechia",
     "elo": 1602,
@@ -24455,7 +24455,7 @@
     "hard": 1494,
     "clay": 1658,
     "grass": 1525,
-    "trend": -1,
+    "trend": -10,
     "age": 29.5,
     "form": "LLLWLLLLWL",
     "last": "2026-11-01",
@@ -24591,14 +24591,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       1,
       6
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Aleksandar Kovacevic",
     "country": "USA",
     "elo": 1599,
@@ -24606,7 +24606,7 @@
     "hard": 1599,
     "clay": 1544,
     "grass": 1438,
-    "trend": -7,
+    "trend": 0,
     "age": 28.3,
     "form": "LLWLLLWLLL",
     "last": "2026-10-31",
@@ -24749,7 +24749,7 @@
       3
      ]
     },
-    "idle": 70,
+    "idle": 71,
     "name": "Clement Tabur",
     "country": "France",
     "elo": 1597,
@@ -24900,7 +24900,7 @@
       0
      ]
     },
-    "idle": 126,
+    "idle": 127,
     "name": "Sebastian Ofner",
     "country": "Austria",
     "elo": 1594,
@@ -25051,7 +25051,7 @@
       2
      ]
     },
-    "idle": 84,
+    "idle": 85,
     "name": "Shintaro Mochizuki",
     "country": "Japan",
     "elo": 1594,
@@ -25202,7 +25202,7 @@
       2
      ]
     },
-    "idle": 80,
+    "idle": 81,
     "name": "Camilo Ugo Carabelli",
     "country": "Argentina",
     "elo": 1593,
@@ -25353,7 +25353,7 @@
       0
      ]
     },
-    "idle": 119,
+    "idle": 120,
     "name": "Filip Misolic",
     "country": "Austria",
     "elo": 1593,
@@ -25504,7 +25504,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Thiago Seyboth Wild",
     "country": "Brazil",
     "elo": 1589,
@@ -25655,7 +25655,7 @@
       3
      ]
     },
-    "idle": 69,
+    "idle": 70,
     "name": "Facundo Diaz Acosta",
     "country": "Argentina",
     "elo": 1587,
@@ -25806,7 +25806,7 @@
       3
      ]
     },
-    "idle": 70,
+    "idle": 71,
     "name": "Timofey Skatov",
     "country": "Kazakhstan",
     "elo": 1587,
@@ -25950,14 +25950,14 @@
      ],
      "60": [
       0,
-      2
+      1
      ],
      "90": [
       1,
       4
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Damir Dzumhur",
     "country": "Bosnia and Herzegovina",
     "elo": 1585,
@@ -25965,7 +25965,7 @@
     "hard": 1481,
     "clay": 1603,
     "grass": 1464,
-    "trend": -17,
+    "trend": -11,
     "age": 34.6,
     "form": "WWWWLLWLLL",
     "last": "2026-11-07",
@@ -26108,7 +26108,7 @@
       0
      ]
     },
-    "idle": 170,
+    "idle": 171,
     "name": "Thiago Monteiro",
     "country": "Brazil",
     "elo": 1585,
@@ -26259,7 +26259,7 @@
       2
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Jurij Rodionov",
     "country": "Austria",
     "elo": 1585,
@@ -26407,10 +26407,10 @@
      ],
      "90": [
       1,
-      4
+      3
      ]
     },
-    "idle": 68,
+    "idle": 69,
     "name": "Sho Shimabukuro",
     "country": "Japan",
     "elo": 1585,
@@ -26561,7 +26561,7 @@
       4
      ]
     },
-    "idle": 80,
+    "idle": 81,
     "name": "Pavel Kotov",
     "country": "Russia",
     "elo": 1582,
@@ -26712,7 +26712,7 @@
       1
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Ilya Ivashka",
     "country": "Belarus",
     "elo": 1576,
@@ -26863,7 +26863,7 @@
       0
      ]
     },
-    "idle": 120,
+    "idle": 121,
     "name": "J.J. Wolf",
     "country": "USA",
     "elo": 1574,
@@ -27014,7 +27014,7 @@
       2
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Valentin Royer",
     "country": "France",
     "elo": 1573,
@@ -27150,157 +27150,6 @@
     ]
    },
    {
-    "id": "10958",
-    "windows": {
-     "30": [
-      0,
-      0
-     ],
-     "60": [
-      0,
-      0
-     ],
-     "90": [
-      0,
-      0
-     ]
-    },
-    "idle": 180,
-    "name": "Patrick Kypson",
-    "country": "USA",
-    "elo": 1570,
-    "matches": 53,
-    "hard": 1426,
-    "clay": 1511,
-    "grass": 1650,
-    "trend": 0,
-    "age": 27.2,
-    "form": "WLWLLWWLWL",
-    "last": "2026-07-02",
-    "hist": [
-     [
-      "2025-07-26",
-      1468
-     ],
-     [
-      "2025-08-05",
-      1518
-     ],
-     [
-      "2025-08-06",
-      1545
-     ],
-     [
-      "2025-08-08",
-      1515
-     ],
-     [
-      "2025-08-19",
-      1491
-     ],
-     [
-      "2026-01-04",
-      1524
-     ],
-     [
-      "2026-01-05",
-      1512
-     ],
-     [
-      "2026-01-10",
-      1493
-     ],
-     [
-      "2026-01-18",
-      1480
-     ],
-     [
-      "2026-02-07",
-      1509
-     ],
-     [
-      "2026-02-08",
-      1491
-     ],
-     [
-      "2026-02-11",
-      1478
-     ],
-     [
-      "2026-02-16",
-      1467
-     ],
-     [
-      "2026-02-22",
-      1483
-     ],
-     [
-      "2026-02-23",
-      1533
-     ],
-     [
-      "2026-02-24",
-      1569
-     ],
-     [
-      "2026-02-26",
-      1560
-     ],
-     [
-      "2026-03-02",
-      1540
-     ],
-     [
-      "2026-03-16",
-      1515
-     ],
-     [
-      "2026-04-01",
-      1506
-     ],
-     [
-      "2026-04-11",
-      1545
-     ],
-     [
-      "2026-04-12",
-      1530
-     ],
-     [
-      "2026-04-20",
-      1556
-     ],
-     [
-      "2026-04-21",
-      1544
-     ],
-     [
-      "2026-04-23",
-      1541
-     ],
-     [
-      "2026-05-04",
-      1557
-     ],
-     [
-      "2026-05-05",
-      1576
-     ],
-     [
-      "2026-05-06",
-      1554
-     ],
-     [
-      "2026-06-30",
-      1575
-     ],
-     [
-      "2026-07-02",
-      1570
-     ]
-    ]
-   },
-   {
     "id": "4029",
     "windows": {
      "30": [
@@ -27316,7 +27165,7 @@
       1
      ]
     },
-    "idle": 85,
+    "idle": 86,
     "name": "Tristan Schoolkate",
     "country": "Australia",
     "elo": 1569,
@@ -27467,7 +27316,7 @@
       6
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Remy Bertola",
     "country": "Switzerland",
     "elo": 1569,
@@ -27586,7 +27435,7 @@
       3
      ]
     },
-    "idle": 71,
+    "idle": 72,
     "name": "Aleksandar Vukic",
     "country": "Australia",
     "elo": 1567,
@@ -27737,7 +27586,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "August Holmgren",
     "country": "Denmark",
     "elo": 1566,
@@ -27872,7 +27721,7 @@
       1
      ]
     },
-    "idle": 83,
+    "idle": 84,
     "name": "Zhang Zhizhen",
     "country": "China",
     "elo": 1564,
@@ -28023,7 +27872,7 @@
       4
      ]
     },
-    "idle": 68,
+    "idle": 69,
     "name": "Pierre-Hugues Herbert",
     "country": "France",
     "elo": 1563,
@@ -28167,14 +28016,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       0,
       3
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Hugo Gaston",
     "country": "France",
     "elo": 1557,
@@ -28182,7 +28031,7 @@
     "hard": 1512,
     "clay": 1537,
     "grass": 1552,
-    "trend": -8,
+    "trend": 0,
     "age": 26.3,
     "form": "WWWLWWLLLL",
     "last": "2026-10-31",
@@ -28325,7 +28174,7 @@
       0
      ]
     },
-    "idle": 120,
+    "idle": 121,
     "name": "Tomas Barrios Vera",
     "country": "Chile",
     "elo": 1552,
@@ -28476,7 +28325,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Abdullah Shelbayh",
     "country": "Jordan",
     "elo": 1549,
@@ -28627,7 +28476,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Hugo Dellien",
     "country": "Bolivia",
     "elo": 1548,
@@ -28778,7 +28627,7 @@
       2
      ]
     },
-    "idle": 82,
+    "idle": 83,
     "name": "Nicolas Mejia",
     "country": "Colombia",
     "elo": 1546,
@@ -28929,7 +28778,7 @@
       0
      ]
     },
-    "idle": 123,
+    "idle": 124,
     "name": "Colton Smith",
     "country": "USA",
     "elo": 1546,
@@ -29080,7 +28929,7 @@
       0
      ]
     },
-    "idle": 171,
+    "idle": 172,
     "name": "Norbert Gombos",
     "country": "Slovakia",
     "elo": 1543,
@@ -29231,7 +29080,7 @@
       1
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Beibit Zhukayev",
     "country": "Kazakhstan",
     "elo": 1543,
@@ -29382,7 +29231,7 @@
       2
      ]
     },
-    "idle": 82,
+    "idle": 83,
     "name": "Bernard Tomic",
     "country": "Australia",
     "elo": 1542,
@@ -29533,7 +29382,7 @@
       4
      ]
     },
-    "idle": 71,
+    "idle": 72,
     "name": "Stefanos Sakellaridis",
     "country": "Greece",
     "elo": 1542,
@@ -29640,7 +29489,7 @@
       0
      ]
     },
-    "idle": 126,
+    "idle": 127,
     "name": "Pedro Martinez",
     "country": "Spain",
     "elo": 1539,
@@ -29791,7 +29640,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Hugo Grenier",
     "country": "France",
     "elo": 1539,
@@ -29942,7 +29791,7 @@
       1
      ]
     },
-    "idle": 85,
+    "idle": 86,
     "name": "Alex Bolt",
     "country": "Australia",
     "elo": 1538,
@@ -30093,7 +29942,7 @@
       0
      ]
     },
-    "idle": 170,
+    "idle": 171,
     "name": "Marc-Andrea Huesler",
     "country": "Switzerland",
     "elo": 1537,
@@ -30244,7 +30093,7 @@
       1
      ]
     },
-    "idle": 85,
+    "idle": 86,
     "name": "Alexis Galarneau",
     "country": "Canada",
     "elo": 1537,
@@ -30395,7 +30244,7 @@
       0
      ]
     },
-    "idle": 118,
+    "idle": 119,
     "name": "Jan Choinski",
     "country": "Great Britain",
     "elo": 1537,
@@ -30546,7 +30395,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Mark Lajal",
     "country": "Estonia",
     "elo": 1537,
@@ -30697,7 +30546,7 @@
       2
      ]
     },
-    "idle": 71,
+    "idle": 72,
     "name": "Nicolai Budkov Kjaer",
     "country": "Norway",
     "elo": 1537,
@@ -30848,7 +30697,7 @@
       1
      ]
     },
-    "idle": 85,
+    "idle": 86,
     "name": "Federico Agustin Gomez",
     "country": "Argentina",
     "elo": 1536,
@@ -30999,7 +30848,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Jack Pinnington Jones",
     "country": "Great Britain",
     "elo": 1536,
@@ -31138,7 +30987,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Elmer Moller",
     "country": "Denmark",
     "elo": 1536,
@@ -31273,7 +31122,7 @@
       2
      ]
     },
-    "idle": 84,
+    "idle": 85,
     "name": "Dane Sweeny",
     "country": "Australia",
     "elo": 1534,
@@ -31424,7 +31273,7 @@
       0
      ]
     },
-    "idle": 171,
+    "idle": 172,
     "name": "Luca Nardi",
     "country": "Italy",
     "elo": 1533,
@@ -31575,7 +31424,7 @@
       2
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Taro Daniel",
     "country": "Japan",
     "elo": 1532,
@@ -31726,7 +31575,7 @@
       2
      ]
     },
-    "idle": 84,
+    "idle": 85,
     "name": "Liam Draxl",
     "country": "Canada",
     "elo": 1530,
@@ -31877,7 +31726,7 @@
       5
      ]
     },
-    "idle": 16,
+    "idle": 17,
     "name": "Darwin Blanch",
     "country": "USA",
     "elo": 1527,
@@ -32024,7 +31873,7 @@
       2
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Elias Ymer",
     "country": "Sweden",
     "elo": 1524,
@@ -32175,7 +32024,7 @@
       9
      ]
     },
-    "idle": 18,
+    "idle": 19,
     "name": "Federico Cina",
     "country": "Italy",
     "elo": 1523,
@@ -32326,7 +32175,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Marco Cecchinato",
     "country": "Italy",
     "elo": 1520,
@@ -32477,7 +32326,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Felipe Meligeni Alves",
     "country": "Brazil",
     "elo": 1519,
@@ -32628,7 +32477,7 @@
       0
      ]
     },
-    "idle": 129,
+    "idle": 130,
     "name": "Li Tu",
     "country": "Australia",
     "elo": 1517,
@@ -32779,7 +32628,7 @@
       1
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Ugo Blanchet",
     "country": "France",
     "elo": 1517,
@@ -32930,7 +32779,7 @@
       2
      ]
     },
-    "idle": 69,
+    "idle": 70,
     "name": "Mikhail Kukushkin",
     "country": "Kazakhstan",
     "elo": 1515,
@@ -33081,7 +32930,7 @@
       2
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Luka Pavlovic",
     "country": "France",
     "elo": 1510,
@@ -33090,7 +32939,7 @@
     "clay": 1577,
     "grass": 1557,
     "trend": 0,
-    "age": 26.7,
+    "age": 26.8,
     "form": "WWLWLWLLLL",
     "last": "2026-10-17",
     "hist": [
@@ -33196,7 +33045,7 @@
       3
      ]
     },
-    "idle": 64,
+    "idle": 65,
     "name": "Lukas Neumayer",
     "country": "Austria",
     "elo": 1508,
@@ -33347,7 +33196,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Juan Pablo Varillas",
     "country": "Peru",
     "elo": 1507,
@@ -33498,7 +33347,7 @@
       0
      ]
     },
-    "idle": 127,
+    "idle": 128,
     "name": "Liam Broady",
     "country": "Great Britain",
     "elo": 1502,
@@ -33649,7 +33498,7 @@
       4
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Kimmer Coppejans",
     "country": "Belgium",
     "elo": 1499,
@@ -33800,7 +33649,7 @@
       3
      ]
     },
-    "idle": 69,
+    "idle": 70,
     "name": "Gauthier Onclin",
     "country": "Belgium",
     "elo": 1497,
@@ -33934,6 +33783,157 @@
       1497
      ]
     ]
+   },
+   {
+    "id": "10248",
+    "windows": {
+     "30": [
+      0,
+      0
+     ],
+     "60": [
+      0,
+      0
+     ],
+     "90": [
+      0,
+      0
+     ]
+    },
+    "idle": 126,
+    "name": "Henrique Rocha",
+    "country": "Portugal",
+    "elo": 1496,
+    "matches": 49,
+    "hard": 1564,
+    "clay": 1491,
+    "grass": 1451,
+    "trend": 0,
+    "age": 22.7,
+    "form": "WLLLLLWLWL",
+    "last": "2026-08-26",
+    "hist": [
+     [
+      "2025-05-27",
+      1618
+     ],
+     [
+      "2025-05-29",
+      1646
+     ],
+     [
+      "2025-05-31",
+      1615
+     ],
+     [
+      "2025-06-23",
+      1628
+     ],
+     [
+      "2025-06-25",
+      1588
+     ],
+     [
+      "2025-07-12",
+      1553
+     ],
+     [
+      "2025-07-19",
+      1527
+     ],
+     [
+      "2025-08-19",
+      1549
+     ],
+     [
+      "2025-08-21",
+      1574
+     ],
+     [
+      "2025-08-22",
+      1550
+     ],
+     [
+      "2026-01-12",
+      1562
+     ],
+     [
+      "2026-01-14",
+      1541
+     ],
+     [
+      "2026-02-21",
+      1559
+     ],
+     [
+      "2026-02-22",
+      1526
+     ],
+     [
+      "2026-03-29",
+      1547
+     ],
+     [
+      "2026-03-30",
+      1582
+     ],
+     [
+      "2026-03-31",
+      1555
+     ],
+     [
+      "2026-04-20",
+      1567
+     ],
+     [
+      "2026-04-21",
+      1547
+     ],
+     [
+      "2026-05-04",
+      1533
+     ],
+     [
+      "2026-05-19",
+      1547
+     ],
+     [
+      "2026-05-20",
+      1535
+     ],
+     [
+      "2026-06-22",
+      1507
+     ],
+     [
+      "2026-07-13",
+      1484
+     ],
+     [
+      "2026-07-20",
+      1469
+     ],
+     [
+      "2026-08-01",
+      1460
+     ],
+     [
+      "2026-08-12",
+      1488
+     ],
+     [
+      "2026-08-13",
+      1475
+     ],
+     [
+      "2026-08-25",
+      1503
+     ],
+     [
+      "2026-08-26",
+      1496
+     ]
+    ]
    }
   ],
   "WTA": [
@@ -33953,7 +33953,7 @@
       5
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Elena Rybakina",
     "country": "Kazakhstan",
     "elo": 2175,
@@ -34104,7 +34104,7 @@
       6
      ]
     },
-    "idle": 46,
+    "idle": 47,
     "name": "Aryna Sabalenka",
     "country": "Belarus",
     "elo": 2163,
@@ -34255,7 +34255,7 @@
       8
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Iga Swiatek",
     "country": "Poland",
     "elo": 2133,
@@ -34406,7 +34406,7 @@
       6
      ]
     },
-    "idle": 47,
+    "idle": 48,
     "name": "Coco Gauff",
     "country": "USA",
     "elo": 2116,
@@ -34557,7 +34557,7 @@
       11
      ]
     },
-    "idle": 44,
+    "idle": 45,
     "name": "Mirra Andreeva",
     "country": "Russia",
     "elo": 2116,
@@ -34708,7 +34708,7 @@
       5
      ]
     },
-    "idle": 45,
+    "idle": 46,
     "name": "Jessica Pegula",
     "country": "USA",
     "elo": 2084,
@@ -34859,7 +34859,7 @@
       12
      ]
     },
-    "idle": 44,
+    "idle": 45,
     "name": "Elina Svitolina",
     "country": "Ukraine",
     "elo": 2034,
@@ -35010,7 +35010,7 @@
       5
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Naomi Osaka",
     "country": "Japan",
     "elo": 2021,
@@ -35161,7 +35161,7 @@
       0
      ]
     },
-    "idle": 115,
+    "idle": 116,
     "name": "Amanda Anisimova",
     "country": "USA",
     "elo": 2014,
@@ -35312,7 +35312,7 @@
       8
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Karolina Muchova",
     "country": "Czechia",
     "elo": 2004,
@@ -35463,7 +35463,7 @@
       4
      ]
     },
-    "idle": 47,
+    "idle": 48,
     "name": "Marta Kostyuk",
     "country": "Ukraine",
     "elo": 1999,
@@ -35614,7 +35614,7 @@
       0
      ]
     },
-    "idle": 115,
+    "idle": 116,
     "name": "Madison Keys",
     "country": "USA",
     "elo": 1996,
@@ -35765,7 +35765,7 @@
       7
      ]
     },
-    "idle": 45,
+    "idle": 46,
     "name": "Linda Noskova",
     "country": "Czechia",
     "elo": 1996,
@@ -35912,11 +35912,11 @@
       0
      ],
      "90": [
-      6,
-      6
+      5,
+      5
      ]
     },
-    "idle": 79,
+    "idle": 80,
     "name": "Zheng Qinwen",
     "country": "China",
     "elo": 1994,
@@ -36059,15 +36059,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
       11,
       15
      ]
     },
-    "idle": 46,
+    "idle": 47,
     "name": "Diana Shnaider",
     "country": "Russia",
     "elo": 1982,
@@ -36075,7 +36075,7 @@
     "hard": 1948,
     "clay": 1899,
     "grass": 1661,
-    "trend": 1,
+    "trend": -3,
     "age": 22.7,
     "form": "LWWWLWWWWL",
     "last": "2026-11-13",
@@ -36218,7 +36218,7 @@
       7
      ]
     },
-    "idle": 67,
+    "idle": 68,
     "name": "Iva Jovic",
     "country": "USA",
     "elo": 1961,
@@ -36369,7 +36369,7 @@
       4
      ]
     },
-    "idle": 68,
+    "idle": 69,
     "name": "Belinda Bencic",
     "country": "Switzerland",
     "elo": 1950,
@@ -36508,19 +36508,19 @@
     "id": "7209",
     "windows": {
      "30": [
-      2,
-      3
+      1,
+      2
      ],
      "60": [
       2,
       3
      ],
      "90": [
-      9,
-      12
+      8,
+      11
      ]
     },
-    "idle": 25,
+    "idle": 26,
     "name": "Sonay Kartal",
     "country": "Great Britain",
     "elo": 1931,
@@ -36671,7 +36671,7 @@
       7
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Maja Chwalinska",
     "country": "Poland",
     "elo": 1917,
@@ -36822,7 +36822,7 @@
       0
      ]
     },
-    "idle": 113,
+    "idle": 114,
     "name": "Anna Kalinskaya",
     "country": "Russia",
     "elo": 1916,
@@ -36973,7 +36973,7 @@
       11
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Alexandra Eala",
     "country": "Philippines",
     "elo": 1910,
@@ -37124,7 +37124,7 @@
       7
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Sorana Cirstea",
     "country": "Romania",
     "elo": 1906,
@@ -37275,7 +37275,7 @@
       0
      ]
     },
-    "idle": 98,
+    "idle": 99,
     "name": "Barbora Krejcikova",
     "country": "Czechia",
     "elo": 1899,
@@ -37426,7 +37426,7 @@
       8
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Nikola Bartunkova",
     "country": "Czechia",
     "elo": 1899,
@@ -37573,11 +37573,11 @@
       0
      ],
      "90": [
-      3,
-      6
+      2,
+      5
      ]
     },
-    "idle": 60,
+    "idle": 61,
     "name": "Paula Badosa",
     "country": "Spain",
     "elo": 1898,
@@ -37728,7 +37728,7 @@
       9
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Elise Mertens",
     "country": "Belgium",
     "elo": 1897,
@@ -37871,15 +37871,15 @@
       0
      ],
      "60": [
-      1,
-      2
+      0,
+      1
      ],
      "90": [
       9,
       13
      ]
     },
-    "idle": 58,
+    "idle": 59,
     "name": "Leylah Fernandez",
     "country": "Canada",
     "elo": 1894,
@@ -37887,7 +37887,7 @@
     "hard": 1894,
     "clay": 1709,
     "grass": 1614,
-    "trend": 0,
+    "trend": -5,
     "age": 24.3,
     "form": "LWWWWLWWWL",
     "last": "2026-11-01",
@@ -38030,7 +38030,7 @@
       14
      ]
     },
-    "idle": 9,
+    "idle": 10,
     "name": "Ekaterina Alexandrova",
     "country": "Russia",
     "elo": 1889,
@@ -38181,7 +38181,7 @@
       7
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Jasmine Paolini",
     "country": "Italy",
     "elo": 1886,
@@ -38332,7 +38332,7 @@
       0
      ]
     },
-    "idle": 111,
+    "idle": 112,
     "name": "Emma Navarro",
     "country": "USA",
     "elo": 1881,
@@ -38479,11 +38479,11 @@
       0
      ],
      "90": [
-      6,
-      8
+      5,
+      7
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Katerina Siniakova",
     "country": "Czechia",
     "elo": 1878,
@@ -38634,7 +38634,7 @@
       7
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Marie Bouzkova",
     "country": "Czechia",
     "elo": 1871,
@@ -38785,7 +38785,7 @@
       7
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Jelena Ostapenko",
     "country": "Latvia",
     "elo": 1870,
@@ -38936,7 +38936,7 @@
       0
      ]
     },
-    "idle": 113,
+    "idle": 114,
     "name": "Anastasia Potapova",
     "country": "Austria",
     "elo": 1869,
@@ -38945,7 +38945,7 @@
     "clay": 1906,
     "grass": 1623,
     "trend": 0,
-    "age": 25.7,
+    "age": 25.8,
     "form": "LWLWLLWWWL",
     "last": "2026-09-07",
     "hist": [
@@ -39087,7 +39087,7 @@
       0
      ]
     },
-    "idle": 106,
+    "idle": 107,
     "name": "Taylor Townsend",
     "country": "USA",
     "elo": 1867,
@@ -39238,7 +39238,7 @@
       11
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Maria Sakkari",
     "country": "Greece",
     "elo": 1841,
@@ -39389,7 +39389,7 @@
       1
      ]
     },
-    "idle": 88,
+    "idle": 89,
     "name": "Elena-Gabriela Ruse",
     "country": "Romania",
     "elo": 1830,
@@ -39533,14 +39533,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       5,
       7
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Mia Pohankova",
     "country": "Slovakia",
     "elo": 1824,
@@ -39548,7 +39548,7 @@
     "hard": 1831,
     "clay": 1448,
     "grass": 1463,
-    "trend": -13,
+    "trend": 0,
     "age": 18.2,
     "form": "WWLWWLWWWL",
     "last": "2026-10-31",
@@ -39683,7 +39683,7 @@
       4
      ]
     },
-    "idle": 76,
+    "idle": 77,
     "name": "Catherine McNally",
     "country": "USA",
     "elo": 1823,
@@ -39834,7 +39834,7 @@
       6
      ]
     },
-    "idle": 67,
+    "idle": 68,
     "name": "Sara Bejlek",
     "country": "Czechia",
     "elo": 1822,
@@ -39977,15 +39977,15 @@
       0
      ],
      "60": [
-      1,
-      2
+      0,
+      1
      ],
      "90": [
       6,
       9
      ]
     },
-    "idle": 58,
+    "idle": 59,
     "name": "Lilli Tagger",
     "country": "Austria",
     "elo": 1822,
@@ -39993,7 +39993,7 @@
     "hard": 1786,
     "clay": 1749,
     "grass": 1421,
-    "trend": -3,
+    "trend": -21,
     "age": 18.9,
     "form": "LLWWLWWWWL",
     "last": "2026-11-01",
@@ -40136,7 +40136,7 @@
       11
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Ann Li",
     "country": "USA",
     "elo": 1814,
@@ -40279,15 +40279,15 @@
       0
      ],
      "60": [
-      11,
-      12
+      10,
+      11
      ],
      "90": [
       20,
       22
      ]
     },
-    "idle": 45,
+    "idle": 46,
     "name": "Bianca Andreescu",
     "country": "Canada",
     "elo": 1813,
@@ -40295,7 +40295,7 @@
     "hard": 1810,
     "clay": 1653,
     "grass": 1640,
-    "trend": 58,
+    "trend": 47,
     "age": 26.5,
     "form": "WWWWWLWWWW",
     "last": "2026-11-14",
@@ -40438,7 +40438,7 @@
       7
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Liudmila Samsonova",
     "country": "Russia",
     "elo": 1813,
@@ -40585,11 +40585,11 @@
       0
      ],
      "90": [
-      8,
-      12
+      7,
+      11
      ]
     },
-    "idle": 65,
+    "idle": 66,
     "name": "Ashlyn Krueger",
     "country": "USA",
     "elo": 1811,
@@ -40740,7 +40740,7 @@
       7
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Tereza Valentova",
     "country": "Czechia",
     "elo": 1811,
@@ -40891,7 +40891,7 @@
       2
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Alina Korneeva",
     "country": "Russia",
     "elo": 1811,
@@ -41042,7 +41042,7 @@
       0
      ]
     },
-    "idle": 118,
+    "idle": 119,
     "name": "Karolina Pliskova",
     "country": "Czechia",
     "elo": 1808,
@@ -41185,15 +41185,15 @@
       0
      ],
      "60": [
-      5,
-      6
+      4,
+      5
      ],
      "90": [
       8,
       10
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Alexandra Shubladze",
     "country": "Russia",
     "elo": 1806,
@@ -41201,7 +41201,7 @@
     "hard": 1791,
     "clay": 1500,
     "grass": 1450,
-    "trend": 130,
+    "trend": 117,
     "age": 21.3,
     "form": "WWWLWWWWWL",
     "last": "2026-11-07",
@@ -41296,11 +41296,11 @@
       1
      ],
      "90": [
-      4,
-      8
+      3,
+      7
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Katie Volynets",
     "country": "USA",
     "elo": 1805,
@@ -41451,7 +41451,7 @@
       8
      ]
     },
-    "idle": 64,
+    "idle": 65,
     "name": "Daria Snigur",
     "country": "Ukraine",
     "elo": 1802,
@@ -41602,7 +41602,7 @@
       1
      ]
     },
-    "idle": 88,
+    "idle": 89,
     "name": "Clara Tauson",
     "country": "Denmark",
     "elo": 1800,
@@ -41753,7 +41753,7 @@
       10
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Yulia Putintseva",
     "country": "Kazakhstan",
     "elo": 1792,
@@ -41904,7 +41904,7 @@
       10
      ]
     },
-    "idle": 23,
+    "idle": 24,
     "name": "Clara Burel",
     "country": "France",
     "elo": 1785,
@@ -42055,7 +42055,7 @@
       6
      ]
     },
-    "idle": 13,
+    "idle": 14,
     "name": "Maria Timofeeva",
     "country": "Uzbekistan",
     "elo": 1778,
@@ -42198,15 +42198,15 @@
       0
      ],
      "60": [
-      4,
-      5
+      3,
+      4
      ],
      "90": [
       11,
       16
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Aliaksandra Sasnovich",
     "country": "Belarus",
     "elo": 1776,
@@ -42214,7 +42214,7 @@
     "hard": 1773,
     "clay": 1664,
     "grass": 1603,
-    "trend": 16,
+    "trend": 14,
     "age": 32.8,
     "form": "LWWWLWWWWL",
     "last": "2026-11-06",
@@ -42353,11 +42353,11 @@
       0
      ],
      "90": [
-      2,
-      4
+      1,
+      3
      ]
     },
-    "idle": 79,
+    "idle": 80,
     "name": "Camila Osorio",
     "country": "Colombia",
     "elo": 1776,
@@ -42505,10 +42505,10 @@
      ],
      "90": [
       4,
-      8
+      7
      ]
     },
-    "idle": 64,
+    "idle": 65,
     "name": "Daria Kasatkina",
     "country": "Australia",
     "elo": 1773,
@@ -42659,7 +42659,7 @@
       8
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Katie Boulter",
     "country": "Great Britain",
     "elo": 1771,
@@ -42810,7 +42810,7 @@
       2
      ]
     },
-    "idle": 80,
+    "idle": 81,
     "name": "Peyton Stearns",
     "country": "USA",
     "elo": 1771,
@@ -42961,7 +42961,7 @@
       13
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Claire Liu",
     "country": "USA",
     "elo": 1769,
@@ -43112,7 +43112,7 @@
       0
      ]
     },
-    "idle": 120,
+    "idle": 121,
     "name": "Elisabetta Cocciaretto",
     "country": "Italy",
     "elo": 1768,
@@ -43263,7 +43263,7 @@
       3
      ]
     },
-    "idle": 70,
+    "idle": 71,
     "name": "Anhelina Kalinina",
     "country": "Ukraine",
     "elo": 1763,
@@ -43411,10 +43411,10 @@
      ],
      "90": [
       7,
-      11
+      10
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Magda Linette",
     "country": "Poland",
     "elo": 1761,
@@ -43565,7 +43565,7 @@
       0
      ]
     },
-    "idle": 121,
+    "idle": 122,
     "name": "McCartney Kessler",
     "country": "USA",
     "elo": 1761,
@@ -43716,7 +43716,7 @@
       2
      ]
     },
-    "idle": 77,
+    "idle": 78,
     "name": "Wang Xiyu",
     "country": "China",
     "elo": 1756,
@@ -43859,15 +43859,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
-      8,
-      11
+      7,
+      10
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Alina Charaeva",
     "country": "Armenia",
     "elo": 1754,
@@ -43875,7 +43875,7 @@
     "hard": 1694,
     "clay": 1721,
     "grass": 1622,
-    "trend": 2,
+    "trend": -6,
     "age": 24.6,
     "form": "WWLLWWWWWL",
     "last": "2026-11-04",
@@ -44018,7 +44018,7 @@
       3
      ]
     },
-    "idle": 78,
+    "idle": 79,
     "name": "Donna Vekic",
     "country": "Croatia",
     "elo": 1752,
@@ -44169,7 +44169,7 @@
       10
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Dayana Yastremska",
     "country": "Ukraine",
     "elo": 1752,
@@ -44320,7 +44320,7 @@
       10
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Zeynep Sonmez",
     "country": "T\u00fcrkiye",
     "elo": 1745,
@@ -44471,7 +44471,7 @@
       11
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Maya Joint",
     "country": "Australia",
     "elo": 1745,
@@ -44622,7 +44622,7 @@
       12
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Janice Tjen",
     "country": "Indonesia",
     "elo": 1745,
@@ -44631,7 +44631,7 @@
     "clay": 1522,
     "grass": 1482,
     "trend": 38,
-    "age": 24.6,
+    "age": 24.7,
     "form": "WLLWLWWWWL",
     "last": "2026-11-09",
     "hist": [
@@ -44773,7 +44773,7 @@
       7
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Viktorija Golubic",
     "country": "Switzerland",
     "elo": 1743,
@@ -44921,10 +44921,10 @@
      ],
      "90": [
       3,
-      8
+      7
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Lanlana Tararudee",
     "country": "Thailand",
     "elo": 1742,
@@ -45075,7 +45075,7 @@
       7
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Mary Stoiana",
     "country": "USA",
     "elo": 1740,
@@ -45084,7 +45084,7 @@
     "clay": 1524,
     "grass": 1676,
     "trend": -2,
-    "age": 23.6,
+    "age": 23.7,
     "form": "WWLWWWWLWL",
     "last": "2026-11-05",
     "hist": [
@@ -45222,11 +45222,11 @@
       0
      ],
      "90": [
-      2,
-      3
+      1,
+      2
      ]
     },
-    "idle": 86,
+    "idle": 87,
     "name": "Lois Boisson",
     "country": "France",
     "elo": 1738,
@@ -45370,14 +45370,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
-      8,
-      13
+      7,
+      12
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Kamilla Rakhimova",
     "country": "Uzbekistan",
     "elo": 1737,
@@ -45385,7 +45385,7 @@
     "hard": 1722,
     "clay": 1611,
     "grass": 1577,
-    "trend": -5,
+    "trend": 0,
     "age": 25.3,
     "form": "WLWWLWLWWL",
     "last": "2026-10-31",
@@ -45528,7 +45528,7 @@
       5
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Cristina Bucsa",
     "country": "Spain",
     "elo": 1736,
@@ -45679,7 +45679,7 @@
       0
      ]
     },
-    "idle": 98,
+    "idle": 99,
     "name": "Eva Lys",
     "country": "Germany",
     "elo": 1734,
@@ -45830,7 +45830,7 @@
       5
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Francesca Jones",
     "country": "Great Britain",
     "elo": 1733,
@@ -45977,11 +45977,11 @@
       0
      ],
      "90": [
-      2,
-      6
+      1,
+      5
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Kimberly Birrell",
     "country": "Australia",
     "elo": 1728,
@@ -46129,10 +46129,10 @@
      ],
      "90": [
       3,
-      6
+      5
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Robin Montgomery",
     "country": "USA",
     "elo": 1728,
@@ -46283,7 +46283,7 @@
       5
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Wang Xinyu",
     "country": "China",
     "elo": 1726,
@@ -46427,14 +46427,14 @@
      ],
      "60": [
       4,
-      6
+      5
      ],
      "90": [
       10,
-      14
+      13
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Anna Blinkova",
     "country": "France",
     "elo": 1724,
@@ -46442,7 +46442,7 @@
     "hard": 1703,
     "clay": 1586,
     "grass": 1630,
-    "trend": -8,
+    "trend": 3,
     "age": 28.3,
     "form": "LWWWLWWWWL",
     "last": "2026-11-08",
@@ -46585,7 +46585,7 @@
       2
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Mayar Sherif",
     "country": "Egypt",
     "elo": 1723,
@@ -46736,7 +46736,7 @@
       8
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Talia Gibson",
     "country": "Australia",
     "elo": 1722,
@@ -46887,7 +46887,7 @@
       4
      ]
     },
-    "idle": 76,
+    "idle": 77,
     "name": "Magdalena Frech",
     "country": "Poland",
     "elo": 1720,
@@ -47038,7 +47038,7 @@
       9
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Sinja Kraus",
     "country": "Austria",
     "elo": 1718,
@@ -47185,11 +47185,11 @@
       0
      ],
      "90": [
-      6,
-      8
+      5,
+      7
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Jessica Bouzas Maneiro",
     "country": "Spain",
     "elo": 1718,
@@ -47333,14 +47333,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       3,
       5
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Kaitlin Quevedo",
     "country": "Spain",
     "elo": 1718,
@@ -47348,7 +47348,7 @@
     "hard": 1697,
     "clay": 1652,
     "grass": 1496,
-    "trend": -17,
+    "trend": 0,
     "age": 20.9,
     "form": "WWWWWLWWWL",
     "last": "2026-10-31",
@@ -47491,7 +47491,7 @@
       9
      ]
     },
-    "idle": 26,
+    "idle": 27,
     "name": "Tatjana Maria",
     "country": "Germany",
     "elo": 1716,
@@ -47642,7 +47642,7 @@
       10
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Polina Kudermetova",
     "country": "Uzbekistan",
     "elo": 1712,
@@ -47785,15 +47785,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
       6,
       10
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Tatiana Prozorova",
     "country": "Russia",
     "elo": 1712,
@@ -47801,7 +47801,7 @@
     "hard": 1705,
     "clay": 1533,
     "grass": 1577,
-    "trend": -7,
+    "trend": -12,
     "age": 23.2,
     "form": "WLWLWWLWWL",
     "last": "2026-11-02",
@@ -47929,6 +47929,157 @@
     ]
    },
    {
+    "id": "12957",
+    "windows": {
+     "30": [
+      0,
+      0
+     ],
+     "60": [
+      6,
+      7
+     ],
+     "90": [
+      8,
+      10
+     ]
+    },
+    "idle": 33,
+    "name": "Guiomar Maristany Zuleta De Reales",
+    "country": "Spain",
+    "elo": 1711,
+    "matches": 83,
+    "hard": 1627,
+    "clay": 1690,
+    "grass": 1484,
+    "trend": 40,
+    "age": 27.9,
+    "form": "WWLWWWLWWW",
+    "last": "2026-11-27",
+    "hist": [
+     [
+      "2026-05-06",
+      1558
+     ],
+     [
+      "2026-05-08",
+      1577
+     ],
+     [
+      "2026-05-09",
+      1567
+     ],
+     [
+      "2026-05-19",
+      1582
+     ],
+     [
+      "2026-05-20",
+      1607
+     ],
+     [
+      "2026-05-22",
+      1594
+     ],
+     [
+      "2026-08-25",
+      1605
+     ],
+     [
+      "2026-08-26",
+      1589
+     ],
+     [
+      "2026-09-08",
+      1615
+     ],
+     [
+      "2026-09-10",
+      1626
+     ],
+     [
+      "2026-09-11",
+      1643
+     ],
+     [
+      "2026-09-12",
+      1623
+     ],
+     [
+      "2026-09-15",
+      1628
+     ],
+     [
+      "2026-09-17",
+      1640
+     ],
+     [
+      "2026-09-18",
+      1622
+     ],
+     [
+      "2026-09-21",
+      1635
+     ],
+     [
+      "2026-09-23",
+      1648
+     ],
+     [
+      "2026-09-25",
+      1669
+     ],
+     [
+      "2026-09-26",
+      1681
+     ],
+     [
+      "2026-09-27",
+      1663
+     ],
+     [
+      "2026-10-13",
+      1676
+     ],
+     [
+      "2026-10-14",
+      1685
+     ],
+     [
+      "2026-10-16",
+      1671
+     ],
+     [
+      "2026-11-16",
+      1686
+     ],
+     [
+      "2026-11-18",
+      1695
+     ],
+     [
+      "2026-11-20",
+      1707
+     ],
+     [
+      "2026-11-21",
+      1686
+     ],
+     [
+      "2026-11-24",
+      1697
+     ],
+     [
+      "2026-11-26",
+      1704
+     ],
+     [
+      "2026-11-27",
+      1711
+     ]
+    ]
+   },
+   {
     "id": "3332",
     "windows": {
      "30": [
@@ -47944,7 +48095,7 @@
       4
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Diane Parry",
     "country": "France",
     "elo": 1709,
@@ -48095,7 +48246,7 @@
       5
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Anna Bondar",
     "country": "Hungary",
     "elo": 1707,
@@ -48243,10 +48394,10 @@
      ],
      "90": [
       0,
-      4
+      3
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Yuliia Starodubtseva",
     "country": "Ukraine",
     "elo": 1704,
@@ -48397,7 +48548,7 @@
       0
      ]
     },
-    "idle": 102,
+    "idle": 103,
     "name": "Sloane Stephens",
     "country": "USA",
     "elo": 1703,
@@ -48548,7 +48699,7 @@
       11
      ]
     },
-    "idle": 37,
+    "idle": 38,
     "name": "Rebeka Masarova",
     "country": "Switzerland",
     "elo": 1702,
@@ -48684,157 +48835,6 @@
     ]
    },
    {
-    "id": "12957",
-    "windows": {
-     "30": [
-      0,
-      0
-     ],
-     "60": [
-      7,
-      9
-     ],
-     "90": [
-      9,
-      12
-     ]
-    },
-    "idle": 30,
-    "name": "Guiomar Maristany Zuleta De Reales",
-    "country": "Spain",
-    "elo": 1702,
-    "matches": 85,
-    "hard": 1627,
-    "clay": 1686,
-    "grass": 1484,
-    "trend": 31,
-    "age": 27.9,
-    "form": "LWWWLWWWWL",
-    "last": "2026-11-29",
-    "hist": [
-     [
-      "2026-05-09",
-      1567
-     ],
-     [
-      "2026-05-19",
-      1582
-     ],
-     [
-      "2026-05-20",
-      1607
-     ],
-     [
-      "2026-05-22",
-      1594
-     ],
-     [
-      "2026-08-25",
-      1605
-     ],
-     [
-      "2026-08-26",
-      1589
-     ],
-     [
-      "2026-09-08",
-      1615
-     ],
-     [
-      "2026-09-10",
-      1626
-     ],
-     [
-      "2026-09-11",
-      1643
-     ],
-     [
-      "2026-09-12",
-      1623
-     ],
-     [
-      "2026-09-15",
-      1628
-     ],
-     [
-      "2026-09-17",
-      1640
-     ],
-     [
-      "2026-09-18",
-      1622
-     ],
-     [
-      "2026-09-21",
-      1635
-     ],
-     [
-      "2026-09-23",
-      1648
-     ],
-     [
-      "2026-09-25",
-      1669
-     ],
-     [
-      "2026-09-26",
-      1681
-     ],
-     [
-      "2026-09-27",
-      1663
-     ],
-     [
-      "2026-10-13",
-      1676
-     ],
-     [
-      "2026-10-14",
-      1685
-     ],
-     [
-      "2026-10-16",
-      1671
-     ],
-     [
-      "2026-11-16",
-      1686
-     ],
-     [
-      "2026-11-18",
-      1695
-     ],
-     [
-      "2026-11-20",
-      1707
-     ],
-     [
-      "2026-11-21",
-      1686
-     ],
-     [
-      "2026-11-24",
-      1697
-     ],
-     [
-      "2026-11-26",
-      1704
-     ],
-     [
-      "2026-11-27",
-      1711
-     ],
-     [
-      "2026-11-28",
-      1723
-     ],
-     [
-      "2026-11-29",
-      1702
-     ]
-    ]
-   },
-   {
     "id": "6816",
     "windows": {
      "30": [
@@ -48850,7 +48850,7 @@
       11
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Antonia Ruzic",
     "country": "Croatia",
     "elo": 1697,
@@ -49001,7 +49001,7 @@
       4
      ]
     },
-    "idle": 62,
+    "idle": 63,
     "name": "Gabriela Knutson",
     "country": "Czechia",
     "elo": 1695,
@@ -49152,7 +49152,7 @@
       20
      ]
     },
-    "idle": 35,
+    "idle": 36,
     "name": "Leyre Romero Gormaz",
     "country": "Spain",
     "elo": 1690,
@@ -49303,7 +49303,7 @@
       6
      ]
     },
-    "idle": 10,
+    "idle": 11,
     "name": "Greet Minnen",
     "country": "Belgium",
     "elo": 1688,
@@ -49454,7 +49454,7 @@
       9
      ]
     },
-    "idle": 9,
+    "idle": 10,
     "name": "Joanna Garland",
     "country": "Chinese Taipei",
     "elo": 1686,
@@ -49605,7 +49605,7 @@
       10
      ]
     },
-    "idle": 34,
+    "idle": 35,
     "name": "Ariana Geerlings",
     "country": "Spain",
     "elo": 1685,
@@ -49720,7 +49720,7 @@
       6
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Rebecca Sramkova",
     "country": "Slovakia",
     "elo": 1684,
@@ -49863,15 +49863,15 @@
       4
      ],
      "60": [
-      9,
-      13
+      8,
+      12
      ],
      "90": [
       12,
       16
      ]
     },
-    "idle": 11,
+    "idle": 12,
     "name": "Alice Tubello",
     "country": "France",
     "elo": 1684,
@@ -49879,7 +49879,7 @@
     "hard": 1677,
     "clay": 1485,
     "grass": 1382,
-    "trend": 112,
+    "trend": 83,
     "age": 25.9,
     "form": "WWLWWLLWWL",
     "last": "2026-12-18",
@@ -50018,11 +50018,11 @@
       0
      ],
      "90": [
-      1,
-      2
+      0,
+      1
      ]
     },
-    "idle": 87,
+    "idle": 88,
     "name": "Zhu Lin",
     "country": "China",
     "elo": 1681,
@@ -50165,15 +50165,15 @@
       0
      ],
      "60": [
-      1,
-      2
+      0,
+      1
      ],
      "90": [
       5,
       7
      ]
     },
-    "idle": 58,
+    "idle": 59,
     "name": "Fiona Ferro",
     "country": "France",
     "elo": 1680,
@@ -50181,7 +50181,7 @@
     "hard": 1648,
     "clay": 1678,
     "grass": 1360,
-    "trend": -3,
+    "trend": -7,
     "age": 29.8,
     "form": "WLWWWLWWWL",
     "last": "2026-11-01",
@@ -50312,8 +50312,8 @@
     "id": "707",
     "windows": {
      "30": [
-      6,
-      8
+      5,
+      7
      ],
      "60": [
       6,
@@ -50324,7 +50324,7 @@
       12
      ]
     },
-    "idle": 10,
+    "idle": 11,
     "name": "Zhang Shuai",
     "country": "China",
     "elo": 1678,
@@ -50475,7 +50475,7 @@
       1
      ]
     },
-    "idle": 84,
+    "idle": 85,
     "name": "Darja Vidmanova",
     "country": "Czechia",
     "elo": 1674,
@@ -50618,15 +50618,15 @@
       0
      ],
      "60": [
-      2,
-      2
+      1,
+      1
      ],
      "90": [
-      10,
-      12
+      9,
+      11
      ]
     },
-    "idle": 58,
+    "idle": 59,
     "name": "Harriet Dart",
     "country": "Great Britain",
     "elo": 1672,
@@ -50634,7 +50634,7 @@
     "hard": 1714,
     "clay": 1331,
     "grass": 1556,
-    "trend": 21,
+    "trend": 11,
     "age": 30.4,
     "form": "WWLWWWWWWW",
     "last": "2026-11-01",
@@ -50777,7 +50777,7 @@
       3
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Jeline Vandromme",
     "country": "Belgium",
     "elo": 1670,
@@ -50912,7 +50912,7 @@
       6
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Mananchaya Sawangkaew",
     "country": "Thailand",
     "elo": 1669,
@@ -51063,7 +51063,7 @@
       7
      ]
     },
-    "idle": 33,
+    "idle": 34,
     "name": "Nadia Podoroska",
     "country": "Argentina",
     "elo": 1667,
@@ -51210,11 +51210,11 @@
       0
      ],
      "90": [
-      1,
-      2
+      0,
+      1
      ]
     },
-    "idle": 87,
+    "idle": 88,
     "name": "Storm Hunter",
     "country": "Australia",
     "elo": 1664,
@@ -51357,15 +51357,15 @@
       0
      ],
      "60": [
-      3,
-      6
+      2,
+      5
      ],
      "90": [
       8,
       13
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Julia Grabher",
     "country": "Austria",
     "elo": 1664,
@@ -51373,7 +51373,7 @@
     "hard": 1630,
     "clay": 1641,
     "grass": 1376,
-    "trend": -13,
+    "trend": -23,
     "age": 30.5,
     "form": "LWWWWLWLWL",
     "last": "2026-11-11",
@@ -51516,7 +51516,7 @@
       8
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Leolia Jeanjean",
     "country": "France",
     "elo": 1661,
@@ -51667,7 +51667,7 @@
       8
      ]
     },
-    "idle": 14,
+    "idle": 15,
     "name": "Jil Teichmann",
     "country": "Switzerland",
     "elo": 1660,
@@ -51818,7 +51818,7 @@
       0
      ]
     },
-    "idle": 120,
+    "idle": 121,
     "name": "Petra Marcinko",
     "country": "Croatia",
     "elo": 1660,
@@ -51969,7 +51969,7 @@
       14
      ]
     },
-    "idle": 15,
+    "idle": 16,
     "name": "Lucrezia Stefanini",
     "country": "Italy",
     "elo": 1657,
@@ -52116,11 +52116,11 @@
       3
      ],
      "90": [
-      5,
-      12
+      4,
+      11
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Anastasia Zakharova",
     "country": "Russia",
     "elo": 1655,
@@ -52271,7 +52271,7 @@
       3
      ]
     },
-    "idle": 80,
+    "idle": 81,
     "name": "Taylah Preston",
     "country": "Australia",
     "elo": 1653,
@@ -52422,7 +52422,7 @@
       0
      ]
     },
-    "idle": 93,
+    "idle": 94,
     "name": "Reese Brantmeier",
     "country": "USA",
     "elo": 1652,
@@ -52518,10 +52518,10 @@
      ],
      "90": [
       8,
-      13
+      12
      ]
     },
-    "idle": 60,
+    "idle": 61,
     "name": "Shi Han",
     "country": "China",
     "elo": 1651,
@@ -52672,7 +52672,7 @@
       0
      ]
     },
-    "idle": 121,
+    "idle": 122,
     "name": "Hanne Vandewinkel",
     "country": "Belgium",
     "elo": 1651,
@@ -52823,7 +52823,7 @@
       7
      ]
     },
-    "idle": 63,
+    "idle": 64,
     "name": "Dalma Galfi",
     "country": "Hungary",
     "elo": 1650,
@@ -52966,15 +52966,15 @@
       5
      ],
      "60": [
-      6,
-      8
+      5,
+      7
      ],
      "90": [
-      9,
-      13
+      8,
+      12
      ]
     },
-    "idle": 23,
+    "idle": 24,
     "name": "Aliona Falei",
     "country": "Belarus",
     "elo": 1650,
@@ -52982,7 +52982,7 @@
     "hard": 1647,
     "clay": 1451,
     "grass": 1451,
-    "trend": 93,
+    "trend": 85,
     "age": 22.8,
     "form": "WLWWLWWWWL",
     "last": "2026-12-06",
@@ -53113,8 +53113,8 @@
     "id": "16002",
     "windows": {
      "30": [
-      3,
-      4
+      2,
+      3
      ],
      "60": [
       3,
@@ -53125,7 +53125,7 @@
       11
      ]
     },
-    "idle": 24,
+    "idle": 25,
     "name": "Teodora Kostovic",
     "country": "Serbia",
     "elo": 1649,
@@ -53269,14 +53269,14 @@
      ],
      "60": [
       2,
-      5
+      4
      ],
      "90": [
       4,
       7
      ]
     },
-    "idle": 32,
+    "idle": 33,
     "name": "Alicia Herrero Linana",
     "country": "Spain",
     "elo": 1647,
@@ -53284,7 +53284,7 @@
     "hard": 1589,
     "clay": 1675,
     "grass": 1500,
-    "trend": -39,
+    "trend": -16,
     "age": 28.0,
     "form": "WLLWWLLWWL",
     "last": "2026-11-27",
@@ -53427,7 +53427,7 @@
       4
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Oleksandra Oliynykova",
     "country": "Ukraine",
     "elo": 1643,
@@ -53578,7 +53578,7 @@
       7
      ]
     },
-    "idle": 12,
+    "idle": 13,
     "name": "Sara Sorribes Tormo",
     "country": "Spain",
     "elo": 1642,
@@ -53729,7 +53729,7 @@
       6
      ]
     },
-    "idle": 34,
+    "idle": 35,
     "name": "Solana Sierra",
     "country": "Argentina",
     "elo": 1641,
@@ -53880,7 +53880,7 @@
       0
      ]
     },
-    "idle": 124,
+    "idle": 125,
     "name": "Carson Branstine",
     "country": "Canada",
     "elo": 1641,
@@ -54031,7 +54031,7 @@
       7
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Renata Zarazua",
     "country": "Mexico",
     "elo": 1640,
@@ -54174,15 +54174,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
       5,
       9
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Himeno Sakatsume",
     "country": "Japan",
     "elo": 1638,
@@ -54190,7 +54190,7 @@
     "hard": 1642,
     "clay": 1426,
     "grass": 1443,
-    "trend": 16,
+    "trend": 6,
     "age": 25.4,
     "form": "LWWWLLLWWL",
     "last": "2026-11-03",
@@ -54330,10 +54330,10 @@
      ],
      "90": [
       0,
-      3
+      2
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Panna Udvardy",
     "country": "Hungary",
     "elo": 1637,
@@ -54481,10 +54481,10 @@
      ],
      "90": [
       6,
-      10
+      9
      ]
     },
-    "idle": 48,
+    "idle": 49,
     "name": "Marina Bassols Ribera",
     "country": "Spain",
     "elo": 1637,
@@ -54632,10 +54632,10 @@
      ],
      "90": [
       1,
-      7
+      6
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Sofia Kenin",
     "country": "USA",
     "elo": 1635,
@@ -54786,7 +54786,7 @@
       3
      ]
     },
-    "idle": 81,
+    "idle": 82,
     "name": "Fiona Crawley",
     "country": "USA",
     "elo": 1635,
@@ -54917,7 +54917,7 @@
       0
      ]
     },
-    "idle": 103,
+    "idle": 104,
     "name": "Elina Avanesyan",
     "country": "Armenia",
     "elo": 1635,
@@ -55068,7 +55068,7 @@
       6
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Moyuka Uchijima",
     "country": "Japan",
     "elo": 1635,
@@ -55216,10 +55216,10 @@
      ],
      "90": [
       6,
-      9
+      8
      ]
     },
-    "idle": 39,
+    "idle": 40,
     "name": "Andrea Lazaro Garcia",
     "country": "Spain",
     "elo": 1634,
@@ -55370,7 +55370,7 @@
       4
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Lucie Havlickova",
     "country": "Czechia",
     "elo": 1631,
@@ -55518,10 +55518,10 @@
      ],
      "90": [
       4,
-      9
+      8
      ]
     },
-    "idle": 60,
+    "idle": 61,
     "name": "Alycia Parks",
     "country": "USA",
     "elo": 1630,
@@ -55672,7 +55672,7 @@
       4
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "Kayla Day",
     "country": "USA",
     "elo": 1628,
@@ -55823,7 +55823,7 @@
       8
      ]
     },
-    "idle": 50,
+    "idle": 51,
     "name": "Tamara Zidansek",
     "country": "Slovenia",
     "elo": 1628,
@@ -55974,7 +55974,7 @@
       0
      ]
     },
-    "idle": 104,
+    "idle": 105,
     "name": "Caroline Dolehide",
     "country": "USA",
     "elo": 1625,
@@ -56125,7 +56125,7 @@
       7
      ]
     },
-    "idle": 54,
+    "idle": 55,
     "name": "Simona Waltert",
     "country": "Switzerland",
     "elo": 1625,
@@ -56261,6 +56261,157 @@
     ]
    },
    {
+    "id": "5749",
+    "windows": {
+     "30": [
+      2,
+      3
+     ],
+     "60": [
+      8,
+      11
+     ],
+     "90": [
+      11,
+      15
+     ]
+    },
+    "idle": 26,
+    "name": "Julia Riera",
+    "country": "Argentina",
+    "elo": 1624,
+    "matches": 140,
+    "hard": 1559,
+    "clay": 1685,
+    "grass": 1467,
+    "trend": 39,
+    "age": 24.6,
+    "form": "WWLLWWWWWL",
+    "last": "2026-12-04",
+    "hist": [
+     [
+      "2026-05-20",
+      1598
+     ],
+     [
+      "2026-05-21",
+      1584
+     ],
+     [
+      "2026-06-23",
+      1591
+     ],
+     [
+      "2026-06-24",
+      1580
+     ],
+     [
+      "2026-07-14",
+      1597
+     ],
+     [
+      "2026-07-16",
+      1604
+     ],
+     [
+      "2026-07-17",
+      1595
+     ],
+     [
+      "2026-08-25",
+      1577
+     ],
+     [
+      "2026-09-09",
+      1596
+     ],
+     [
+      "2026-09-10",
+      1608
+     ],
+     [
+      "2026-09-11",
+      1594
+     ],
+     [
+      "2026-09-15",
+      1580
+     ],
+     [
+      "2026-09-22",
+      1557
+     ],
+     [
+      "2026-09-28",
+      1569
+     ],
+     [
+      "2026-09-30",
+      1560
+     ],
+     [
+      "2026-10-27",
+      1573
+     ],
+     [
+      "2026-10-29",
+      1587
+     ],
+     [
+      "2026-10-30",
+      1596
+     ],
+     [
+      "2026-10-31",
+      1584
+     ],
+     [
+      "2026-11-03",
+      1588
+     ],
+     [
+      "2026-11-04",
+      1607
+     ],
+     [
+      "2026-11-05",
+      1617
+     ],
+     [
+      "2026-11-06",
+      1610
+     ],
+     [
+      "2026-11-10",
+      1600
+     ],
+     [
+      "2026-11-23",
+      1609
+     ],
+     [
+      "2026-11-25",
+      1616
+     ],
+     [
+      "2026-11-27",
+      1634
+     ],
+     [
+      "2026-12-01",
+      1642
+     ],
+     [
+      "2026-12-02",
+      1647
+     ],
+     [
+      "2026-12-04",
+      1624
+     ]
+    ]
+   },
+   {
     "id": "3889",
     "windows": {
      "30": [
@@ -56276,7 +56427,7 @@
       4
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Katarzyna Kawa",
     "country": "Poland",
     "elo": 1623,
@@ -56419,15 +56570,15 @@
       0
      ],
      "60": [
-      1,
-      3
+      0,
+      2
      ],
      "90": [
       3,
       6
      ]
     },
-    "idle": 57,
+    "idle": 58,
     "name": "Carol Young Suh Lee",
     "country": "USA",
     "elo": 1623,
@@ -56435,7 +56586,7 @@
     "hard": 1593,
     "clay": 1642,
     "grass": 1410,
-    "trend": -23,
+    "trend": -33,
     "age": 25.0,
     "form": "WLLLWWLWLL",
     "last": "2026-11-02",
@@ -56578,7 +56729,7 @@
       3
      ]
     },
-    "idle": 14,
+    "idle": 15,
     "name": "Tamara Korpatsch",
     "country": "Germany",
     "elo": 1622,
@@ -56729,7 +56880,7 @@
       3
      ]
     },
-    "idle": 81,
+    "idle": 82,
     "name": "Bai Zhuoxuan",
     "country": "China",
     "elo": 1620,
@@ -56880,7 +57031,7 @@
       17
      ]
     },
-    "idle": 32,
+    "idle": 33,
     "name": "Laura Samson",
     "country": "Czechia",
     "elo": 1619,
@@ -57019,19 +57170,19 @@
     "id": "14946",
     "windows": {
      "30": [
-      2,
-      3
+      1,
+      2
      ],
      "60": [
-      3,
-      6
+      2,
+      5
      ],
      "90": [
       4,
       10
      ]
     },
-    "idle": 25,
+    "idle": 26,
     "name": "Elena Pridankina",
     "country": "Russia",
     "elo": 1617,
@@ -57039,7 +57190,7 @@
     "hard": 1553,
     "clay": 1681,
     "grass": 1477,
-    "trend": -7,
+    "trend": -19,
     "age": 21.3,
     "form": "LLWLWLLWWL",
     "last": "2026-12-04",
@@ -57182,7 +57333,7 @@
       0
      ]
     },
-    "idle": 165,
+    "idle": 166,
     "name": "Vera Zvonareva",
     "country": "Russia",
     "elo": 1615,
@@ -57333,7 +57484,7 @@
       2
      ]
     },
-    "idle": 80,
+    "idle": 81,
     "name": "Yuan Yue",
     "country": "China",
     "elo": 1615,
@@ -57484,7 +57635,7 @@
       7
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Oksana Selekhmeteva",
     "country": "Spain",
     "elo": 1613,
@@ -57620,157 +57771,6 @@
     ]
    },
    {
-    "id": "5749",
-    "windows": {
-     "30": [
-      2,
-      3
-     ],
-     "60": [
-      8,
-      13
-     ],
-     "90": [
-      11,
-      16
-     ]
-    },
-    "idle": 25,
-    "name": "Julia Riera",
-    "country": "Argentina",
-    "elo": 1609,
-    "matches": 141,
-    "hard": 1559,
-    "clay": 1660,
-    "grass": 1467,
-    "trend": 13,
-    "age": 24.6,
-    "form": "WLLWWWLWWL",
-    "last": "2026-12-04",
-    "hist": [
-     [
-      "2026-05-21",
-      1584
-     ],
-     [
-      "2026-06-23",
-      1591
-     ],
-     [
-      "2026-06-24",
-      1580
-     ],
-     [
-      "2026-07-14",
-      1597
-     ],
-     [
-      "2026-07-16",
-      1604
-     ],
-     [
-      "2026-07-17",
-      1595
-     ],
-     [
-      "2026-08-25",
-      1577
-     ],
-     [
-      "2026-09-09",
-      1596
-     ],
-     [
-      "2026-09-10",
-      1608
-     ],
-     [
-      "2026-09-11",
-      1594
-     ],
-     [
-      "2026-09-15",
-      1580
-     ],
-     [
-      "2026-09-22",
-      1557
-     ],
-     [
-      "2026-09-28",
-      1569
-     ],
-     [
-      "2026-09-30",
-      1560
-     ],
-     [
-      "2026-10-27",
-      1573
-     ],
-     [
-      "2026-10-29",
-      1587
-     ],
-     [
-      "2026-10-30",
-      1596
-     ],
-     [
-      "2026-10-31",
-      1584
-     ],
-     [
-      "2026-11-03",
-      1588
-     ],
-     [
-      "2026-11-04",
-      1607
-     ],
-     [
-      "2026-11-05",
-      1617
-     ],
-     [
-      "2026-11-06",
-      1610
-     ],
-     [
-      "2026-11-10",
-      1600
-     ],
-     [
-      "2026-11-23",
-      1609
-     ],
-     [
-      "2026-11-25",
-      1616
-     ],
-     [
-      "2026-11-27",
-      1634
-     ],
-     [
-      "2026-11-28",
-      1617
-     ],
-     [
-      "2026-12-01",
-      1626
-     ],
-     [
-      "2026-12-02",
-      1632
-     ],
-     [
-      "2026-12-04",
-      1609
-     ]
-    ]
-   },
-   {
     "id": "12287",
     "windows": {
      "30": [
@@ -57778,15 +57778,15 @@
       0
      ],
      "60": [
-      1,
-      3
+      0,
+      2
      ],
      "90": [
       5,
       11
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Emerson Jones",
     "country": "Australia",
     "elo": 1605,
@@ -57794,7 +57794,7 @@
     "hard": 1589,
     "clay": 1496,
     "grass": 1516,
-    "trend": -3,
+    "trend": -26,
     "age": 18.5,
     "form": "LWLWLWLWLL",
     "last": "2026-11-03",
@@ -57937,7 +57937,7 @@
       0
      ]
     },
-    "idle": 95,
+    "idle": 96,
     "name": "Katie Swan",
     "country": "Great Britain",
     "elo": 1603,
@@ -58080,15 +58080,15 @@
       0
      ],
      "60": [
-      4,
-      6
+      3,
+      5
      ],
      "90": [
       9,
       13
      ]
     },
-    "idle": 52,
+    "idle": 53,
     "name": "Noma Noha Akugue",
     "country": "Germany",
     "elo": 1603,
@@ -58096,7 +58096,7 @@
     "hard": 1629,
     "clay": 1526,
     "grass": 1396,
-    "trend": 24,
+    "trend": 4,
     "age": 23.1,
     "form": "LWWWWLWWWL",
     "last": "2026-11-07",
@@ -58239,7 +58239,7 @@
       9
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Martyna Kubka",
     "country": "Poland",
     "elo": 1603,
@@ -58390,7 +58390,7 @@
       2
      ]
     },
-    "idle": 26,
+    "idle": 27,
     "name": "Veronika Podrez",
     "country": "Ukraine",
     "elo": 1601,
@@ -58541,7 +58541,7 @@
       4
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Susan Bandecchi",
     "country": "Switzerland",
     "elo": 1599,
@@ -58677,157 +58677,6 @@
     ]
    },
    {
-    "id": "5878",
-    "windows": {
-     "30": [
-      0,
-      0
-     ],
-     "60": [
-      4,
-      6
-     ],
-     "90": [
-      4,
-      6
-     ]
-    },
-    "idle": 30,
-    "name": "Veronika Erjavec",
-    "country": "Slovenia",
-    "elo": 1599,
-    "matches": 130,
-    "hard": 1569,
-    "clay": 1613,
-    "grass": 1518,
-    "trend": 23,
-    "age": 27.0,
-    "form": "LLLWLWLWWW",
-    "last": "2026-11-29",
-    "hist": [
-     [
-      "2026-04-14",
-      1666
-     ],
-     [
-      "2026-04-15",
-      1650
-     ],
-     [
-      "2026-04-20",
-      1633
-     ],
-     [
-      "2026-04-28",
-      1637
-     ],
-     [
-      "2026-04-29",
-      1643
-     ],
-     [
-      "2026-05-01",
-      1649
-     ],
-     [
-      "2026-05-02",
-      1661
-     ],
-     [
-      "2026-05-03",
-      1640
-     ],
-     [
-      "2026-05-05",
-      1613
-     ],
-     [
-      "2026-05-25",
-      1612
-     ],
-     [
-      "2026-06-13",
-      1605
-     ],
-     [
-      "2026-06-20",
-      1619
-     ],
-     [
-      "2026-06-21",
-      1609
-     ],
-     [
-      "2026-06-30",
-      1601
-     ],
-     [
-      "2026-07-13",
-      1608
-     ],
-     [
-      "2026-07-15",
-      1622
-     ],
-     [
-      "2026-07-17",
-      1635
-     ],
-     [
-      "2026-07-18",
-      1617
-     ],
-     [
-      "2026-07-21",
-      1600
-     ],
-     [
-      "2026-08-11",
-      1588
-     ],
-     [
-      "2026-08-24",
-      1581
-     ],
-     [
-      "2026-08-30",
-      1579
-     ],
-     [
-      "2026-09-14",
-      1565
-     ],
-     [
-      "2026-09-22",
-      1576
-     ],
-     [
-      "2026-11-09",
-      1561
-     ],
-     [
-      "2026-11-17",
-      1569
-     ],
-     [
-      "2026-11-19",
-      1553
-     ],
-     [
-      "2026-11-24",
-      1565
-     ],
-     [
-      "2026-11-28",
-      1582
-     ],
-     [
-      "2026-11-29",
-      1599
-     ]
-    ]
-   },
-   {
     "id": "4666",
     "windows": {
      "30": [
@@ -58843,7 +58692,7 @@
       12
      ]
     },
-    "idle": 35,
+    "idle": 36,
     "name": "Lucia Bronzetti",
     "country": "Italy",
     "elo": 1598,
@@ -58994,7 +58843,7 @@
       16
      ]
     },
-    "idle": 34,
+    "idle": 35,
     "name": "Carole Monnet",
     "country": "France",
     "elo": 1598,
@@ -59145,7 +58994,7 @@
       1
      ]
     },
-    "idle": 49,
+    "idle": 50,
     "name": "Julieta Pareja",
     "country": "USA",
     "elo": 1598,
@@ -59276,7 +59125,7 @@
       6
      ]
     },
-    "idle": 72,
+    "idle": 73,
     "name": "Dominika Salkova",
     "country": "Czechia",
     "elo": 1597,
@@ -59415,8 +59264,8 @@
     "id": "8411",
     "windows": {
      "30": [
-      3,
-      5
+      2,
+      4
      ],
      "60": [
       3,
@@ -59427,7 +59276,7 @@
       9
      ]
     },
-    "idle": 11,
+    "idle": 12,
     "name": "Lisa Pigato",
     "country": "Italy",
     "elo": 1595,
@@ -59578,7 +59427,7 @@
       0
      ]
     },
-    "idle": 125,
+    "idle": 126,
     "name": "Rebecca Marino",
     "country": "Canada",
     "elo": 1594,
@@ -59717,8 +59566,8 @@
     "id": "1095",
     "windows": {
      "30": [
-      1,
-      2
+      0,
+      1
      ],
      "60": [
       6,
@@ -59729,7 +59578,7 @@
       15
      ]
     },
-    "idle": 27,
+    "idle": 28,
     "name": "Polona Hercog",
     "country": "Slovenia",
     "elo": 1592,
@@ -59880,7 +59729,7 @@
       6
      ]
     },
-    "idle": 60,
+    "idle": 61,
     "name": "Elizara Yaneva",
     "country": "Bulgaria",
     "elo": 1592,
@@ -60027,7 +59876,7 @@
       5
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Maddison Inglis",
     "country": "Australia",
     "elo": 1589,
@@ -60178,7 +60027,7 @@
       5
      ]
     },
-    "idle": 27,
+    "idle": 28,
     "name": "Mariam Bolkvadze",
     "country": "Georgia",
     "elo": 1589,
@@ -60329,7 +60178,7 @@
       5
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Elvina Kalieva",
     "country": "USA",
     "elo": 1587,
@@ -60480,7 +60329,7 @@
       0
      ]
     },
-    "idle": 168,
+    "idle": 169,
     "name": "Viktoriya Tomova",
     "country": "Bulgaria",
     "elo": 1585,
@@ -60631,7 +60480,7 @@
       4
      ]
     },
-    "idle": 73,
+    "idle": 74,
     "name": "Francesca Curmi",
     "country": "Malta",
     "elo": 1585,
@@ -60770,7 +60619,7 @@
       2
      ]
     },
-    "idle": 74,
+    "idle": 75,
     "name": "Ane Mintegi Del Olmo",
     "country": "Spain",
     "elo": 1583,
@@ -60897,7 +60746,7 @@
       2
      ]
     },
-    "idle": 12,
+    "idle": 13,
     "name": "Vendula Valdmannova",
     "country": "Czechia",
     "elo": 1581,
@@ -61028,7 +60877,7 @@
       2
      ]
     },
-    "idle": 55,
+    "idle": 56,
     "name": "Suzan Lamens",
     "country": "Netherlands",
     "elo": 1579,
@@ -61179,7 +61028,7 @@
       5
      ]
     },
-    "idle": 70,
+    "idle": 71,
     "name": "Guo Hanyu",
     "country": "China",
     "elo": 1577,
@@ -61322,15 +61171,15 @@
       0
      ],
      "60": [
-      2,
-      3
+      1,
+      2
      ],
      "90": [
-      9,
-      14
+      8,
+      13
      ]
     },
-    "idle": 56,
+    "idle": 57,
     "name": "Kyoka Okamura",
     "country": "Japan",
     "elo": 1577,
@@ -61338,7 +61187,7 @@
     "hard": 1600,
     "clay": 1380,
     "grass": 1428,
-    "trend": -1,
+    "trend": -11,
     "age": 31.2,
     "form": "WWWWLLLWWL",
     "last": "2026-11-03",
@@ -61473,15 +61322,15 @@
       4
      ],
      "60": [
-      5,
-      8
+      4,
+      7
      ],
      "90": [
       6,
       10
      ]
     },
-    "idle": 14,
+    "idle": 15,
     "name": "Weronika Falkowska",
     "country": "Poland",
     "elo": 1576,
@@ -61489,7 +61338,7 @@
     "hard": 1574,
     "clay": 1481,
     "grass": 1500,
-    "trend": 66,
+    "trend": 45,
     "age": 26.5,
     "form": "WLWWWLWWLL",
     "last": "2026-12-15",
@@ -61632,7 +61481,7 @@
       0
      ]
     },
-    "idle": 95,
+    "idle": 96,
     "name": "Anastasia Gasanova",
     "country": "Russia",
     "elo": 1575,
@@ -61783,7 +61632,7 @@
       0
      ]
     },
-    "idle": 95,
+    "idle": 96,
     "name": "Tian Fangran",
     "country": "China",
     "elo": 1575,
@@ -61875,14 +61724,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       2,
-      6
+      5
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Alevtina Ibragimova",
     "country": "Russia",
     "elo": 1575,
@@ -61890,7 +61739,7 @@
     "hard": 1520,
     "clay": 1632,
     "grass": 1500,
-    "trend": -27,
+    "trend": 0,
     "age": 21.9,
     "form": "WWLWLLWWLL",
     "last": "2026-10-31",
@@ -62033,7 +61882,7 @@
       0
      ]
     },
-    "idle": 96,
+    "idle": 97,
     "name": "Nao Hibino",
     "country": "Japan",
     "elo": 1574,
@@ -62184,7 +62033,7 @@
       0
      ]
     },
-    "idle": 119,
+    "idle": 120,
     "name": "Ella Seidel",
     "country": "Germany",
     "elo": 1573,
@@ -62335,7 +62184,7 @@
       0
      ]
     },
-    "idle": 106,
+    "idle": 107,
     "name": "Iryna Shymanovich",
     "country": "Belarus",
     "elo": 1571,
@@ -62486,7 +62335,7 @@
       1
      ]
     },
-    "idle": 78,
+    "idle": 79,
     "name": "Mona Barthel",
     "country": "Germany",
     "elo": 1570,
@@ -62637,7 +62486,7 @@
       6
      ]
     },
-    "idle": 61,
+    "idle": 62,
     "name": "Erika Andreeva",
     "country": "Russia",
     "elo": 1570,
@@ -62788,7 +62637,7 @@
       1
      ]
     },
-    "idle": 66,
+    "idle": 67,
     "name": "En-Shuo Liang",
     "country": "Chinese Taipei",
     "elo": 1569,
@@ -62939,7 +62788,7 @@
       7
      ]
     },
-    "idle": 53,
+    "idle": 54,
     "name": "Mai Hontama",
     "country": "Japan",
     "elo": 1567,
@@ -63075,6 +62924,157 @@
     ]
    },
    {
+    "id": "5878",
+    "windows": {
+     "30": [
+      0,
+      0
+     ],
+     "60": [
+      2,
+      4
+     ],
+     "90": [
+      2,
+      4
+     ]
+    },
+    "idle": 36,
+    "name": "Veronika Erjavec",
+    "country": "Slovenia",
+    "elo": 1565,
+    "matches": 128,
+    "hard": 1569,
+    "clay": 1562,
+    "grass": 1518,
+    "trend": -11,
+    "age": 27.0,
+    "form": "LLLLLWLWLW",
+    "last": "2026-11-24",
+    "hist": [
+     [
+      "2026-03-25",
+      1668
+     ],
+     [
+      "2026-03-27",
+      1655
+     ],
+     [
+      "2026-04-14",
+      1666
+     ],
+     [
+      "2026-04-15",
+      1650
+     ],
+     [
+      "2026-04-20",
+      1633
+     ],
+     [
+      "2026-04-28",
+      1637
+     ],
+     [
+      "2026-04-29",
+      1643
+     ],
+     [
+      "2026-05-01",
+      1649
+     ],
+     [
+      "2026-05-02",
+      1661
+     ],
+     [
+      "2026-05-03",
+      1640
+     ],
+     [
+      "2026-05-05",
+      1613
+     ],
+     [
+      "2026-05-25",
+      1612
+     ],
+     [
+      "2026-06-13",
+      1605
+     ],
+     [
+      "2026-06-20",
+      1619
+     ],
+     [
+      "2026-06-21",
+      1609
+     ],
+     [
+      "2026-06-30",
+      1601
+     ],
+     [
+      "2026-07-13",
+      1608
+     ],
+     [
+      "2026-07-15",
+      1622
+     ],
+     [
+      "2026-07-17",
+      1635
+     ],
+     [
+      "2026-07-18",
+      1617
+     ],
+     [
+      "2026-07-21",
+      1600
+     ],
+     [
+      "2026-08-11",
+      1588
+     ],
+     [
+      "2026-08-24",
+      1581
+     ],
+     [
+      "2026-08-30",
+      1579
+     ],
+     [
+      "2026-09-14",
+      1565
+     ],
+     [
+      "2026-09-22",
+      1576
+     ],
+     [
+      "2026-11-09",
+      1561
+     ],
+     [
+      "2026-11-17",
+      1569
+     ],
+     [
+      "2026-11-19",
+      1553
+     ],
+     [
+      "2026-11-24",
+      1565
+     ]
+    ]
+   },
+   {
     "id": "6061",
     "windows": {
      "30": [
@@ -63083,14 +63083,14 @@
      ],
      "60": [
       1,
-      4
+      3
      ],
      "90": [
       5,
       11
      ]
     },
-    "idle": 13,
+    "idle": 14,
     "name": "Elsa Jacquemot",
     "country": "France",
     "elo": 1564,
@@ -63098,7 +63098,7 @@
     "hard": 1548,
     "clay": 1540,
     "grass": 1540,
-    "trend": -15,
+    "trend": -9,
     "age": 23.7,
     "form": "WLLWWWLWLL",
     "last": "2026-12-16",
@@ -63241,7 +63241,7 @@
       3
      ]
     },
-    "idle": 36,
+    "idle": 37,
     "name": "Martina Trevisan",
     "country": "Italy",
     "elo": 1560,
@@ -63385,14 +63385,14 @@
      ],
      "60": [
       0,
-      1
+      0
      ],
      "90": [
       1,
       4
      ]
     },
-    "idle": 59,
+    "idle": 60,
     "name": "Heather Watson",
     "country": "Great Britain",
     "elo": 1558,
@@ -63400,7 +63400,7 @@
     "hard": 1520,
     "clay": 1381,
     "grass": 1586,
-    "trend": -9,
+    "trend": 0,
     "age": 34.6,
     "form": "WLLWWLLWLL",
     "last": "2026-10-31",
@@ -63543,7 +63543,7 @@
       2
      ]
     },
-    "idle": 76,
+    "idle": 77,
     "name": "Harmony Tan",
     "country": "France",
     "elo": 1558,
@@ -63690,11 +63690,11 @@
       5
      ],
      "90": [
-      6,
-      7
+      5,
+      6
      ]
     },
-    "idle": 51,
+    "idle": 52,
     "name": "Sofya Lansere",
     "country": "Russia",
     "elo": 1558,
@@ -63703,7 +63703,7 @@
     "clay": 1309,
     "grass": 1500,
     "trend": 165,
-    "age": 26.2,
+    "age": 26.3,
     "form": "LLWWLWWWWW",
     "last": "2026-11-08",
     "hist": [
@@ -64621,16 +64621,16 @@
   "model": {
    "action": "updated",
    "reason": "passed the safety check",
-   "trained_at": "2026-12-29T20:02+00:00",
-   "accuracy": 66.5,
+   "trained_at": "2026-12-30T06:37+00:00",
+   "accuracy": 66.4,
    "brier": 0.209
   },
   "graded_now": 0
  },
- "history_matches": 83784,
+ "history_matches": 83781,
  "standings": {
   "ATP": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "published": "2026-12-24",
    "source": "https://site.api.espn.com/apis/site/v2/sports/tennis/atp/rankings",
    "rows": [
@@ -65537,7 +65537,7 @@
    ]
   },
   "WTA": {
-   "checked": "2026-12-29",
+   "checked": "2026-12-30",
    "published": "2026-12-24",
    "source": "https://site.api.espn.com/apis/site/v2/sports/tennis/wta/rankings",
    "rows": [
@@ -66446,107 +66446,107 @@
  },
  "trials": {
   "ATP": {
-   "selected": "All inputs",
+   "selected": "Form, layoffs, majors and rank",
    "folds": {
     "Original": [
      [
-      0.6152749897129067,
-      0.21373417646403195,
-      0.6566084788029926
+      0.6162781775108378,
+      0.2141989702486998,
+      0.6557826520438684
      ],
      [
-      0.6232981648165724,
-      0.21755555325118675,
-      0.6397733405288721
+      0.6227727899208045,
+      0.21731373518353844,
+      0.6416576381365113
      ]
     ],
     "Form and layoffs": [
      [
-      0.6151946099228802,
-      0.2137280404818587,
-      0.6566084788029926
+      0.6161710920719551,
+      0.2141779348930784,
+      0.6547856430707877
      ],
      [
-      0.6232430622473317,
-      0.21753092693524562,
-      0.6416621694549379
+      0.6227245675285883,
+      0.21729282972673478,
+      0.643011917659805
      ]
     ],
     "Form, layoffs and majors": [
      [
-      0.6146506053856801,
-      0.21358959787276569,
-      0.6576059850374065
+      0.6156042590943863,
+      0.21403102503060467,
+      0.655284147557328
      ],
      [
-      0.6229530896737601,
-      0.21740849892084216,
-      0.6440906637884511
+      0.622448275107057,
+      0.2171744872849722,
+      0.644907908992416
      ]
     ],
     "Original plus serve and return": [
      [
-      0.6131350368242094,
-      0.21285837683908296,
-      0.6556109725685786
+      0.6141373438022087,
+      0.21332099538438815,
+      0.6537886340977069
      ],
      [
-      0.6233770559658923,
-      0.21760010134958918,
-      0.6435509983810038
+      0.6228761196962771,
+      0.21736933546049195,
+      0.6440953412784398
      ]
     ],
     "Form, layoffs, majors, serve and return": [
      [
-      0.6126169043718136,
-      0.21277429346074073,
-      0.6566084788029926
+      0.6135303416310787,
+      0.2131997953725528,
+      0.655284147557328
      ],
      [
-      0.6229759837641136,
-      0.21743759991425718,
-      0.6416621694549379
+      0.6224850309936335,
+      0.21720636351364925,
+      0.6424702058504875
      ]
     ],
     "Form, layoffs, majors and rank": [
      [
-      0.6130875697053354,
-      0.21293776964626887,
-      0.65785536159601
+      0.6140033753447903,
+      0.21336348319028556,
+      0.6557826520438684
      ],
      [
-      0.6223086666649821,
-      0.21710150808194545,
-      0.6457096600107933
+      0.6218842205253071,
+      0.21689641958676234,
+      0.6462621885157096
      ]
     ],
     "Original plus rank": [
      [
-      0.6135932444667078,
-      0.21302995983585232,
-      0.656359102244389
+      0.6144923170626018,
+      0.21344777814646537,
+      0.6550348953140578
      ],
      [
-      0.6227544982910677,
-      0.21727681766186996,
-      0.6411225040474906
+      0.6221544375027268,
+      0.21699617303022145,
+      0.6438244853737811
      ]
     ],
     "All inputs": [
      [
-      0.611779083473672,
-      0.2124060893924968,
-      0.656359102244389
+      0.6126658508426163,
+      0.2128182713480929,
+      0.6537886340977069
      ],
      [
-      0.6225948766976799,
-      0.21724037643678187,
-      0.6427415002698327
+      0.6221519216130222,
+      0.2170347646584897,
+      0.6424702058504875
      ]
     ]
    },
-   "n": 7716,
-   "points": 4781,
+   "n": 7704,
+   "points": 4779,
    "ranked": 5309,
    "original": {
     "n": 3771,
@@ -66556,9 +66556,9 @@
    },
    "test": {
     "n": 3771,
-    "accuracy": 65.792,
-    "brier": 0.213448,
-    "loss": 0.614425
+    "accuracy": 65.553,
+    "brier": 0.213416,
+    "loss": 0.614257
    },
    "test_ranked": 2365,
    "test_points": 2329,
@@ -66570,8 +66570,6 @@
     "90-day form",
     "90-day results vs expectation",
     "Grand Slam rating gap",
-    "Service points won",
-    "Return points won",
     "Recent tour ranking"
    ]
   },
@@ -66580,55 +66578,55 @@
    "folds": {
     "Original": [
      [
-      0.607947698841375,
-      0.21071059702375028,
-      0.666406858924396
+      0.6082921640842665,
+      0.2108586870253509,
+      0.6649795600545065
      ],
      [
-      0.607147926688908,
-      0.21024174552267005,
-      0.6617516432758928
+      0.6073057156438968,
+      0.21033439296868875,
+      0.6622634773295252
      ]
     ],
     "Form and layoffs": [
      [
-      0.6082258635250738,
-      0.21083910336700762,
-      0.666406858924396
+      0.6085058414993242,
+      0.2109679852875299,
+      0.6655635584971773
      ],
      [
-      0.6071185246585504,
-      0.21023154171526034,
-      0.6608633860365962
+      0.6072540288309218,
+      0.2103053806670196,
+      0.6611924312745449
      ]
     ],
     "Form, layoffs and majors": [
      [
-      0.6083073022585496,
-      0.21089690208942968,
-      0.6675759937646142
+      0.6085931281373856,
+      0.21102480436529805,
+      0.6671208876776329
      ],
      [
-      0.6070811559766154,
-      0.21024454705185464,
-      0.6622845976194706
+      0.6072442937871287,
+      0.2103246224867597,
+      0.6608354159228846
      ]
     ]
    },
-   "n": 10761,
+   "n": 10739,
    "points": 0,
    "ranked": 0,
    "original": {
-    "n": 6326,
-    "accuracy": 66.883,
-    "brier": 0.206418,
-    "loss": 0.597913
+    "n": 6323,
+    "accuracy": 66.899,
+    "brier": 0.206391,
+    "loss": 0.597854
    },
    "test": {
-    "n": 6326,
-    "accuracy": 66.883,
-    "brier": 0.206418,
-    "loss": 0.597913
+    "n": 6323,
+    "accuracy": 66.899,
+    "brier": 0.206391,
+    "loss": 0.597854
    },
    "test_ranked": 0,
    "test_points": 0,
