@@ -3540,14 +3540,14 @@
   "score": "7.0-6.0 4.0-6.0 6.0-3.0"
  },
  "188948": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T00:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Maddison Inglis",
   "b": "Aliaksandra Sasnovich",
-  "prob_a": 26.9,
+  "prob_a": 26.8,
   "market_a": null,
   "contrib": {
    "elo": -0.526,
@@ -3556,15 +3556,15 @@
    "experience": -0.293,
    "games_share": 0.188,
    "games_share_vs_expected": -0.315,
-   "elo_x_rust": 0.264,
+   "elo_x_rust": 0.259,
    "peak_elo": -0.201,
    "age": 0.137
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188949": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T00:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
@@ -3585,11 +3585,11 @@
    "peak_elo": 0.383,
    "age": 0.435
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188950": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T01:30Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
@@ -3609,18 +3609,18 @@
    "elo_x_rust": 0.039,
    "age": -0.237
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188951": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T01:30Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Lucia Bronzetti",
   "b": "Tahlia Kokkinis",
-  "prob_a": 79.3,
+  "prob_a": 79.4,
   "market_a": null,
   "contrib": {
    "elo": 0.722,
@@ -3628,7 +3628,7 @@
    "form_last10": -0.046,
    "best_of_3_skill": -0.207,
    "this_tournament": 0.03,
-   "rust": 0.098,
+   "rust": 0.103,
    "experience": 0.913,
    "games_share": -0.194,
    "games_share_vs_expected": 0.231,
@@ -3636,42 +3636,42 @@
    "peak_elo": 0.251,
    "age": -0.347
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188952": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T00:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Irina-Camelia Begu-Crivoi",
   "b": "Anastasia Zakharova",
-  "prob_a": 43.8,
+  "prob_a": 43.7,
   "market_a": null,
   "contrib": {
    "elo": 0.217,
    "form_last10": -0.031,
    "this_tournament": 0.03,
-   "rust": -0.022,
+   "rust": -0.027,
    "experience": 0.185,
    "games_share_vs_expected": -0.208,
    "elo_x_rust": -0.111,
    "peak_elo": 0.062,
    "age": -0.409
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188953": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T00:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Kayla Day",
   "b": "Jodie Burrage",
-  "prob_a": 62.7,
+  "prob_a": 62.6,
   "market_a": null,
   "contrib": {
    "elo": 0.385,
@@ -3682,36 +3682,36 @@
    "games_share_vs_expected": 0.352,
    "elo_x_rust": -0.196
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188954": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T03:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Storm Hunter",
   "b": "Zhang Shuai",
-  "prob_a": 43.1,
+  "prob_a": 42.3,
   "market_a": null,
   "contrib": {
    "elo": -0.039,
    "form_last10": 0.031,
    "best_of_3_skill": -0.021,
    "this_tournament": -0.036,
-   "rust": -0.21,
+   "rust": -0.215,
    "experience": -0.276,
    "games_share": -0.075,
    "games_share_vs_expected": 0.162,
    "age": 0.199,
-   "games_14d": -0.032
+   "games_14d": -0.059
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188955": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T03:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
@@ -3731,35 +3731,35 @@
    "elo_x_rust": -0.132,
    "peak_elo": 0.146
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188956": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T01:30Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Noma Noha Akugue",
   "b": "Anastasiia Sobolieva",
-  "prob_a": 71.4,
+  "prob_a": 71.5,
   "market_a": null,
   "contrib": {
    "elo": 0.258,
    "surface_elo": 0.278,
    "form_last10": -0.062,
    "best_of_3_skill": 0.021,
-   "rust": 0.022,
+   "rust": 0.027,
    "experience": 0.171,
    "games_share": -0.196,
    "games_share_vs_expected": 0.564,
    "elo_x_rust": -0.132
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188957": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T03:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
@@ -3777,21 +3777,21 @@
    "experience": -0.087,
    "games_share": 0.061,
    "games_share_vs_expected": -0.254,
-   "elo_x_rust": 0.052,
+   "elo_x_rust": 0.051,
    "age": -0.167
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188958": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T01:30Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Olivia Gadecki",
   "b": "Oleksandra Oliynykova",
-  "prob_a": 59.2,
+  "prob_a": 59.1,
   "market_a": null,
   "contrib": {
    "elo": -0.158,
@@ -3805,18 +3805,18 @@
    "peak_elo": -0.096,
    "age": 0.047
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  },
  "188959": {
-  "date": "2027-01-02T05:00Z",
+  "date": "2027-01-01T03:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Qualifying 1st Round",
   "surface": "hard",
   "a": "Teodora Kostovic",
   "b": "Maria Timofeeva",
-  "prob_a": 32.8,
+  "prob_a": 32.7,
   "market_a": null,
   "contrib": {
    "elo": -0.365,
@@ -3825,11 +3825,11 @@
    "rust": -0.049,
    "experience": -0.133,
    "games_share_vs_expected": -0.12,
-   "elo_x_rust": 0.084,
+   "elo_x_rust": 0.081,
    "peak_elo": -0.163,
    "age": 0.129
   },
-  "made_at": "2026-12-31T06:28+00:00",
-  "model": "2026-12-31T06:28+00:00"
+  "made_at": "2026-12-31T19:55+00:00",
+  "model": "2026-12-31T19:55+00:00"
  }
 }
