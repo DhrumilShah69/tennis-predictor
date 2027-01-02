@@ -3892,7 +3892,10 @@
    "age": -0.406
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Mary Stoiana",
+  "correct": true,
+  "score": "6.0-3.0 6.0-1.0"
  },
  "188990": {
   "date": "2027-01-01T22:00Z",
@@ -3917,7 +3920,10 @@
    "age": 0.264
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Anna Siskova",
+  "correct": false,
+  "score": "6.0-1.0 6.0-4.0"
  },
  "188993": {
   "date": "2027-01-01T22:00Z",
@@ -3944,7 +3950,10 @@
    "age": 0.183
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Guiomar Maristany Zuleta De Reales",
+  "correct": true,
+  "score": "6.0-3.0 6.0-2.0"
  },
  "188983": {
   "date": "2027-01-01T23:30Z",
@@ -3970,7 +3979,10 @@
    "age": -0.049
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Elizabeth Mandlik",
+  "correct": true,
+  "score": "7.0-6.0 6.0-3.0"
  },
  "188985": {
   "date": "2027-01-01T23:30Z",
@@ -3996,7 +4008,10 @@
    "age": 0.238
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Yeonwoo Ku",
+  "correct": false,
+  "score": "6.0-2.0 6.0-2.0"
  },
  "188986": {
   "date": "2027-01-01T23:30Z",
@@ -4021,7 +4036,10 @@
    "age": 0.075
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Mai Hontama",
+  "correct": true,
+  "score": "6.0-2.0 6.0-4.0"
  },
  "188961": {
   "date": "2027-01-02T00:00Z",
@@ -4045,7 +4063,10 @@
    "games_3d": -0.029
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Noma Noha Akugue",
+  "correct": false,
+  "score": "7.0-5.0 6.0-4.0"
  },
  "188964": {
   "date": "2027-01-02T00:00Z",
@@ -4069,7 +4090,10 @@
    "age": 0.133
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Aliaksandra Sasnovich",
+  "correct": true,
+  "score": "6.0-2.0 6.0-3.0"
  },
  "188988": {
   "date": "2027-01-02T01:00Z",
@@ -4096,7 +4120,10 @@
    "age": -0.269
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Nadia Podoroska",
+  "correct": false,
+  "score": "2.0-6.0 6.0-4.0 6.0-4.0"
  },
  "188991": {
   "date": "2027-01-02T01:00Z",
@@ -4121,7 +4148,10 @@
    "age": -0.02
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Oksana Selekhmeteva",
+  "correct": true,
+  "score": "6.0-4.0 6.0-0.0"
  },
  "188992": {
   "date": "2027-01-02T01:00Z",
@@ -4147,7 +4177,10 @@
    "age": -0.076
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Caroline Dolehide",
+  "correct": true,
+  "score": "7.0-5.0 7.0-5.0"
  },
  "188960": {
   "date": "2027-01-02T01:30Z",
@@ -4173,7 +4206,10 @@
    "games_3d": 0.021
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Lucia Bronzetti",
+  "correct": false,
+  "score": "4.0-6.0 7.0-6.0 7.0-6.0"
  },
  "188965": {
   "date": "2027-01-02T01:30Z",
@@ -4197,7 +4233,10 @@
    "games_3d": -0.038
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Kayla Day",
+  "correct": false,
+  "score": "7.0-5.0 6.0-3.0"
  },
  "188982": {
   "date": "2027-01-02T02:30Z",
@@ -4221,7 +4260,10 @@
    "age": -0.238
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Lisa Pigato",
+  "correct": false,
+  "score": "6.0-3.0 6.0-4.0"
  },
  "188984": {
   "date": "2027-01-02T02:30Z",
@@ -4247,7 +4289,10 @@
    "age": -0.38
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Aishi Das",
+  "correct": false,
+  "score": "6.0-3.0 3.0-6.0 6.0-4.0"
  },
  "188987": {
   "date": "2027-01-02T02:30Z",
@@ -4296,7 +4341,10 @@
    "games_14d": -0.029
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Zhang Shuai",
+  "correct": true,
+  "score": "6.0-4.0 6.0-3.0"
  },
  "187953": {
   "date": "2027-01-04T05:00Z",
@@ -4309,18 +4357,19 @@
   "prob_a": 45.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.076,
+   "elo": -0.075,
    "surface_elo": -0.048,
-   "form_last10": -0.032,
-   "best_of_3_skill": -0.056,
-   "this_tournament": 0.027,
-   "games_share": 0.069,
-   "games_share_vs_expected": -0.119,
-   "elo_x_rust": 0.039,
-   "peak_elo": -0.033
+   "form_last10": -0.03,
+   "best_of_3_skill": -0.057,
+   "this_tournament": 0.026,
+   "games_share": 0.07,
+   "games_share_vs_expected": -0.12,
+   "elo_x_rust": 0.038,
+   "peak_elo": -0.033,
+   "age": 0.02
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187954": {
   "date": "2027-01-04T05:00Z",
@@ -4330,24 +4379,24 @@
   "surface": "hard",
   "a": "Katie Boulter",
   "b": "Tatjana Maria",
-  "prob_a": 55.4,
+  "prob_a": 55.5,
   "market_a": null,
   "contrib": {
-   "elo": 0.158,
-   "surface_elo": 0.244,
-   "form_last10": 0.032,
-   "best_of_3_skill": -0.027,
-   "this_tournament": 0.031,
-   "rust": -0.134,
-   "experience": -0.149,
-   "games_share": 0.21,
-   "games_share_vs_expected": -0.49,
-   "elo_x_rust": -0.081,
-   "peak_elo": 0.102,
-   "age": 0.32
+   "elo": 0.156,
+   "surface_elo": 0.246,
+   "form_last10": 0.03,
+   "best_of_3_skill": -0.028,
+   "this_tournament": 0.029,
+   "rust": -0.128,
+   "experience": -0.15,
+   "games_share": 0.211,
+   "games_share_vs_expected": -0.494,
+   "elo_x_rust": -0.079,
+   "peak_elo": 0.103,
+   "age": 0.323
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187958": {
   "date": "2027-01-04T05:00Z",
@@ -4357,44 +4406,44 @@
   "surface": "hard",
   "a": "Liudmila Samsonova",
   "b": "Ann Li",
-  "prob_a": 43.5,
+  "prob_a": 43.4,
   "market_a": null,
   "contrib": {
-   "surface_elo": -0.043,
-   "form_last10": 0.064,
+   "surface_elo": -0.044,
+   "form_last10": 0.061,
    "experience": 0.051,
    "games_share": 0.049,
-   "games_share_vs_expected": -0.37,
+   "games_share_vs_expected": -0.372,
    "peak_elo": 0.034,
    "age": -0.058
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187963": {
-  "date": "2027-01-03T05:00Z",
+  "date": "2027-01-03T02:00Z",
   "tour": "WTA",
   "event": "Brisbane International presented by ANZ",
   "round": "Round 1",
   "surface": "hard",
   "a": "Kimberly Birrell",
   "b": "Ashlyn Krueger",
-  "prob_a": 38.1,
+  "prob_a": 38.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.237,
+   "elo": -0.234,
    "surface_elo": -0.051,
-   "form_last10": 0.032,
+   "form_last10": 0.03,
    "best_of_3_skill": 0.037,
-   "this_tournament": 0.05,
-   "games_share": 0.089,
-   "games_share_vs_expected": -0.281,
-   "elo_x_rust": 0.121,
-   "peak_elo": -0.02,
-   "age": -0.214
+   "this_tournament": 0.048,
+   "games_share": 0.09,
+   "games_share_vs_expected": -0.283,
+   "elo_x_rust": 0.118,
+   "peak_elo": -0.021,
+   "age": -0.216
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187965": {
   "date": "2027-01-04T05:00Z",
@@ -4404,21 +4453,21 @@
   "surface": "hard",
   "a": "Anhelina Kalinina",
   "b": "Jasmine Paolini",
-  "prob_a": 35.4,
+  "prob_a": 35.2,
   "market_a": null,
   "contrib": {
-   "elo": -0.352,
-   "surface_elo": -0.291,
-   "form_last10": 0.064,
-   "best_of_3_skill": 0.052,
+   "elo": -0.347,
+   "surface_elo": -0.292,
+   "form_last10": 0.061,
+   "best_of_3_skill": 0.053,
    "experience": -0.075,
    "games_share_vs_expected": -0.071,
-   "elo_x_rust": 0.18,
-   "peak_elo": -0.176,
+   "elo_x_rust": 0.175,
+   "peak_elo": -0.178,
    "age": 0.039
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187971": {
   "date": "2027-01-03T05:00Z",
@@ -4428,22 +4477,22 @@
   "surface": "hard",
   "a": "Magdalena Frech",
   "b": "Nikola Bartunkova",
-  "prob_a": 38.6,
+  "prob_a": 38.4,
   "market_a": null,
   "contrib": {
-   "elo": -0.51,
-   "surface_elo": -0.193,
-   "form_last10": 0.064,
-   "best_of_3_skill": 0.143,
-   "experience": 0.315,
-   "games_share": 0.158,
-   "games_share_vs_expected": -0.169,
-   "elo_x_rust": 0.261,
-   "peak_elo": -0.238,
-   "age": -0.292
+   "elo": -0.502,
+   "surface_elo": -0.194,
+   "form_last10": 0.061,
+   "best_of_3_skill": 0.146,
+   "experience": 0.316,
+   "games_share": 0.159,
+   "games_share_vs_expected": -0.17,
+   "elo_x_rust": 0.253,
+   "peak_elo": -0.241,
+   "age": -0.295
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187973": {
   "date": "2027-01-04T05:00Z",
@@ -4456,20 +4505,20 @@
   "prob_a": 47.8,
   "market_a": null,
   "contrib": {
-   "elo": -0.192,
+   "elo": -0.189,
    "surface_elo": -0.055,
-   "form_last10": 0.097,
-   "best_of_3_skill": -0.075,
-   "this_tournament": 0.053,
-   "rust": -0.212,
-   "experience": -0.25,
-   "games_share": 0.092,
-   "elo_x_rust": 0.098,
+   "form_last10": 0.091,
+   "best_of_3_skill": -0.076,
+   "this_tournament": 0.051,
+   "rust": -0.203,
+   "experience": -0.251,
+   "games_share": 0.093,
+   "elo_x_rust": 0.095,
    "peak_elo": -0.025,
-   "age": 0.399
+   "age": 0.403
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187978": {
   "date": "2027-01-03T05:00Z",
@@ -4479,22 +4528,22 @@
   "surface": "hard",
   "a": "Daria Kasatkina",
   "b": "Kamilla Rakhimova",
-  "prob_a": 46.6,
+  "prob_a": 46.4,
   "market_a": null,
   "contrib": {
-   "elo": 0.103,
-   "form_last10": 0.064,
+   "elo": 0.102,
+   "form_last10": 0.061,
    "best_of_3_skill": 0.049,
-   "this_tournament": 0.025,
-   "experience": 0.131,
-   "games_share": 0.107,
-   "games_share_vs_expected": -0.544,
-   "elo_x_rust": -0.053,
-   "peak_elo": 0.115,
-   "age": -0.153
+   "this_tournament": 0.024,
+   "experience": 0.132,
+   "games_share": 0.108,
+   "games_share_vs_expected": -0.548,
+   "elo_x_rust": -0.051,
+   "peak_elo": 0.116,
+   "age": -0.155
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187981": {
   "date": "2027-01-03T05:00Z",
@@ -4504,20 +4553,20 @@
   "surface": "hard",
   "a": "Elena-Gabriela Ruse",
   "b": "Alycia Parks",
-  "prob_a": 63.9,
+  "prob_a": 64.0,
   "market_a": null,
   "contrib": {
-   "elo": 0.571,
-   "surface_elo": 0.212,
-   "form_last10": -0.032,
-   "games_share": -0.128,
-   "games_share_vs_expected": 0.196,
-   "elo_x_rust": -0.292,
-   "peak_elo": 0.189,
-   "age": -0.112
+   "elo": 0.562,
+   "surface_elo": 0.213,
+   "form_last10": -0.03,
+   "games_share": -0.129,
+   "games_share_vs_expected": 0.197,
+   "elo_x_rust": -0.284,
+   "peak_elo": 0.191,
+   "age": -0.113
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187982": {
   "date": "2027-01-03T05:00Z",
@@ -4530,18 +4579,18 @@
   "prob_a": 61.2,
   "market_a": null,
   "contrib": {
-   "elo": 0.373,
-   "surface_elo": 0.228,
-   "this_tournament": -0.024,
-   "experience": 0.405,
+   "elo": 0.368,
+   "surface_elo": 0.23,
+   "this_tournament": -0.023,
+   "experience": 0.407,
    "games_share": 0.035,
-   "games_share_vs_expected": -0.143,
-   "elo_x_rust": -0.191,
-   "peak_elo": 0.151,
-   "age": -0.374
+   "games_share_vs_expected": -0.144,
+   "elo_x_rust": -0.186,
+   "peak_elo": 0.154,
+   "age": -0.378
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187769": {
   "date": "2027-01-04T05:00Z",
@@ -4551,27 +4600,23 @@
   "surface": "hard",
   "a": "Adolfo Daniel Vallejo",
   "b": "Alexander Zverev",
-  "prob_a": 13.4,
+  "prob_a": 13.6,
   "market_a": null,
   "contrib": {
-   "elo": -0.305,
-   "surface_elo": -0.664,
-   "form_last10": -0.021,
-   "best_of_3_skill": -0.037,
+   "elo": -0.339,
+   "surface_elo": -0.654,
+   "best_of_3_skill": -0.042,
    "rust": -0.086,
-   "experience": -0.56,
-   "games_share": -0.045,
+   "experience": -0.555,
+   "games_share": -0.074,
    "games_share_vs_expected": 0.054,
-   "elo_x_rust": 0.328,
-   "peak_elo": -0.233,
-   "age": 0.333,
-   "form90": 0.046,
-   "serve180": -0.224,
-   "return180": 0.052,
-   "tour_rank": -0.503
+   "elo_x_rust": 0.353,
+   "peak_elo": -0.243,
+   "age": 0.331,
+   "tour_rank": -0.602
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187770": {
   "date": "2027-01-04T05:00Z",
@@ -4581,27 +4626,24 @@
   "surface": "hard",
   "a": "Sebastian Baez",
   "b": "Nuno Borges",
-  "prob_a": 35.1,
+  "prob_a": 38.3,
   "market_a": null,
   "contrib": {
-   "elo": -0.121,
-   "surface_elo": -0.318,
-   "form_last10": -0.028,
-   "best_of_3_skill": 0.038,
-   "this_tournament": -0.042,
+   "elo": -0.134,
+   "surface_elo": -0.313,
+   "form_last10": -0.025,
+   "best_of_3_skill": 0.043,
+   "this_tournament": -0.045,
    "experience": 0.036,
-   "games_share": -0.064,
+   "games_share": -0.105,
    "games_share_vs_expected": -0.168,
-   "elo_x_rust": 0.142,
-   "peak_elo": -0.062,
-   "age": 0.183,
-   "form90": 0.034,
-   "serve180": -0.153,
-   "return180": -0.046,
-   "tour_rank": -0.032
+   "elo_x_rust": 0.153,
+   "peak_elo": -0.064,
+   "age": 0.182,
+   "tour_rank": -0.038
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187772": {
   "date": "2027-01-04T05:00Z",
@@ -4611,26 +4653,23 @@
   "surface": "hard",
   "a": "Alexei Popyrin",
   "b": "Taylor Fritz",
-  "prob_a": 20.1,
+  "prob_a": 21.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.213,
-   "surface_elo": -0.5,
-   "form_last10": -0.035,
-   "this_tournament": -0.047,
+   "elo": -0.236,
+   "surface_elo": -0.492,
+   "form_last10": -0.031,
+   "this_tournament": -0.05,
    "rust": -0.066,
-   "experience": -0.145,
-   "games_share": -0.056,
-   "elo_x_rust": 0.25,
-   "peak_elo": -0.151,
-   "age": 0.084,
-   "form90": 0.029,
-   "serve180": -0.114,
-   "return180": -0.054,
-   "tour_rank": -0.326
+   "experience": -0.143,
+   "games_share": -0.092,
+   "elo_x_rust": 0.269,
+   "peak_elo": -0.158,
+   "age": 0.083,
+   "tour_rank": -0.39
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187773": {
   "date": "2027-01-04T05:00Z",
@@ -4640,24 +4679,23 @@
   "surface": "hard",
   "a": "Daniil Medvedev",
   "b": "Denis Shapovalov",
-  "prob_a": 69.0,
+  "prob_a": 68.9,
   "market_a": null,
   "contrib": {
-   "elo": 0.147,
-   "surface_elo": 0.279,
-   "this_tournament": 0.1,
+   "elo": 0.164,
+   "surface_elo": 0.274,
+   "best_of_3_skill": -0.021,
+   "this_tournament": 0.106,
    "rust": 0.113,
-   "experience": 0.078,
+   "experience": 0.077,
    "games_share_vs_expected": -0.039,
-   "elo_x_rust": -0.173,
-   "peak_elo": 0.123,
-   "age": -0.151,
-   "form90": -0.02,
-   "serve180": 0.068,
-   "tour_rank": 0.285
+   "elo_x_rust": -0.186,
+   "peak_elo": 0.128,
+   "age": -0.15,
+   "tour_rank": 0.341
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187774": {
   "date": "2027-01-04T05:00Z",
@@ -4667,26 +4705,24 @@
   "surface": "hard",
   "a": "Ignacio Buse",
   "b": "Ugo Humbert",
-  "prob_a": 36.1,
+  "prob_a": 36.3,
   "market_a": null,
   "contrib": {
-   "elo": -0.064,
-   "surface_elo": -0.273,
-   "best_of_3_skill": -0.085,
-   "this_tournament": 0.024,
+   "elo": -0.071,
+   "surface_elo": -0.269,
+   "best_of_3_skill": -0.097,
+   "this_tournament": 0.026,
    "rust": -0.046,
-   "experience": -0.32,
-   "games_share": -0.032,
-   "games_share_vs_expected": -0.071,
-   "elo_x_rust": 0.074,
-   "peak_elo": -0.038,
-   "age": 0.273,
-   "serve180": -0.084,
-   "return180": 0.05,
-   "tour_rank": 0.021
+   "experience": -0.317,
+   "games_share": -0.052,
+   "games_share_vs_expected": -0.072,
+   "elo_x_rust": 0.079,
+   "peak_elo": -0.039,
+   "age": 0.271,
+   "tour_rank": 0.025
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187776": {
   "date": "2027-01-04T05:00Z",
@@ -4696,43 +4732,42 @@
   "surface": "hard",
   "a": "Arthur Rinderknech",
   "b": "Quentin Halys",
-  "prob_a": 45.8,
+  "prob_a": 44.9,
   "market_a": null,
   "contrib": {
-   "surface_elo": -0.058,
-   "best_of_3_skill": 0.027,
-   "this_tournament": -0.067,
+   "surface_elo": -0.057,
+   "best_of_3_skill": 0.031,
+   "this_tournament": -0.071,
    "games_share_vs_expected": -0.047,
    "age": -0.06,
-   "tour_rank": -0.029
+   "tour_rank": -0.035
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187778": {
-  "date": "2027-01-04T05:00Z",
+  "date": "2027-01-03T04:00Z",
   "tour": "ATP",
   "event": "Brisbane International presented by ANZ",
   "round": "Round 1",
   "surface": "hard",
   "a": "Jaime Faria",
   "b": "Diego Dedura",
-  "prob_a": 62.2,
+  "prob_a": 61.7,
   "market_a": null,
   "contrib": {
-   "elo": 0.246,
-   "surface_elo": 0.407,
-   "best_of_3_skill": -0.149,
-   "experience": 0.349,
-   "games_share": 0.034,
+   "elo": 0.273,
+   "surface_elo": 0.401,
+   "best_of_3_skill": -0.17,
+   "experience": 0.346,
+   "games_share": 0.056,
    "games_share_vs_expected": -0.054,
-   "elo_x_rust": -0.289,
-   "peak_elo": 0.122,
-   "age": -0.218,
-   "form90": 0.034
+   "elo_x_rust": -0.311,
+   "peak_elo": 0.127,
+   "age": -0.217
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187782": {
   "date": "2027-01-04T05:00Z",
@@ -4742,24 +4777,22 @@
   "surface": "hard",
   "a": "Learner Tien",
   "b": "Tomas Machac",
-  "prob_a": 63.9,
+  "prob_a": 62.6,
   "market_a": null,
   "contrib": {
-   "elo": 0.064,
-   "surface_elo": 0.169,
-   "best_of_3_skill": -0.03,
+   "elo": 0.071,
+   "surface_elo": 0.167,
+   "best_of_3_skill": -0.034,
    "rust": -0.033,
    "experience": -0.072,
-   "games_share": 0.025,
-   "games_share_vs_expected": 0.06,
-   "elo_x_rust": -0.075,
-   "age": 0.244,
-   "serve180": 0.024,
-   "return180": 0.061,
-   "tour_rank": 0.119
+   "games_share": 0.041,
+   "games_share_vs_expected": 0.061,
+   "elo_x_rust": -0.081,
+   "age": 0.242,
+   "tour_rank": 0.142
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187784": {
   "date": "2027-01-04T05:00Z",
@@ -4769,19 +4802,19 @@
   "surface": "hard",
   "a": "Adrian Mannarino",
   "b": "Facundo Diaz Acosta",
-  "prob_a": 55.5,
+  "prob_a": 54.4,
   "market_a": null,
   "contrib": {
-   "elo": 0.064,
-   "surface_elo": 0.305,
+   "elo": 0.071,
+   "surface_elo": 0.3,
    "rust": 0.04,
-   "experience": 0.408,
-   "elo_x_rust": -0.075,
-   "age": -0.592,
-   "return180": 0.051
+   "experience": 0.404,
+   "elo_x_rust": -0.081,
+   "age": -0.588,
+   "tour_rank": 0.023
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187789": {
   "date": "2027-01-04T05:00Z",
@@ -4791,22 +4824,22 @@
   "surface": "hard",
   "a": "James Duckworth",
   "b": "Brandon Nakashima",
-  "prob_a": 25.1,
+  "prob_a": 25.6,
   "market_a": null,
   "contrib": {
-   "elo": -0.182,
-   "surface_elo": -0.305,
+   "elo": -0.202,
+   "surface_elo": -0.3,
+   "best_of_3_skill": -0.022,
    "rust": 0.033,
    "experience": -0.021,
    "games_share_vs_expected": 0.083,
-   "elo_x_rust": 0.214,
-   "peak_elo": -0.177,
-   "age": -0.452,
-   "serve180": -0.086,
-   "tour_rank": -0.181
+   "elo_x_rust": 0.23,
+   "peak_elo": -0.185,
+   "age": -0.45,
+   "tour_rank": -0.217
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "187790": {
   "date": "2027-01-04T05:00Z",
@@ -4816,26 +4849,23 @@
   "surface": "hard",
   "a": "Alex de Minaur",
   "b": "Thiago Agustin Tirante",
-  "prob_a": 70.8,
+  "prob_a": 70.4,
   "market_a": null,
   "contrib": {
-   "elo": 0.173,
-   "surface_elo": 0.467,
-   "form_last10": 0.021,
-   "best_of_3_skill": 0.041,
+   "elo": 0.192,
+   "surface_elo": 0.46,
+   "best_of_3_skill": 0.046,
    "rust": -0.066,
-   "experience": 0.248,
+   "experience": 0.246,
+   "games_share": 0.025,
    "games_share_vs_expected": -0.059,
-   "elo_x_rust": -0.203,
-   "peak_elo": 0.134,
-   "age": -0.102,
-   "form90": -0.021,
-   "serve180": -0.028,
-   "return180": 0.102,
-   "tour_rank": 0.179
+   "elo_x_rust": -0.218,
+   "peak_elo": 0.139,
+   "age": -0.101,
+   "tour_rank": 0.213
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "189006": {
   "date": "2027-01-02T00:00Z",
@@ -4860,7 +4890,10 @@
    "age": -0.507
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Stefano Travaglia",
+  "correct": false,
+  "score": "6.0-0.0 3.0-6.0 7.0-6.0"
  },
  "189009": {
   "date": "2027-01-02T00:00Z",
@@ -4884,7 +4917,10 @@
    "idle_strength": -0.022
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Max Purcell",
+  "correct": true,
+  "score": "6.0-7.0 7.0-5.0 7.0-6.0"
  },
  "189010": {
   "date": "2027-01-02T00:00Z",
@@ -4909,7 +4945,10 @@
    "tour_rank": 0.023
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Henrique Rocha",
+  "correct": true,
+  "score": "4.0-6.0 6.0-1.0 6.0-4.0"
  },
  "189002": {
   "date": "2027-01-02T01:30Z",
@@ -4935,7 +4974,10 @@
    "return180": -0.142
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Jacob Fearnley",
+  "correct": true,
+  "score": "7.0-6.0 6.0-0.0"
  },
  "189004": {
   "date": "2027-01-02T01:30Z",
@@ -4960,7 +5002,10 @@
    "tour_rank": -0.071
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Grigor Dimitrov",
+  "correct": true,
+  "score": "6.0-3.0 5.0-7.0 6.0-3.0"
  },
  "189007": {
   "date": "2027-01-02T01:30Z",
@@ -4983,7 +5028,10 @@
    "age": -0.327
   },
   "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "model": "2027-01-01T19:56+00:00",
+  "winner": "Bu Yunchaokete",
+  "correct": true,
+  "score": "6.0-3.0 1.0-6.0 6.0-3.0"
  },
  "189005": {
   "date": "2027-01-02T03:00Z",
@@ -4993,25 +5041,22 @@
   "surface": "hard",
   "a": "Lloyd Harris",
   "b": "Dane Sweeny",
-  "prob_a": 63.4,
+  "prob_a": 61.1,
   "market_a": null,
   "contrib": {
-   "elo": 0.152,
-   "surface_elo": 0.249,
-   "form_last10": 0.021,
-   "best_of_3_skill": -0.066,
-   "this_tournament": -0.031,
-   "experience": 0.299,
-   "games_share": 0.043,
+   "elo": 0.169,
+   "surface_elo": 0.245,
+   "best_of_3_skill": -0.075,
+   "this_tournament": -0.032,
+   "experience": 0.297,
+   "games_share": 0.071,
    "games_share_vs_expected": 0.033,
-   "elo_x_rust": -0.178,
-   "peak_elo": 0.072,
-   "age": -0.188,
-   "serve180": 0.195,
-   "return180": -0.081
+   "elo_x_rust": -0.192,
+   "peak_elo": 0.075,
+   "age": -0.187
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "189011": {
   "date": "2027-01-02T03:00Z",
@@ -5021,24 +5066,23 @@
   "surface": "hard",
   "a": "Benjamin Bonzi",
   "b": "Aidan Mayo",
-  "prob_a": 68.8,
+  "prob_a": 69.0,
   "market_a": null,
   "contrib": {
-   "elo": 0.217,
-   "surface_elo": 0.472,
-   "form_last10": 0.021,
-   "best_of_3_skill": -0.049,
-   "this_tournament": -0.024,
-   "experience": 0.497,
-   "games_share": 0.028,
+   "elo": 0.241,
+   "surface_elo": 0.465,
+   "best_of_3_skill": -0.056,
+   "this_tournament": -0.025,
+   "experience": 0.493,
+   "games_share": 0.046,
    "games_share_vs_expected": 0.082,
-   "elo_x_rust": -0.254,
-   "peak_elo": 0.109,
-   "age": -0.329,
-   "gap90": 0.024
+   "elo_x_rust": -0.274,
+   "peak_elo": 0.113,
+   "age": -0.327,
+   "gap90": 0.021
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "188962": {
   "date": "2027-01-02T03:00Z",
@@ -5073,23 +5117,22 @@
   "surface": "hard",
   "a": "Otto Virtanen",
   "b": "Borna Gojo",
-  "prob_a": 49.4,
+  "prob_a": 49.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.031,
-   "surface_elo": -0.16,
-   "best_of_3_skill": -0.059,
-   "this_tournament": 0.047,
+   "elo": -0.034,
+   "surface_elo": -0.158,
+   "best_of_3_skill": -0.067,
+   "this_tournament": 0.05,
    "rust": -0.06,
-   "games_share_vs_expected": 0.047,
-   "elo_x_rust": 0.036,
-   "peak_elo": -0.061,
-   "age": 0.157,
-   "form90": 0.036,
-   "tour_rank": 0.03
+   "games_share_vs_expected": 0.048,
+   "elo_x_rust": 0.039,
+   "peak_elo": -0.063,
+   "age": 0.156,
+   "tour_rank": 0.036
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "189001": {
   "date": "2027-01-02T04:30Z",
@@ -5099,20 +5142,21 @@
   "surface": "hard",
   "a": "Nishesh Basavareddy",
   "b": "Sho Shimabukuro",
-  "prob_a": 68.3,
+  "prob_a": 68.9,
   "market_a": null,
   "contrib": {
-   "elo": 0.071,
-   "surface_elo": 0.304,
-   "form_last10": 0.028,
-   "this_tournament": 0.061,
+   "elo": 0.079,
+   "surface_elo": 0.299,
+   "form_last10": 0.025,
+   "this_tournament": 0.065,
    "experience": -0.038,
-   "games_share": 0.035,
-   "elo_x_rust": -0.083,
-   "age": 0.368
+   "games_share": 0.058,
+   "elo_x_rust": -0.09,
+   "age": 0.366,
+   "tour_rank": 0.021
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "189003": {
   "date": "2027-01-02T04:30Z",
@@ -5122,21 +5166,21 @@
   "surface": "hard",
   "a": "Casey Hoole",
   "b": "Ethan Quinn",
-  "prob_a": 20.8,
+  "prob_a": 21.0,
   "market_a": null,
   "contrib": {
-   "elo": -0.173,
-   "surface_elo": -0.316,
-   "best_of_3_skill": 0.075,
-   "experience": -0.939,
-   "elo_x_rust": 0.203,
-   "peak_elo": -0.173,
+   "elo": -0.192,
+   "surface_elo": -0.311,
+   "best_of_3_skill": 0.085,
+   "experience": -0.931,
+   "elo_x_rust": 0.219,
+   "peak_elo": -0.18,
    "age": -0.049,
-   "gap90": 0.029,
-   "idle_strength": 0.034
+   "gap90": 0.026,
+   "idle_strength": 0.035
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  },
  "189008": {
   "date": "2027-01-02T04:30Z",
@@ -5146,19 +5190,441 @@
   "surface": "hard",
   "a": "Philip Sekulic",
   "b": "Titouan Droguet",
-  "prob_a": 36.2,
+  "prob_a": 36.6,
   "market_a": null,
   "contrib": {
-   "elo": -0.203,
-   "surface_elo": -0.322,
-   "best_of_3_skill": 0.111,
-   "this_tournament": -0.033,
-   "experience": -0.32,
-   "elo_x_rust": 0.238,
-   "peak_elo": -0.087,
-   "age": 0.106
+   "elo": -0.226,
+   "surface_elo": -0.317,
+   "best_of_3_skill": 0.126,
+   "this_tournament": -0.036,
+   "experience": -0.318,
+   "games_share": -0.022,
+   "elo_x_rust": 0.257,
+   "peak_elo": -0.091,
+   "age": 0.105
   },
-  "made_at": "2027-01-01T19:56+00:00",
-  "model": "2027-01-01T19:56+00:00"
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188994": {
+  "date": "2027-01-02T22:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Elizabeth Mandlik",
+  "b": "Yeonwoo Ku",
+  "prob_a": 55.9,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.09,
+   "surface_elo": -0.059,
+   "form_last10": -0.03,
+   "best_of_3_skill": 0.064,
+   "this_tournament": -0.032,
+   "experience": 0.44,
+   "games_share": -0.07,
+   "games_share_vs_expected": 0.134,
+   "age": -0.065,
+   "games_3d": -0.025
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188998": {
+  "date": "2027-01-02T22:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Anna Siskova",
+  "b": "Mary Stoiana",
+  "prob_a": 27.7,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.691,
+   "surface_elo": -0.356,
+   "form_last10": 0.122,
+   "best_of_3_skill": 0.191,
+   "experience": -0.034,
+   "games_share": 0.074,
+   "games_share_vs_expected": 0.068,
+   "peak_elo": -0.267,
+   "age": -0.066
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188999": {
+  "date": "2027-01-02T22:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Mai Hontama",
+  "b": "Guiomar Maristany Zuleta De Reales",
+  "prob_a": 46.4,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.386,
+   "surface_elo": -0.152,
+   "form_last10": 0.091,
+   "best_of_3_skill": 0.156,
+   "experience": 0.155,
+   "games_share": 0.113,
+   "games_share_vs_expected": 0.051,
+   "peak_elo": -0.172
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188995": {
+  "date": "2027-01-02T23:30Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Caroline Dolehide",
+  "b": "Oksana Selekhmeteva",
+  "prob_a": 48.6,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.03,
+   "surface_elo": -0.061,
+   "form_last10": 0.03,
+   "best_of_3_skill": -0.025,
+   "experience": 0.064,
+   "games_share": -0.058,
+   "games_share_vs_expected": 0.246,
+   "peak_elo": -0.061,
+   "age": -0.157,
+   "games_1d": -0.021,
+   "games_3d": -0.034
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188996": {
+  "date": "2027-01-02T23:30Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Aishi Das",
+  "b": "Lisa Pigato",
+  "prob_a": 23.9,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.36,
+   "surface_elo": -0.193,
+   "form_last10": 0.03,
+   "best_of_3_skill": 0.121,
+   "this_tournament": -0.025,
+   "experience": -0.664,
+   "games_share": 0.041,
+   "games_share_vs_expected": -0.077,
+   "peak_elo": -0.161,
+   "age": 0.163,
+   "games_1d": -0.024,
+   "games_3d": -0.038
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "189014": {
+  "date": "2027-01-03T05:00Z",
+  "tour": "ATP",
+  "event": "Brisbane International presented by ANZ",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Bu Yunchaokete",
+  "b": "Stefano Travaglia",
+  "prob_a": 75.1,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.178,
+   "surface_elo": 0.283,
+   "this_tournament": -0.043,
+   "experience": -0.035,
+   "games_share": 0.05,
+   "games_share_vs_expected": 0.052,
+   "peak_elo": 0.13,
+   "age": 0.475
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "189015": {
+  "date": "2027-01-03T05:00Z",
+  "tour": "ATP",
+  "event": "Brisbane International presented by ANZ",
+  "round": "Qualifying Final",
+  "surface": "hard",
+  "a": "Henrique Rocha",
+  "b": "Max Purcell",
+  "prob_a": 49.7,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.132,
+   "surface_elo": -0.023,
+   "best_of_3_skill": 0.095,
+   "this_tournament": 0.035,
+   "experience": -0.165,
+   "games_share": -0.031,
+   "games_share_vs_expected": -0.079,
+   "age": 0.284,
+   "games_3d": 0.053
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188047": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Lanlana Tararudee",
+  "b": "Kaitlin Quevedo",
+  "prob_a": 56.4,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.066,
+   "surface_elo": 0.084,
+   "form_last10": 0.122,
+   "best_of_3_skill": 0.075,
+   "this_tournament": -0.029,
+   "experience": 0.057,
+   "games_share": 0.105,
+   "games_share_vs_expected": -0.25,
+   "elo_x_rust": -0.033,
+   "peak_elo": 0.113,
+   "age": -0.058
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188048": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Darja Vidmanova",
+  "b": "Sinja Kraus",
+  "prob_a": 54.6,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.124,
+   "surface_elo": 0.034,
+   "form_last10": 0.061,
+   "best_of_3_skill": 0.111,
+   "this_tournament": -0.028,
+   "experience": -0.204,
+   "games_share": -0.093,
+   "games_share_vs_expected": 0.333,
+   "elo_x_rust": 0.063,
+   "age": 0.025
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188049": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Camila Osorio",
+  "b": "Catherine McNally",
+  "prob_a": 51.6,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.134,
+   "surface_elo": 0.025,
+   "form_last10": 0.061,
+   "this_tournament": 0.022,
+   "experience": 0.06,
+   "games_share": 0.054,
+   "games_share_vs_expected": -0.089,
+   "elo_x_rust": 0.068
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188052": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Tereza Valentova",
+  "b": "Antonia Ruzic",
+  "prob_a": 61.6,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.321,
+   "surface_elo": 0.199,
+   "form_last10": -0.061,
+   "experience": -0.108,
+   "games_share": -0.146,
+   "games_share_vs_expected": 0.106,
+   "elo_x_rust": -0.159,
+   "peak_elo": 0.175,
+   "age": 0.147
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188053": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Anna Blinkova",
+  "b": "Sloane Stephens",
+  "prob_a": 51.2,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.058,
+   "surface_elo": 0.082,
+   "form_last10": -0.061,
+   "best_of_3_skill": -0.049,
+   "this_tournament": 0.046,
+   "experience": -0.035,
+   "games_share": -0.139,
+   "games_share_vs_expected": -0.07,
+   "elo_x_rust": -0.029,
+   "peak_elo": 0.029,
+   "age": 0.197
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188055": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Julieta Pareja",
+  "b": "Wang Xinyu",
+  "prob_a": 30.1,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.363,
+   "surface_elo": -0.197,
+   "form_last10": -0.03,
+   "this_tournament": -0.027,
+   "rust": 0.022,
+   "experience": -0.55,
+   "games_share": -0.04,
+   "games_share_vs_expected": 0.056,
+   "elo_x_rust": 0.18,
+   "peak_elo": -0.147,
+   "age": 0.266
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188067": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Bianca Andreescu",
+  "b": "Elina Svitolina",
+  "prob_a": 29.5,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.621,
+   "surface_elo": -0.276,
+   "form_last10": -0.091,
+   "best_of_3_skill": 0.054,
+   "experience": -0.246,
+   "games_share": -0.122,
+   "games_share_vs_expected": 0.255,
+   "elo_x_rust": 0.261,
+   "peak_elo": -0.284,
+   "age": 0.207
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188069": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Wang Xiyu",
+  "b": "Magda Linette",
+  "prob_a": 67.9,
+  "market_a": null,
+  "contrib": {
+   "surface_elo": 0.033,
+   "form_last10": 0.03,
+   "rust": -0.022,
+   "experience": -0.168,
+   "games_share": -0.251,
+   "games_share_vs_expected": 0.826,
+   "peak_elo": -0.052,
+   "age": 0.328
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188070": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Iva Jovic",
+  "b": "Claire Liu",
+  "prob_a": 59.4,
+  "market_a": null,
+  "contrib": {
+   "elo": 0.541,
+   "surface_elo": 0.226,
+   "form_last10": 0.03,
+   "best_of_3_skill": -0.097,
+   "this_tournament": 0.032,
+   "experience": -0.17,
+   "games_share": 0.114,
+   "games_share_vs_expected": -0.559,
+   "elo_x_rust": -0.273,
+   "peak_elo": 0.28,
+   "age": 0.271
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
+ },
+ "188072": {
+  "date": "2027-01-04T05:00Z",
+  "tour": "WTA",
+  "event": "ASB Classic",
+  "round": "Round 1",
+  "surface": "hard",
+  "a": "Sofia Kenin",
+  "b": "Katie Volynets",
+  "prob_a": 32.2,
+  "market_a": null,
+  "contrib": {
+   "elo": -0.48,
+   "surface_elo": -0.281,
+   "form_last10": 0.091,
+   "best_of_3_skill": 0.092,
+   "experience": 0.053,
+   "games_share": 0.306,
+   "games_share_vs_expected": -0.577,
+   "elo_x_rust": 0.242,
+   "peak_elo": -0.07,
+   "age": -0.112
+  },
+  "made_at": "2027-01-02T06:24+00:00",
+  "model": "2027-01-02T06:24+00:00"
  }
 }
